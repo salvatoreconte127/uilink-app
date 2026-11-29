@@ -1,158 +1,22 @@
 {
- "aggiornato": "2026-11-28T14:21+00:00",
+ "aggiornato": "2026-11-29T14:24+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 93
+   "bandi": 92
   },
   "ConcorsiPubblici": {
    "ok": true,
    "bandi": 43
   },
   "Concorsando": {
-   "ok": true,
-   "bandi": 16
+   "ok": false,
+   "errore": "impossibile scaricare https://www.concorsando.it/blog/concorsi-calabria/"
   }
  },
- "totale": 97,
- "nuoviOggi": 3,
+ "totale": 96,
+ "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:113bef5718da4633b27c2c0060f32f37",
-   "inpaId": "113bef5718da4633b27c2c0060f32f37",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Design per L'editoria a.a. 2026-2027",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Esperto Esterno disciplina di DESIGN PER L’EDITORIA",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-12",
-   "pubblicazione": "2026-11-27",
-   "contratto": "",
-   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di DESIGN PER L’EDITORIA",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/4edabe61-d050-4199-b310-66d524b0ab87",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=113bef5718da4633b27c2c0060f32f37",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "key": "inpa:113bef5718da4633b27c2c0060f32f37",
-   "primaVista": "2026-11-28",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:3e0f682660564547847de57e7fef4522",
-   "inpaId": "3e0f682660564547847de57e7fef4522",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Lettering a.a. 2026-2027",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Esperto Esterno disciplina di GRAFICHE MULTIMEDIALI",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-12",
-   "pubblicazione": "2026-11-27",
-   "contratto": "",
-   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di GRAFICHE MULTIMEDIALI",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/d0ac1f3b-afd4-4de6-a840-2b1818ae5060",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e0f682660564547847de57e7fef4522",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "key": "inpa:3e0f682660564547847de57e7fef4522",
-   "primaVista": "2026-11-28",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:8ec5de10f90e40aca334a35317cfcb05",
-   "inpaId": "8ec5de10f90e40aca334a35317cfcb05",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Lettering a.a. 2026-2027",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Esperto Esterno disciplina di LETTERING",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-12",
-   "pubblicazione": "2026-11-27",
-   "contratto": "",
-   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di LETTERING",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/a4415fe5-657b-44fb-a1c6-6256a513b643",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8ec5de10f90e40aca334a35317cfcb05",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "key": "inpa:8ec5de10f90e40aca334a35317cfcb05",
-   "primaVista": "2026-11-28",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:44132e4801074b099d48c879e80009d3",
-   "inpaId": "44132e4801074b099d48c879e80009d3",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorsi docenza propedeutico Corigliano Rossano",
-   "ente": "Conservatorio di Musica 'Stanislao Giacomantonio' di Cosenza",
-   "profilo": "Docente Propedeutico Batteria e percussioni pop rock",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-11-28",
-   "pubblicazione": "2026-10-20",
-   "contratto": "",
-   "descrizione": "Concorsi docenza propedeutico",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=44132e4801074b099d48c879e80009d3",
-   "linkEnte": "",
-   "key": "inpa:44132e4801074b099d48c879e80009d3",
-   "primaVista": "2026-11-22",
-   "entiMonitorati": [
-    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
   {
    "id": "inpa:be5fd579fadb4c77b8664591ee50c3d5",
    "inpaId": "be5fd579fadb4c77b8664591ee50c3d5",
@@ -657,7 +521,6 @@
    "id": "inpa:41053534fa8849948bef97fa1356bfbc",
    "inpaId": "41053534fa8849948bef97fa1356bfbc",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -672,18 +535,17 @@
    "scadenza": "2026-12-05",
    "pubblicazione": "2026-11-21",
    "contratto": "tempo indeterminato",
-   "descrizione": "L'Accademia di Belle Arti di Reggio Calabria indice una procedura per soli titoli per formare la graduatoria permanente d'Istituto del profilo di operatore (Area degli Operatori, CCNL AFAM), finalizzata all'assunzione a tempo indeterminato di 1 unità.\nLa procedura è riservata al personale in servizio presso l'Accademia con contratto a tempo determinato, assunto prima del 1° novembre 2025 e con almeno 24 mesi di servizio nel profilo. Serve il diploma di istruzione secondaria di secondo grado. Non sono previste prove: si valutano solo i titoli.",
+   "descrizione": "Procedura per la formazione di una graduatoria permanente d’Istituto per soli titoli relativa al profilo professionale di “Operatore” - Area prima, del vigente CCNL comparto AFAM riservato al personale in servizio presso l’Accademia di Belle Arti di Reggio Calabria, con contratto di lavoro a tempo determinato, assunto prima del 1.11.2025 e con almeno 24 mesi di servizio prestato senza demerito ed in relazione alle medesime attività svolte",
    "mansioni": "",
    "titoliStudio": "h) Possesso del seguente titolo di studio: diploma di scuola secondaria superiore.\nPer qualsiasi diploma",
    "requisiti": "• Alla procedura è ammesso a partecipare il personale in servizio presso l’Accademia di Belle Arti di Reggio Calabria, con contratto di lavoro a tempo determinato, assunto prima del 1.11.2025 e con almeno 24 mesi di servizio prestato senza demerito ed in relazione alle medesime attività svolte, anche non continuativamente, nelle Istituzioni dell’Alta Formazione Artistica Musicale e coreutica, nel profilo professionale di “Operatore - ex Coadiutore” - Area Prima, alla data della scadenza del presente bando; \n• I candidati di cui sopra, utilmente inclusi in graduatoria, hanno titolo ad essere…",
-   "prove": "Non sono previste prove: si valutano solo i titoli.",
+   "prove": "Per titoli.",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
    "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20formazione%20graduatoria%20permanente%20per%20soli%20titoli%20Operatore_signed.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=41053534fa8849948bef97fa1356bfbc",
    "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/2026/0013_Documenti_1795249729257/",
    "altriLink": [
-    "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-operatore-reggio-calabria-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operatore-presso-laccademia-di-belle-arti-di-reggio-calabria/"
+    "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-operatore-reggio-calabria-2026"
    ],
    "key": "inpa:41053534fa8849948bef97fa1356bfbc",
    "primaVista": "2026-11-21",
@@ -823,7 +685,6 @@
    "id": "inpa:fa8161fcc90141c195e4e90e3cfc516a",
    "inpaId": "fa8161fcc90141c195e4e90e3cfc516a",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -838,9 +699,9 @@
    "scadenza": "2026-12-07",
    "pubblicazione": "2026-11-06",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Sant’Onofrio, in provincia di Vibo Valentia, indice un concorso pubblico per soli esami per la copertura a tempo parziale (17 ore settimanali) e indeterminato di 1 operatore esperto tecnico-manutentivo (Area degli Operatori esperti, CCNL Funzioni Locali) presso i servizi tecnico-manutentivi.\nPer partecipare servono il diploma di istruzione secondaria di secondo grado, una qualifica professionale in un settore tecnico affine alle mansioni e la patente B. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quesiti a risposta multipla. Il contributo di…",
-   "mansioni": "Per partecipare servono il diploma di istruzione secondaria di secondo grado, una qualifica professionale in un settore tecnico affine alle mansioni e la patente B. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quesiti a risposta multipla.",
-   "titoliStudio": "Per partecipare servono il diploma di istruzione secondaria di secondo grado, una qualifica professionale in un settore tecnico affine alle mansioni e la patente B. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quesiti a risposta multipla.",
+   "descrizione": "Copertura di n. 1 posto a tempo parziale (17 ore settimanali) e indeterminato, nel profilo professionale di operatore esperto tecnico-manutentivo –area degli operatori esperti – ccnl comparto funzioni locali",
+   "mansioni": " Almeno una qualifica professionale formalmente rilasciata per uno dei seguenti settori: edilizia, segnaletica  o toponomastica, manutenzione, impiantistica, comunicazione digitale, arti ausiliari professionali, oppure  altro settore tecnico affine alle mansioni di cui all’art. 2.\nEsecuzione o simulazione operativa di un’attività attinente alle mansioni,  quale predisporre la segnalazione di un’area di lavoro,…",
+   "titoliStudio": "Diploma di istruzione secondaria di secondo grado.\nPer qualsiasi diploma",
    "requisiti": "Sono richiesti congiuntamente tutti i seguenti requisiti.\n- Diploma di istruzione secondaria di secondo grado.\n- Almeno una qualifica professionale formalmente rilasciata per uno dei seguenti settori: edilizia, segnaletica o toponomastica, manutenzione, impiantistica, comunicazione digitale, arti ausiliari professionali, oppure altro settore tecnico affine alle mansioni di cui all’art. 2. La qualifica deve risultare da un attestato o titolo professionale rilasciato da un istituto scolastico, da un ente di formazione accreditato o da altro soggetto abilitato.\n- Patente di guida di categoria B…",
    "prove": "Prima prova scritta \nLa prova scritta, Consiste in quesiti a risposta sintetica, quesiti a risposta multipla o nella soluzione di un caso operativo, secondo le modalità definite dalla Commissione. Le materie sono manutenzione di strade, verde, immobili e aree cimiteriali, piccoli lavori edili e…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
@@ -848,8 +709,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa8161fcc90141c195e4e90e3cfc516a",
    "linkEnte": "https://www.comune.santonofrio.vv.it/it",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-santonofrio-concorso-operatore-tecnico-vibo-valentia-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operatore-esperto-tecnico-manutentivo-presso-comune-di-santonofrio/"
+    "https://www.concorsipubblici.com/comune-di-santonofrio-concorso-operatore-tecnico-vibo-valentia-2026"
    ],
    "key": "inpa:fa8161fcc90141c195e4e90e3cfc516a",
    "primaVista": "2026-11-13",
@@ -990,7 +850,6 @@
    "id": "inpa:fd91ac92bd40467d93b48d23ca07f90e",
    "inpaId": "fd91ac92bd40467d93b48d23ca07f90e",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1005,7 +864,7 @@
    "scadenza": "2026-12-09",
    "pubblicazione": "2026-11-09",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Calopezzati, in provincia di Cosenza, indice un concorso pubblico per esami per la copertura a tempo indeterminato e parziale (91,67%, 33 ore settimanali) di 1 funzionario contabile (Area dei Funzionari e dell’Elevata Qualificazione) da assegnare all’Area Finanziaria.\nPer partecipare serve una laurea nelle classi previste dal bando (area economico-statistica), triennale o magistrale. Le prove sono una prova scritta e una prova orale; se le domande sono troppe può essere svolta una preselezione a risposta multipla. La tassa di concorso è di 10 euro.",
+   "descrizione": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO\nINDETERMINATO E PARZIALE 91,67% 33 ORE SETTIMANALI DI N. 1 POSTO DI\nFUNZIONARIO CONTABILE AREA DEI FUNZIONARI E DELL’ELEVATA\nQUALIFICAZIONE.",
    "mansioni": "Le date e il luogo dove si svolgeranno le prove d ’esame verrà pubblicato almeno quindici giorni prima  dello svolgimento delle stesse, mediante apposito a vviso sul portale INPA e sul sito  www.comune.calopezzati.cs.it nella sezione “Amminis trazione Trasparente” – sottosezione “Bandi di  concorso”; tale avviso ha valore di notifica a tutt i gli effetti e non seguirà pertanto nessun’altra  comunicazione al riguardo.",
    "titoliStudio": "Laurea Magistrale ex D.M. 270/2004 nelle seguenti classi:\n− LM-56 Scienze dell’economia;\n− LM-77 Scienze Economico-Aziendali;\nScienze Economico Aziendali \nScienze statistiche",
    "requisiti": "Possesso di uno dei seguenti titoli di studio:\nLaurea Magistrale ex D.M. 270/2004 nelle seguenti classi:\n− LM-56 Scienze dell’economia;\n− LM-77 Scienze Economico-Aziendali;\n− LM-82 Scienze Statistiche;\n− Lauree Specialistiche (LS) di cui al D.M. 509/99 e i Diplomi di Laurea vecchio ordinamento (DL) ad esse equiparate unicamente così come previsto dalla Tabella allegata al Decreto Interministeriale 09-07-2009 (09A11795).\nQualora un Diploma di Laurea conseguito secondo il vecchio ordinamento, trovi corrispondenza con più classi di Laurea Specialistiche o Magistrali ai sensi del citato Decreto…",
@@ -1015,8 +874,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fd91ac92bd40467d93b48d23ca07f90e",
    "linkEnte": "https://comune.calopezzati.cs.it/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-contabile-cosenza-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-contabile-presso-comune-di-calopezzati/"
+    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-contabile-cosenza-2026"
    ],
    "key": "inpa:fd91ac92bd40467d93b48d23ca07f90e",
    "primaVista": "2026-11-13",
@@ -1370,6 +1228,108 @@
    "categoria": "altro"
   },
   {
+   "id": "inpa:113bef5718da4633b27c2c0060f32f37",
+   "inpaId": "113bef5718da4633b27c2c0060f32f37",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Design per L'editoria a.a. 2026-2027",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Esperto Esterno disciplina di DESIGN PER L’EDITORIA",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-12",
+   "pubblicazione": "2026-11-27",
+   "contratto": "",
+   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di DESIGN PER L’EDITORIA",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/4edabe61-d050-4199-b310-66d524b0ab87",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=113bef5718da4633b27c2c0060f32f37",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "key": "inpa:113bef5718da4633b27c2c0060f32f37",
+   "primaVista": "2026-11-28",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:3e0f682660564547847de57e7fef4522",
+   "inpaId": "3e0f682660564547847de57e7fef4522",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Lettering a.a. 2026-2027",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Esperto Esterno disciplina di GRAFICHE MULTIMEDIALI",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-12",
+   "pubblicazione": "2026-11-27",
+   "contratto": "",
+   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di GRAFICHE MULTIMEDIALI",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/d0ac1f3b-afd4-4de6-a840-2b1818ae5060",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e0f682660564547847de57e7fef4522",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "key": "inpa:3e0f682660564547847de57e7fef4522",
+   "primaVista": "2026-11-28",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:8ec5de10f90e40aca334a35317cfcb05",
+   "inpaId": "8ec5de10f90e40aca334a35317cfcb05",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Lettering a.a. 2026-2027",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Esperto Esterno disciplina di LETTERING",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-12",
+   "pubblicazione": "2026-11-27",
+   "contratto": "",
+   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di LETTERING",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/a4415fe5-657b-44fb-a1c6-6256a513b643",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8ec5de10f90e40aca334a35317cfcb05",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "key": "inpa:8ec5de10f90e40aca334a35317cfcb05",
+   "primaVista": "2026-11-28",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
    "id": "inpa:72ccba8bdd264147ba3c6b6d8bf1778d",
    "inpaId": "72ccba8bdd264147ba3c6b6d8bf1778d",
    "fonti": [
@@ -1680,7 +1640,6 @@
    "id": "inpa:4383ed3c94f64723a12017dd88b2c16e",
    "inpaId": "4383ed3c94f64723a12017dd88b2c16e",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1695,7 +1654,7 @@
    "scadenza": "2026-12-13",
    "pubblicazione": "2026-11-13",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Santa Domenica Talao (CS) indice un concorso pubblico, per esami, per la copertura a tempo pieno (36 ore) e indeterminato di 1 posto di istruttore amministrativo-contabile (Area degli Istruttori), da assegnare al Settore Finanziario-Tributi.\nServe il diploma di scuola superiore di durata quinquennale a indirizzo economico (ad esempio ragioniere o AFM), oppure una laurea economica considerata assorbente. Sono previste una prova scritta, anche con un test di 30 domande a risposta multipla, e una prova orale. La tassa di concorso è di 10 euro.",
+   "descrizione": "Concorso pubblico, per esami, per la copertura di n. 1 posto a tempo pieno e indeterminato, per 36 ore settimanali, nell’Area degli Istruttori, profilo professionale Istruttore amministrativo-contabile, da assegnare al Settore Finanziario-Tributi del Comune di Santa Domenica Talao",
    "mansioni": "",
    "titoliStudio": "Essere in possesso di diploma di istruzione secondaria di secondo grado conseguito al termine di un corso di studi di durata quinquennale a indirizzo economico, a titolo esemplificativo:\nÈ ammessa la partecipazione anche in assenza dei suddetti diplomi qualora il candidato sia in possesso di un titolo di studio superiore considerato assorbente appartenente all’area economica tra cui:\nlauree magistrali: LM-56…",
    "requisiti": "Essere in possesso di diploma di istruzione secondaria di secondo grado conseguito al termine di un corso di studi di durata quinquennale a indirizzo economico, a titolo esemplificativo:\n Ragioniere e perito commerciale;\n Amministrazione Finanza e Marketing (AFM)\n ed equivalenti.\nÈ ammessa la partecipazione anche in assenza dei suddetti diplomi qualora il candidato sia in possesso di un titolo di studio superiore considerato assorbente appartenente all’area economica tra cui:\nlauree triennali: L-18 – Scienze dell’economia e della gestione aziendale; L-33 – Scienze economiche;\nlauree…",
@@ -1705,8 +1664,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4383ed3c94f64723a12017dd88b2c16e",
    "linkEnte": "https://www.halleyweb.com/c078130/mc/mc_p_ricerca.php",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-santa-domenica-talao-concorso-istruttore-amministrativo-contabile-cosenza-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-contabile-presso-il-comune-di-santa-domenica-talao/"
+    "https://www.concorsipubblici.com/comune-di-santa-domenica-talao-concorso-istruttore-amministrativo-contabile-cosenza-2026"
    ],
    "key": "inpa:4383ed3c94f64723a12017dd88b2c16e",
    "primaVista": "2026-11-14",
@@ -1717,7 +1675,6 @@
    "id": "inpa:25de84d747884932b7c78cb867038ca9",
    "inpaId": "25de84d747884932b7c78cb867038ca9",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1732,7 +1689,7 @@
    "scadenza": "2026-12-14",
    "pubblicazione": "2026-11-14",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Conservatorio di Musica Stanislao Giacomantonio di Cosenza indice un concorso pubblico, per esami e titoli, per il reclutamento a tempo indeterminato e pieno di 1 accompagnatore al pianoforte per il canto e per lo strumento (Area dei Funzionari, art. 164 CCNL Istruzione e Ricerca, sezione AFAM).\nServe un diploma accademico di secondo livello, o un diploma equivalente, in discipline pianistiche (pianoforte, maestro collaboratore, clavicembalo, organo, jazz). Le prove sono una prova pratica, con esecuzione della parte pianistica di brani estratti a sorte, e la lettura a prima vista di un…",
+   "descrizione": "Concorso pubblico, per esami e titoli, per il reclutamento a tempo indeterminato e pieno di n. 1 unita’ di personale del profilo di accompagnatore al pianoforte per il canto e per lo strumento (area dei funzionari – art. 164 del ccnl istruzione e ricerca 2019/2021 – sezione afam del 18/01/2024)",
    "mansioni": "La figura professionale richiesta è risorsa fondamentale per il perseguimento degli obiettivi  istituzionali e opera svolgendo attività di supporto alla didattica.\noperatività nell’ambito degli indirizzi e delle indicazioni fornite dai docenti in relazione al  supporto all’attività didattica, di ricerca e/o di produzion e artistica, sulla base  dell’assegnazione effettuata dal Direttore su indicazione delle…",
    "titoliStudio": "Diploma accademico di secondo livello in Clavicembalo e tastiere storiche DM 14/18\nDiploma di II livello in Discipline musicali: indirizzo interpretativo-compositivo (Clavicembalo) DM 1/04\nDiploma accademico di secondo livello in Pianoforte storico (Fortepiano) DM 14/18\nDiploma di conservatorio",
    "requisiti": "Per la partecipazione alla selezione è richiesto, come requisito specifico, pena l’esclusione, il possesso di almeno uno dei seguenti titoli:\nDiploma accademico di secondo livello in Clavicembalo e tastiere storiche DM 14/18\nDiploma di II livello in Discipline musicali: indirizzo interpretativo-compositivo (Clavicembalo) DM 1/04\nDiploma accademico di secondo livello in Pianoforte storico (Fortepiano) DM 14/18\nDiploma accademico di secondo livello in Maestro collaboratore DM 14/18\nDiploma di II livello in Discipline musicali: (Pianoforte) indirizzo Maestro collaboratore e sostituto DM…",
@@ -1742,8 +1699,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=25de84d747884932b7c78cb867038ca9",
    "linkEnte": "https://www.conservatoriocosenza.it/amministrazione-trasparente/concorsi/#1687428055301-1c692246-940e",
    "altriLink": [
-    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-docente-cosenza-2026-3",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-accompagnatore-al-pianoforte-presso-il-conservatorio-stanislao-giacomantonio-di-cosenza/"
+    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-docente-cosenza-2026-3"
    ],
    "key": "inpa:25de84d747884932b7c78cb867038ca9",
    "primaVista": "2026-11-15",
@@ -1855,7 +1811,6 @@
    "id": "inpa:44db8f62413647f58343278827bb4530",
    "inpaId": "44db8f62413647f58343278827bb4530",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1870,7 +1825,7 @@
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-11-16",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 funzionario specialista in attività amministrative e contabili (Area dei Funzionari e delle Elevate Qualificazioni, CCNL Funzioni Locali).\nServe una laurea nelle classi previste dal bando. Sono previste una prova scritta di 30 quesiti a risposta multipla e una prova orale. La tassa di concorso è di 10 euro.",
+   "descrizione": "Comune di Catanzaro – concorso pubblico per esami per l’assunzione a tempo indeterminato e pieno di n. 1 funzionario specialista in attivita’ amministrative e contabili – area dei funzionari e delle elevate qualificazioni del nuovo ordinamento del ccnl di comparto delle funzioni locali.",
    "mansioni": "Nello specifico, le mansioni esigibili comprendono, a titolo esemplificativo ma non esaustivo, le  seguenti macro-attività:\nIstruttoria e Redazione Atti: Attività di istruzione, predisposizione, redazione e formalizzazione di  atti amministrativi, deliberazioni, determinazioni dirigenziali, contratti, convenzioni e  provvedimenti finali complessi riferiti al settore di assegnazione.\nAnalisi e Ricerca di Settore:…",
    "titoliStudio": "Giurisprudenza \nScienze statistiche \ningegneria gestionale \nScienze politiche \nScienze Economico Aziendali",
    "requisiti": "Possesso del Diploma di Laurea appartenente ad una delle seguenti classi: L-14 Scienze dei servizi giuridici, L-16 Scienze dell’amministrazione e dell’organizzazione, L-18 Scienze dell’economia e della gestione aziendale, L-33 Scienze economiche, L-36 Scienze politiche e delle relazioni internazionali, L-41 Statistica ovvero Laurea Magistrale appartenente ad una delle seguenti classi: LMG/01 Giurisprudenza, LM-16 Finanza, LM-31 Ingegneria gestionale, LM-56 Scienze dell’economia, LM-63 Scienze delle pubbliche amministrazioni, LM- 77 Scienze economico-aziendali, LM-82 Scienze statistiche,…",
@@ -1880,8 +1835,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=44db8f62413647f58343278827bb4530",
    "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-amministrativo-contabile-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-specialista-in-attivita-amministrative-e-contabili-presso-il-comune-di-catanzaro/"
+    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-amministrativo-contabile-catanzaro-2026"
    ],
    "key": "inpa:44db8f62413647f58343278827bb4530",
    "primaVista": "2026-11-16",
@@ -1894,7 +1848,6 @@
    "id": "inpa:91615dda4456498fb1ba17619829a7f4",
    "inpaId": "91615dda4456498fb1ba17619829a7f4",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1909,7 +1862,7 @@
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-11-16",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 funzionario specialista in attività tecniche (Area dei Funzionari e delle Elevate Qualificazioni, CCNL Funzioni Locali).\nServe una laurea nelle classi previste dal bando. Sono previste una prova scritta di 30 quesiti a risposta multipla, su appalti, edilizia, urbanistica, ambiente e sicurezza, e una prova orale. La tassa di concorso è di 10 euro.",
+   "descrizione": "Comune di Catanzaro – concorso pubblico per esami per l’assunzione a tempo indeterminato e pieno di n. 1 funzionario specialista in attivita’ tecniche – area dei funzionari e delle elevate qualificazioni del nuovo ordinamento del ccnl di comparto delle funzioni locali.",
    "mansioni": "Nello specifico, le mansioni esigibili comprendono, a titolo esemplificativo ma non esaustivo, le  seguenti macro-attività:\nProgettazione e Direzione Lavori: Attività di studio, programmazione, progettazione ( Quadro\nPianificazione Territoriale e Urbanistica: Attività di istruttoria, analisi, redazione e gestione degli  strumenti urbanistici generali ed esecutivi, dei piani di settore (es. mobilità, traffico,…",
    "titoliStudio": "Ingegneria civile \nIngegneria ambientale \nIngegneria edile \narchitettura \ningegneria delle Telecomunicazioni \nIngegneria elettrica \nIngegneria meccanica \nIngegneria energetica \nIngegneria elettronica",
    "requisiti": "Possesso del Diploma di Laurea appartenente ad una delle seguenti classi: L-7 Ingegneria civile e ambientale, L-9 Ingegneria industriale, L-17 Scienze dell’architettura, L-21 Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale, L-23 Scienze e tecniche dell’edilizia ovvero Laurea Magistrale appartenente ad una delle seguenti classi: LM-3 Architettura del paesaggio, LM-4 Architettura e ingegneria edile-architettura, LM-23 Ingegneria civile, LM-24 Ingegneria dei sistemi edilizi, LM-25 Ingegneria dell’automazione, LM-26 Ingegneria della sicurezza, LM- 27 Ingegneria…",
@@ -1919,8 +1872,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91615dda4456498fb1ba17619829a7f4",
    "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-tecnico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-specialista-in-attivita-tecniche-presso-il-comune-di-catanzaro/"
+    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-tecnico-catanzaro-2026"
    ],
    "key": "inpa:91615dda4456498fb1ba17619829a7f4",
    "primaVista": "2026-11-16",
@@ -1933,7 +1885,6 @@
    "id": "inpa:90c5e5344f0c411889893f7b51ad251e",
    "inpaId": "90c5e5344f0c411889893f7b51ad251e",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1948,9 +1899,9 @@
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-11-16",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 funzionario specialista informatico (Area dei Funzionari e delle Elevate Qualificazioni, CCNL Funzioni Locali).\nServe una laurea nelle classi previste dal bando, oppure un diploma di laurea con master o specializzazione post-laurea in informatica. Sono previste una prova scritta di 30 quesiti a risposta multipla e una prova orale con colloquio attitudinale. La tassa di concorso è di 10 euro.",
+   "descrizione": "Comune di Catanzaro – concorso pubblico per esami per l’assunzione a tempo indeterminato e pieno di n. 1 funzionario specialista informatico – area dei funzionari e delle elevate qualificazioni del nuovo ordinamento del ccnl di comparto delle funzioni locali.",
    "mansioni": "Nello specifico, le mansioni esigibili comprendono, a titolo esemplificativo ma non esaustivo, le  seguenti macro-attività\nIstruttoria e Redazione Atti: attività di studio, predisposizione e formalizzazione di  provvedimenti amministrativi complessi (deliberazioni di Giunta e Consiglio, determinazioni  dirigenziali, contratti d'appalto IT, convenzioni e capitolati tecnici di gara).\nLa prova si svolgerà in modalità…",
-   "titoliStudio": "Serve una laurea nelle classi previste dal bando, oppure un diploma di laurea con master o specializzazione post-laurea in informatica.",
+   "titoliStudio": "Ingegneria dell'informazione \nInformatica \nIngegneria elettronica \nIngegneria informatica \ningegneria gestionale",
    "requisiti": "Possesso della Laurea appartenente ad una delle seguenti classi: L-8 Ingegneria dell’informazione, L-31 Scienze e tecnologie informatiche ovvero Laurea Magistrale appartenente ad una delle seguenti classi: LM-18 Informatica, LM-25 Ingegneria dell’automazione, LM-29 Ingegneria elettronica, LM-31 Ingegneria gestionale, LM-32 Ingegneria informatica, LM-66 Sicurezza Informatica, LM-91 Tecniche e metodi per la società dell'informazione ovvero Laurea Specialistica ovvero Diploma di Laurea Vecchio ordinamento universitario equiparati ad una delle classi di laurea con provvedimento del MIUR ovvero…",
    "prove": "Il concorso si svolge mediante espletamento di una prova scritta e di una prova orale, finalizzate ad accertare il possesso delle competenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso, così come esplicitato nell’art. 1 del presente bando.\nProva scritta:\nLa…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
@@ -1958,8 +1909,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=90c5e5344f0c411889893f7b51ad251e",
    "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-informatico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-specialista-informatico-presso-il-comune-di-catanzaro/"
+    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-informatico-catanzaro-2026"
    ],
    "key": "inpa:90c5e5344f0c411889893f7b51ad251e",
    "primaVista": "2026-11-16",
@@ -1972,7 +1922,6 @@
    "id": "inpa:0271f927c6f94ec7b0dede3f48517d15",
    "inpaId": "0271f927c6f94ec7b0dede3f48517d15",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1987,9 +1936,9 @@
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-11-16",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per esami, per l'assunzione a tempo indeterminato e pieno di 1 istruttore agente di polizia locale (Area degli Istruttori, CCNL Funzioni Locali).\nServono il diploma di scuola secondaria di secondo grado, le patenti B e A2, il limite di età di 45 anni e l'idoneità al conferimento della qualità di agente di pubblica sicurezza. Sono previste una prova di efficienza fisica e una prova scritta di 33 quesiti a risposta multipla. La tassa di concorso è di 10 euro.",
+   "descrizione": "Comune di Catanzaro – concorso pubblico per esami per l’assunzione a tempo indeterminato e pieno di n. 1 istruttore agente di polizia locale – area degli istruttori del nuovo ordinamento del ccnl di comparto delle funzioni locali.",
    "mansioni": "L’“Istruttore Agente di Polizia Locale” avrà responsabilità professionale nell'ambito delle proprie  funzioni e svolgerà - in via esemplificativa - le seguenti attività:\nCapacità di conduzione delle indagini, redazione di atti giudiziari (notizie di reato, verbali di  sequestro, perquisizioni) e gestione delle attività di controllo del territorio in sinergia con le\nAutonomia operativa e gestione decisionale:…",
-   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado, le patenti B e A2, il limite di età di 45 anni e l'idoneità al conferimento della qualità di agente di pubblica sicurezza.",
+   "titoliStudio": "Diploma di istruzione secondaria superiore di secondo grado (diploma di maturità di durata quinquennale o quadriennale con anno integrativo).\nPer qualsiasi diploma",
    "requisiti": "Diploma di istruzione secondaria superiore di secondo grado (diploma di maturità di durata quinquennale o quadriennale con anno integrativo).\nPossesso delle patenti di guida di categoria “B” e di categoria “A2” senza limitazioni.",
    "prove": "Il concorso si svolgerà mediante l’espletamento di una prova di efficienza fisica e di una prova scritta finalizzata ad accertare il possesso delle conoscenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso nonché della conoscenza della lingua inglese e delle…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
@@ -1997,8 +1946,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0271f927c6f94ec7b0dede3f48517d15",
    "linkEnte": "",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-poliziotto-municipale-agente-polizia-locale-agente-di-polizia",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-agente-di-polizia-locale-presso-il-comune-di-catanzaro/"
+    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-poliziotto-municipale-agente-polizia-locale-agente-di-polizia"
    ],
    "key": "inpa:0271f927c6f94ec7b0dede3f48517d15",
    "primaVista": "2026-11-16",
@@ -2011,7 +1959,6 @@
    "id": "inpa:774819e027b04076b7e46d9bc2244ad1",
    "inpaId": "774819e027b04076b7e46d9bc2244ad1",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -2026,7 +1973,7 @@
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-11-16",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 istruttore tecnico (Area degli Istruttori, CCNL Funzioni Locali).\nServe il diploma di scuola secondaria di secondo grado ad indirizzo tecnico (costruzioni, ambiente e territorio, manutenzione, meccanica, elettronica ed elettrotecnica, chimica e simili). Il concorso prevede una sola prova scritta, svolta al computer, con 33 quesiti a risposta multipla. La tassa di concorso è di 10 euro.",
+   "descrizione": "Comune di Catanzaro – concorso pubblico per esami per l’assunzione a tempo indeterminato e pieno di n. 1 istruttore tecnico – area degli istruttori del nuovo ordinamento del ccnl di comparto delle funzioni locali.",
    "mansioni": "L’“Istruttore Tecnico” avrà responsabilità professionale nell'ambito delle proprie funzioni e  svolgerà le seguenti attività:\nRaccolta, rilievo ed elaborazione dati: Attività di rilievo topografico, misurazione, studio,  aggiornamento della cartografia comunale, dei sistemi informativi geografici (GIS) e del  catasto, finalizzate alla pianificazione urbanistica e alla gestione del territorio.\nLa prova si svolgerà…",
    "titoliStudio": "Possesso del Diploma di maturità scuola secondaria di secondo grado ad indirizzo costruzioni, ambiente e territorio o ad indirizzo manutenzione e assistenza tecnica o produzioni industriali o meccanica, meccatronica energia o trasporti e logistica o elettronica ed elettrotecnica o chimica, materiali e biotecnologie o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente…",
    "requisiti": "Possesso del Diploma di maturità scuola secondaria di secondo grado ad indirizzo costruzioni, ambiente e territorio o ad indirizzo manutenzione e assistenza tecnica o produzioni industriali o meccanica, meccatronica energia o trasporti e logistica o elettronica ed elettrotecnica o chimica, materiali e biotecnologie o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente riconosciuto dal MIUR.",
@@ -2036,8 +1983,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=774819e027b04076b7e46d9bc2244ad1",
    "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-tecnico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-tecnico-presso-il-comune-di-catanzaro/"
+    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-tecnico-catanzaro-2026"
    ],
    "key": "inpa:774819e027b04076b7e46d9bc2244ad1",
    "primaVista": "2026-11-16",
@@ -2050,7 +1996,6 @@
    "id": "inpa:b75daa58ec864407aee0e80fd66dae02",
    "inpaId": "b75daa58ec864407aee0e80fd66dae02",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -2065,7 +2010,7 @@
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-11-16",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 2 istruttori amministrativo-contabili (Area degli Istruttori, CCNL Funzioni Locali).\nServe il diploma di scuola secondaria di secondo grado. Il concorso prevede una sola prova scritta, svolta al computer, con 33 quesiti a risposta multipla: quesiti situazionali, materie tecniche, inglese e informatica. La tassa di concorso è di 10 euro.",
+   "descrizione": "Comune di Catanzaro – concorso pubblico per esami per l’assunzione a tempo indeterminato e pieno di n. 2 istruttori amministrativ0 – contabili – area degli istruttori del nuovo ordinamento del ccnl di comparto delle funzioni locali.",
    "mansioni": "Le mansioni esigibili, nel rispetto della declaratoria di cui all’allegato A) del CCNL del personale  del comparto Funzioni Locali sottoscritto in data 16/11/2022, riguarderanno lo svolgimento di  attività istruttorie nel campo amministrativo, contabile, economico -finanziario e tributario,  caratterizzate da approfondite conoscenze delle procedure interne e da un grado di  autonomia nell'esecuzione delle…",
    "titoliStudio": "Diploma di maturità scuola secondaria di secondo grado ad indirizzo classico o linguistico o scientifico o scienze umane o amministrazione finanza e marketing o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente riconosciuto dal MIUR.\nistituto tecnico commerciale \nLiceo classico \nLiceo linguistico \nLiceo scientifico",
    "requisiti": "Diploma di maturità scuola secondaria di secondo grado ad indirizzo classico o linguistico o scientifico o scienze umane o amministrazione finanza e marketing o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente riconosciuto dal MIUR.",
@@ -2075,8 +2020,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b75daa58ec864407aee0e80fd66dae02",
    "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-amministrativo-contabile-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/2-posti-di-istruttore-amministrativo-contabile-presso-il-comune-di-catanzaro/"
+    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-amministrativo-contabile-catanzaro-2026"
    ],
    "key": "inpa:b75daa58ec864407aee0e80fd66dae02",
    "primaVista": "2026-11-16",
@@ -2560,7 +2504,6 @@
    "id": "inpa:bc0d9e2806884b66938b5532fe767e83",
    "inpaId": "bc0d9e2806884b66938b5532fe767e83",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -2575,9 +2518,9 @@
    "scadenza": "2026-12-23",
    "pubblicazione": "2026-11-23",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Calopezzati (CS) indice un concorso pubblico per esami per assumere a tempo indeterminato e parziale (91,67%, 33 ore settimanali) 1 funzionario tecnico (Area dei Funzionari e dell'Elevata Qualificazione, CCNL Funzioni Locali) da assegnare all'Area Tecnica.\nServe una laurea nelle classi indicate dal bando (architettura, ingegneria civile ed edile, ingegneria ambientale, pianificazione territoriale). Sono previste un'eventuale preselezione a risposta multipla, una prova scritta e una prova orale. La tassa di concorso è di 10 euro.",
+   "descrizione": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO INDETERMINATO E\nPARZIALE 91,67% PARZIALE 33 ORE SETTIMANALI DI N. 1 FUNZIONARIO TECNICO.",
    "mansioni": "Le date e il luogo dove si svolgeranno le prove d’esame verrà pubbli cato almeno quindici giorni prima  dello svolgimento delle stesse, mediante apposito avviso sul portale I NPA e sul sito  www.comune.calopezzati.cs.it nella sezione “Amministrazione Tra sparente” – sottosezione “Bandi di  concorso”; tale avviso ha valore di notifica a tutti gli effetti e non seguirà pertanto nessun’altra  comunicazione al riguardo.",
-   "titoliStudio": "Serve una laurea nelle classi indicate dal bando (architettura, ingegneria civile ed edile, ingegneria ambientale, pianificazione territoriale).",
+   "titoliStudio": "Ingegneria civile \nIngegneria edile \narchitettura",
    "requisiti": "Possesso di uno dei seguenti titoli di studio: - Diploma di Laurea secondo il vecchio ordinamento universitario ante D.M. 509/1999 in Architettura, Urbanistica, Pianificazione Territoriale, Urbanistica ed Ambientale, Ingegneria Edile, Ingegneria Civile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione Territoriale e Urbanistica, Politica del Territorio ed equipollenti; oppure - Laurea Specialistica ex D.M. 509/1999 nelle seguenti classi: 3/S Architettura del paesaggio, 4/S (classi lauree specialistiche in Architettura e Ingegneria Edile), 28/S (classi…",
    "prove": "PRESELEZIONE \nLa Commissione Esaminatrice si riserva di sottoporre i candidati ad una prova preselettiva a risposta multipla sulle stesse materie oggetto delle prove d’esame, qualora a seguito di insindacabile giudizio della medesima il numero delle domande pervenute dovesse essere ritenuto…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
@@ -2585,8 +2528,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bc0d9e2806884b66938b5532fe767e83",
    "linkEnte": "https://portale.inpa.gov.it/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-tecnico-presso-il-comune-di-calopezzati/"
+    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026"
    ],
    "key": "inpa:bc0d9e2806884b66938b5532fe767e83",
    "primaVista": "2026-11-23",
@@ -2827,7 +2769,6 @@
    "id": "inpa:d92eb68960e847eaa521ccddf25f8409",
    "inpaId": "d92eb68960e847eaa521ccddf25f8409",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -2842,7 +2783,7 @@
    "scadenza": "2026-12-24",
    "pubblicazione": "2026-11-24",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Luzzi (Cosenza) indice un concorso pubblico, per esami, per assumere a tempo indeterminato e part-time al 50% (18 ore settimanali) 1 operaio specializzato autista con patente C e CQC (merci), area degli operatori esperti (ex categoria B).\nIl titolo richiesto è un attestato di qualifica professionale tecnica biennale, un diploma di istruzione tecnica o una laurea; in alternativa bastano l'obbligo scolastico e due anni di esperienza lavorativa pertinente negli ultimi cinque anni. Sono previste una prova pratico-attitudinale e una prova orale.",
+   "descrizione": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% -18 ORE - DI N. 1 UNITÀ DI PERSONALE CON IL PROFILO DI OPERAIO SPECIALIZZATO AUTISTA (PATENTE C CON CQC MERCI) DELL'AREA DEGLI OPERATORI ESPERTI (EX CATEGORIA B) DEL CCNL FUNZIONI LOCALI . COMUNE DI LUZZI.",
    "mansioni": "I lavoratori in possesso del profilo professionale di Operatore tecnico esperto svolgono, a titolo non esaustivo  e nel rispetto delle istruzioni di massima ricevute, i seguenti compiti ed attività:\nassolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività  lavorativa retribuita) maturati negli ultimi cinque anni, inerente le mansioni del posto messo a concorso  in pubbliche…",
    "titoliStudio": "Titolo di studio:\nattestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore;\nin alternativa - diploma di istruzione tecnica (scuola secondaria di secondo grado) o…",
    "requisiti": "Titolo di studio: \n- attestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore; \nin alternativa - diploma di istruzione tecnica (scuola secondaria di secondo grado) o una laurea; \nin alternativa - assolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività lavorativa retribuita) maturati negli ultimi cinque…",
@@ -2852,8 +2793,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d92eb68960e847eaa521ccddf25f8409",
    "linkEnte": "https://www.comunediluzzi.it/it",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-autista-cosenza-2026-0",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operaio-specializzato-autista-con-patente-c-presso-il-comune-di-luzzi/"
+    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-autista-cosenza-2026-0"
    ],
    "key": "inpa:d92eb68960e847eaa521ccddf25f8409",
    "primaVista": "2026-11-24",
@@ -2864,7 +2804,6 @@
    "id": "inpa:cffe343d924144dd895e917ff8c753fd",
    "inpaId": "cffe343d924144dd895e917ff8c753fd",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -2879,7 +2818,7 @@
    "scadenza": "2026-12-24",
    "pubblicazione": "2026-11-24",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Luzzi (Cosenza) indice un concorso pubblico, per esami, per assumere a tempo indeterminato e part-time al 50% (18 ore settimanali) 1 operaio specializzato autista con patente D e CQC (persone), area degli operatori esperti (ex categoria B).\nIl titolo richiesto è un attestato di qualifica professionale tecnica biennale, un diploma di istruzione tecnica o una laurea; in alternativa bastano l'obbligo scolastico e due anni di esperienza lavorativa pertinente negli ultimi cinque anni. Sono previste una prova pratico-attitudinale e una prova orale.",
+   "descrizione": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% -18 ORE - DI N. 1 UNITÀ DI PERSONALE CON IL PROFILO DI OPERAIO SPECIALIZZATO AUTISTA (PATENTE D CON CQC PERSONE) DELL'AREA DEGLI OPERATORI ESPERTI (EX CATEGORIA B) DEL CCNL FUNZIONI LOCALI . COMUNE DI LUZZI.",
    "mansioni": "I lavoratori in possesso del profilo professionale di Operatore tecnico esperto svolgono, a titolo non esaustivo  e nel rispetto delle istruzioni di massima ricevute, i seguenti compiti ed attività:\nassolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività  lavorativa retribuita) maturati negli ultimi cinque anni, inerente le mansioni del posto messo a concorso  in pubbliche…",
    "titoliStudio": "Titolo di studio:\nattestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore;\ndiploma di istruzione tecnica (scuola secondaria di secondo grado) o una laurea;\nQualifica…",
    "requisiti": "Titolo di studio: \n- attestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore; \nin alternativa \n- diploma di istruzione tecnica (scuola secondaria di secondo grado) o una laurea; \nin alternativa \n- assolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività lavorativa retribuita) maturati negli ultimi cinque…",
@@ -2889,8 +2828,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cffe343d924144dd895e917ff8c753fd",
    "linkEnte": "https://www.comunediluzzi.it/it",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-autista-cosenza-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operaio-specializzato-autista-con-patente-d-presso-il-comune-di-luzzi/"
+    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-autista-cosenza-2026"
    ],
    "key": "inpa:cffe343d924144dd895e917ff8c753fd",
    "primaVista": "2026-11-24",
@@ -2901,7 +2839,6 @@
    "id": "inpa:46bb60d29d3f486e893434ec6554e7b9",
    "inpaId": "46bb60d29d3f486e893434ec6554e7b9",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -2916,7 +2853,7 @@
    "scadenza": "2026-12-24",
    "pubblicazione": "2026-11-24",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Luzzi (Cosenza) indice un concorso pubblico, per soli esami, per assumere a tempo indeterminato e part-time al 50% (18 ore settimanali) 1 istruttore direttivo contabile, area dei funzionari e dell'elevata qualificazione, da assegnare al settore Bilancio e programmazione finanziaria.\nServe una laurea in economia, giurisprudenza o scienze politiche (vecchio ordinamento, triennale, specialistica o magistrale nelle classi equiparate) e la patente B. Sono previste una prova scritta e una prova orale, con conoscenza della lingua inglese e dell'informatica.",
+   "descrizione": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% (18 ORE) DI N.1 UNITA’ DI PERSONALE NELL'AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - PROFILO PROFESSIONALE ISTRUTTORE DIRETTIVO CONTABILE (EX CAT. D) C.C.N.L. FUNZIONI LOCALI DA ASSEGNARE AL SETTORE BILANCIO E PROGRAMMAZIONE FINANZIARIA. COMUNE DI LUZZI.",
    "mansioni": "Le mansioni del profilo sono quelle previste nelle declaratorie del C.C.N.L. del Comparto Funzioni Locali  del 23.02.2026 e nella delibera di Giunta Comunale n. 38 del 24/03/2023 di identificazione dei nuovi profili  professionali e collocazione degli stessi nelle corrispondenti Aree.\nIn particolare, la figura professionale da selezionare dovrà svolgere tutte le funzioni afferenti all’Area dei\ncapacità di lavoro in…",
    "titoliStudio": "di diploma di laurea vecchio ordinamento (DL) in Economia e Commercio, Economia Aziendale, Giurisprudenza o Scienze Politiche, oppure Laurea Specialistica (LS – DM 509/1999) o Laurea Magistrale (LM – DM 270/2004) equiparata ad uno dei Diplomi di Laurea specificati o equipollenti;\nEconomia e Commercio \nGiurisprudenza \nScienze politiche",
    "requisiti": "Il candidato dovrà essere in possesso:\n• di diploma di laurea vecchio ordinamento (DL) in Economia e Commercio, Economia Aziendale, Giurisprudenza o Scienze Politiche, oppure Laurea Specialistica (LS – DM 509/1999) o Laurea Magistrale (LM – DM 270/2004) equiparata ad uno dei Diplomi di Laurea specificati o equipollenti;\n• lauree universitarie rientranti nelle classi 2 (Scienze dei Servizi Giuridici), 31 (Scienze Giuridiche), 15 (Scienze Politiche e delle relazioni internazionali), 17 (Scienze dell’economia e della gestione aziendale), 19 (Scienze dell’amministrazione), 28 (Scienze…",
@@ -2926,8 +2863,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=46bb60d29d3f486e893434ec6554e7b9",
    "linkEnte": "https://www.comunediluzzi.it/it",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-istruttore-direttivo-contabile-cosenza-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-direttivo-contabile-presso-il-comune-di-luzzi/"
+    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-istruttore-direttivo-contabile-cosenza-2026"
    ],
    "key": "inpa:46bb60d29d3f486e893434ec6554e7b9",
    "primaVista": "2026-11-24",
@@ -3177,7 +3113,6 @@
    "id": "inpa:388cf25d4b854fc6bc87e3e5f8c9893f",
    "inpaId": "388cf25d4b854fc6bc87e3e5f8c9893f",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -3192,7 +3127,7 @@
    "scadenza": "2026-12-30",
    "pubblicazione": "2026-10-31",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Conservatorio di Musica Stanislao Giacomantonio di Cosenza indice un concorso pubblico, per esami e titoli, per la formazione di una graduatoria di istituto finalizzata alla copertura di 1 posto a tempo pieno e indeterminato di funzionario, settore amministrativo-gestionale, Area dei Funzionari.\nPer partecipare serve una laurea, almeno triennale, in ambito economico-aziendale o economia e commercio, nelle classi previste dal bando. L'esame prevede una prova scritta tecnica, un questionario comportamentale a risposta multipla e prove orali.",
+   "descrizione": "Concorso pubblico, per esami e titoli , per l’assunzione di n. 1 unità a tempo indeterminato e pieno di personale del profilo di Funzionario amministrativo – gestionale di cui al CCNL Istruzione e Ricerca – comparto AFAM del 18/01/2024",
    "mansioni": "Per come previsto nell’Allegato I - “Declaratoria delle aree del sistema di classificazione del personale  tecnico e amministrativo dell’AFAM” del CCNL del comparto AFAM sottoscritto il 18 gennaio 2024, sono  indicate le relative specifiche professionali:\nLa prova scritta di carattere tecnico e la prova comportamentale scritta si svolgerà in modalità digitale,  utilizzando la strumentazione messa a disposizione…",
    "titoliStudio": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77) - Economia e commercio\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze economico-aziendali (84/S – LM-77)\nEconomia…",
    "requisiti": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\n- Economia aziendale\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77) - Economia e commercio\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze economico-aziendali (84/S – LM-77)",
@@ -3202,8 +3137,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=388cf25d4b854fc6bc87e3e5f8c9893f",
    "linkEnte": "https://www.conservatoriocosenza.it/amministrazione-trasparente/concorsi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-funzionario-amministrativo",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-presso-il-conservatorio-di-musica-stanislao-giacomantonio-di-cosenza/"
+    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-funzionario-amministrativo"
    ],
    "key": "inpa:388cf25d4b854fc6bc87e3e5f8c9893f",
    "primaVista": "2026-11-13",
