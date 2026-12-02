@@ -1,673 +1,254 @@
 {
- "aggiornato": "2026-11-30T17:10+00:00",
+ "aggiornato": "2026-12-02T00:02+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 104
+   "bandi": 106
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 44
+   "bandi": 42
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 18
+   "bandi": 17
   }
  },
- "totale": 109,
- "nuoviOggi": 15,
+ "totale": 111,
+ "nuoviOggi": 7,
  "bandi": [
   {
-   "id": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
-   "inpaId": "4b025e074b2e45ec8d8c4289aaa4190f",
+   "id": "inpa:88413e80e14848859292ecf2054a6522",
+   "inpaId": "88413e80e14848859292ecf2054a6522",
    "fonti": [
     "inPA"
    ],
-   "titolo": "Avviso Pubblico di stabilizzazione, ai sensi dell’art. 3 comma 5 del D.L. 44/2023, convertito in Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso, per…",
-   "ente": "Comune di Gerace",
-   "profilo": "FUNZIONARIO ESPERTO IN COJNTABILITA'",
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E FULL- TIME EX ART. 110, COMMA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUN-ZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO MANUTENTIVO",
+   "ente": "Comune di Rocca di Neto",
+   "profilo": "Funzionario tecnico - manutentivo",
    "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-11",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Avviso Pubblico di stabilizzazione, ai sensi dell’art. 3 comma 5 del D.L. 44/2023, convertito in Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso, per la copertura, a tempo parziale ( 18 ore settimanali) e indeterminato, di n. 1 posto nel profilo professionale di “ Funzionario esperto in contabilità pubblica e rendicontazione fondi europei” - Area dei funzionari e dell’elevata qualificazione, da assegnare al Settore 2 Finanziario - Tributi.",
-   "mansioni": "I dati forniti verranno utilizzati per la gestione del procedimento di reclutamento di personale  nell’ambito dell’esecuzione dei compiti di interesse pubblico del Comune di Gerace o comunque  connessi all’esercizio dei propri pubblici poteri.",
-   "titoliStudio": "Responsabile della struttura presso la quale presta servizio, da allegare alla domanda, a pena di  esclusione, nella apposita sezione “Allegati” del portale “InPA”;  e) possesso del seguente titolo di studio:\na) diploma di laurea (DL) conseguito secondo gli ordinamenti didattici previgenti al D.M.\n Giurisprudenza;  o titoli equipollenti ai sensi delle vigenti disposizioni di legge;  ovvero:  b) laurea…",
-   "requisiti": "Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a  tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso,  per la copertura, a tempo parziale ( 18 ore settimanali) e indeterminato, di n. 1 posto nel profilo  professionale di “ Funzionario esperto in contabilità pubblica e rendicontazione fondi europei”\nSono ammessi a partecipare alla presente selezione i dipendenti in servizio con rapporto di lavoro a  tempo determinato presso il Comune di Gerace, in possesso dei requisiti di seguito indicati, a pena di  esclusione:\n1.1 – Requisiti generali:  a)…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/eec97086-accc-4789-bd13-0a03cefa7e5a",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4b025e074b2e45ec8d8c4289aaa4190f",
-   "linkEnte": "",
-   "key": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:14a584d9dd954872b0696efbe9f05642",
-   "inpaId": "14a584d9dd954872b0696efbe9f05642",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CENTRACHE – Avviso di stabilizzazione di n. 1 Istruttore Direttivo Tecnico, a tempo indeterminato e part-time (12 ore settimanali), ai sensi dell’art. 3, comma 5, del D.L. n. 44/2023",
-   "ente": "Comune di Centrache",
-   "profilo": "specialista tecnico",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-11",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Procedura riservata di stabilizzazione di n. 1 Istruttore Direttivo Tecnico – Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e part-time (12 ore settimanali), ai sensi dell’art. 3, comma 5, del D.L. n. 44/2023.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "La stabilizzazione è subordinata al previo colloquio selettivo e all’esito positivo della valutazione dell’attività lavorativa svolta.\nPer i requisiti di partecipazione, i termini e le modalità di presentazione delle domande si rinvia all’avviso allegato.",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/c5045ce8-9ed9-4e3f-b2bc-2c2233ed53a1",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=14a584d9dd954872b0696efbe9f05642",
-   "linkEnte": "https://comune.centrache.cz.it/",
-   "key": "inpa:14a584d9dd954872b0696efbe9f05642",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "cp:universita-della-calabria-di-rende-concorso-ricercatore-cosenza-2026-6",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università della Calabria di Rende, 3 ricercatore",
-   "ente": "Università della Calabria di Rende",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-12",
-   "pubblicazione": "",
-   "descrizione": "Procedure di selezione per la copertura di tre posti di ricercatore a tempo determinato in tenure track, vari GSD e Dipartimenti. (GU n.92 del 27-11-2026)",
-   "link": "https://www.concorsipubblici.com/universita-della-calabria-di-rende-concorso-ricercatore-cosenza-2026-6",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "Il ricercatore dovrà svolgere attività didattica in insegnamenti afferenti al settore scientifico disciplinare\nGE0S-03/A - Geografia Fisica e Geomorfologia attivati nei corsi di laurea triennale e magistrale oltre che di  dottorato di Ricerca ed eventuali M aster di I e II livello, in base all'offerta formativa erogata e alla  programmazione didattica secondo la disciplina del Regolamento sui compiti didattici dei…",
-   "titoliStudio": "Dottorato di ricerca",
-   "requisiti": "Dottore di ricerca.",
-   "prove": "Discussione pubblica.",
-   "candidatura": "https://pica.cineca.it/unical/",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/dr_1357_2026_bando_un_rtt_dibest_piano_straordinario_no_pnrr_.pdf",
-   "key": "t:universita della calabria di rende|2026-12-12|",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "Università della Calabria (UniCal)"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:152bec64eeb1471c8fd453b0791e45a0",
-   "inpaId": "152bec64eeb1471c8fd453b0791e45a0",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER TITOLI E COLLOQUIO, PER LA FORMAZIONE DI UNA GRADUATORIA DI IDONEI PER IL CONFERIMENTO DI N. 1 INCARICO DI LAVORO A TEMPO PIENO E DETERMINATO, PER LA DURATA DI N. 1 ANNO, EVENTUALMENTE PROROGABILE, NEL PROFILO DIRIGENZIALE CON SPECIFICHE COMPETENZE IN MATERIA DI COMUNICAZIONE…",
-   "ente": "Azienda Ospedaliera di Cosenza",
-   "profilo": "DIRIGENTE AMMINISTRATIVO/DIRIGENTE TECNICO",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "AVVISO PUBBLICO PER TITOLI E COLLOQUIO, PER LA FORMAZIONE DI UNA GRADUATORIA DI IDONEI PER IL CONFERIMENTO DI N. 1 INCARICO DI LAVORO A TEMPO PIENO E DETERMINATO, PER LA DURATA DI N. 1 ANNO, EVENTUALMENTE PROROGABILE, NEL PROFILO DIRIGENZIALE CON SPECIFICHE COMPETENZE IN MATERIA DI COMUNICAZIONE ISTITUZIONALE, INFORMAZIONE E UFFICIO STAMPA DELL'AZIENDA OSPEDALIERA DI COSENZA.",
-   "mansioni": "150 e ss.mm.ii., per quanto attiene alle attività di  informazione e comunicazione delle pubbliche amministrazioni.\nattività di informazione e rapporti con gli organi di stampa;\nattività di supporto agli affari generali, raccordo tra strutture aziendali e coordinamento delle  iniziative istituzionali trasversali.",
-   "titoliStudio": "Diploma di laurea in:\nI candidati che hanno conseguito il titolo di studio all’estero dovranno allegare idonea documentazione attestante il riconoscimento del proprio titolo di studio con quello italiano richiesto ai fini dell’ammissione, in conformità della vigente normativa nazionale e comunitaria ed indicare gli estremi del Decreto Ministeriale di riconoscimento",
-   "requisiti": "A) REQUISITI GENERALI \n1. essere in possesso della cittadinanza italiana, o cittadinanza di uno dei paese membri dell’Unione Europea, o cittadinanza equiparata ai sensi della vigente normativa; \n2. godimento dei diritti civili e politici. Non possono accedere agli impieghi coloro che sono stati esclusi dall’elettorato politico; \n3. non essere stato destituito o dispensato dall'impiego presso una pubblica amministrazione per persistente insufficiente rendimento o dichiarato decaduto per aver conseguito la nomina o l'assunzione mediante la produzione di documenti falsi o viziati da nullità…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/a3beea5c-f78a-4ef0-8c53-7b0da7f94594",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=152bec64eeb1471c8fd453b0791e45a0",
-   "linkEnte": "www.aocosenza.it",
-   "key": "inpa:152bec64eeb1471c8fd453b0791e45a0",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "Azienda Ospedaliera di Cosenza"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
-   "inpaId": "88e25f2f82ad4ff4b60da8511a30b90a",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI…",
-   "ente": "Comune di Praia a Mare",
-   "profilo": "funzionario psicologo",
-   "sedi": [
-    "Cosenza"
+    "Crotone"
    ],
    "nazionale": false,
    "posti": 1,
    "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI CHE ABBIANO I REQUISITI PREVISTI DALL’ARTICOLO 3, COMMA 5° DEL DECRETO LEGGE N. 44/2023, CONVERTITO IN LEGGE N. 74/2023.",
-   "mansioni": "Pertanto, la figura professionale assunta dovrà svolgere  attività attinente all’ambito del “Sostegno all’inclusione sociale e lotta alla Povertà”.",
-   "titoliStudio": "Tale disposizione non si applica  laddove sia stata già conseguita la riabilitazione alla data di scadenza del concorso;  f) essere in possesso del seguente titolo di studio:\nDiploma di laurea (DL) previgente al DM 509/99 V.O. in psicologia;\nLaurea Magistrale in Psicologia – LM-51;",
-   "requisiti": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI CHE ABBIANO I REQUISITI PREVISTI DALL’ARTICOLO 3, COMMA 5° DEL DECRETO LEGGE N. 44/2023, CONVERTITO IN LEGGE N. 74/2023.",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo determinato",
+   "descrizione": "Selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Manutentivo del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (36 ore settimanali).",
+   "mansioni": "Igiene urbana: gestione dei servizi e delle attività di competenza comunale in materia  di igiene urbana.  d) Gli aspiranti inoltre devono essere in possesso di:",
+   "titoliStudio": "Funzione Pubblica 5 maggio 2004 recante \"Equiparazione dei diplomi di laurea secondo il vecchio  ordinamento alle nuove classi delle lauree specialistiche, a i fini della partecipazione ai concorsi  pubblici”;\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria…",
+   "requisiti": "2 - REQUISITI PER L’AMMISSIONE ALLA SELEZIONE\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria  per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M.\n1) cittadinanza italiana - tale requisito non è richiesto per i soggetti appartenenti alla Unione europea fatte  salve le eccezioni di cui al Decreto del Presidente del Consiglio dei Ministri 7 febbraio 1994;\n2) non aver riportato condanne penali o altre misure che, ai…",
    "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/bfbc73a9-397e-4470-9677-fa344372a08b",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88e25f2f82ad4ff4b60da8511a30b90a",
-   "linkEnte": "",
-   "key": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
-   "primaVista": "2026-11-30",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2e84b19e-a85a-460b-a919-6346777552f9",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88413e80e14848859292ecf2054a6522",
+   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
+   "key": "inpa:88413e80e14848859292ecf2054a6522",
+   "primaVista": "2026-12-02",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:f3e7867f4d0e4d758dfc88c2a013392b",
-   "inpaId": "f3e7867f4d0e4d758dfc88c2a013392b",
+   "id": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "inpaId": "5a3c47b3725a48cd9e0f2bf1e4f3488c",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO DI SELEZIONE PER UN INCARICO, EX ART. 110 - COMMA 1 - D.LGS. 267/2000, A TEMPO DETERMINATO E PART-TIME (18 ORE SETTIMANALI), DI UN \"FUNZIONARIO AMMINISTRATIVO\", AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE PRESSO L’ AREA AMMINISTRATIVA DEL COMUNE DI SAN VITO SULLO IONIO – INDIZIONE",
-   "ente": "Comune di San Vito sullo Ionio",
-   "profilo": "AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE PRESSO L’ AREA AMMINISTRATIVA",
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E PART-TIME 50% EX ART. 110, COM-MA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO URBANISTICA",
+   "ente": "Comune di Rocca di Neto",
+   "profilo": "Funzionario tecnico - urbanistica",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-15",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "E’ indetta una selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Urbanistica del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (18 ore settimanali).",
+   "mansioni": "",
+   "titoliStudio": "Funzione Pubblica 5 maggio 2004 recante \"Equiparazione dei diplomi di laurea secondo il vecchio  ordinamento alle nuove classi delle lauree specialistiche, a i fini della partecipazione ai concorsi  pubblici”;\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria…",
+   "requisiti": "2 - REQUISITI PER L’AMMISSIONE ALLA SELEZIONE\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria  per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M.\n1) cittadinanza italiana - tale requisito non è richiesto per i soggetti appartenenti alla Unione europea fatte  salve le eccezioni di cui al Decreto del Presidente del Consiglio dei Ministri 7 febbraio 1994;\n2) non aver riportato condanne penali o altre misure che, ai…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/db41a6fa-57bb-4761-a42b-ca0fb3c54a0b",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
+   "key": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:a526b6f16c7340e3ab662cd7928fa2e1",
+   "inpaId": "a526b6f16c7340e3ab662cd7928fa2e1",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI –…",
+   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
+   "profilo": "Dirigente Medico",
+   "sedi": [
+    "Catanzaro",
+    "Crotone",
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 9,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA, DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla procedura  di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso (30 giorni)  decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul Portale del",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/6ec9aabd-e0b0-4b59-831e-eb53aa9ed609",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a526b6f16c7340e3ab662cd7928fa2e1",
+   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22763",
+   "key": "inpa:a526b6f16c7340e3ab662cd7928fa2e1",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Regione Calabria – Bandi e avvisi",
+    "Azienda Zero Calabria"
+   ],
+   "categoria": "sanita"
+  },
+  {
+   "id": "inpa:273076ec3fcb4709a036c9f4665b5a33",
+   "inpaId": "273076ec3fcb4709a036c9f4665b5a33",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA,…",
+   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
+   "profilo": "Dirigente Medico",
+   "sedi": [
+    "Cosenza",
+    "Catanzaro",
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 9,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA, DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla procedura  di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso (30 giorni)  decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul Portale del",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/d43a3b62-b4c5-48bf-a820-a33a0c7e0810",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=273076ec3fcb4709a036c9f4665b5a33",
+   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22744",
+   "key": "inpa:273076ec3fcb4709a036c9f4665b5a33",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Regione Calabria – Bandi e avvisi",
+    "Azienda Zero Calabria"
+   ],
+   "categoria": "sanita"
+  },
+  {
+   "id": "inpa:2098eea527e84337b571b01a4cf98aad",
+   "inpaId": "2098eea527e84337b571b01a4cf98aad",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONCORSO PUBBLICO, PER TITOLI, PER IL RECLUTAMENTO DI 20 ALLIEVI CARABINIERI, IN QUALITÀ DI ATLETI, PER IL CENTRO SPORTIVO DELL’ARMA DEI CARABINIERI. 2^ ALIQUOTA - ANNO 2026.",
+   "ente": "Arma dei Carabinieri - Centro Nazionale Selezione e Reclutamento",
+   "profilo": "Allievi carabinieri in qualità di atleti per il Centro Sportivo dell'Arma dei Carabinieri",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 20,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-02",
+   "contratto": "",
+   "descrizione": "Concorso pubblico, per titoli, per il reclutamento di 20 allievi carabinieri, in qualità di atleti, per il centro sportivo dell’arma dei carabinieri. 2^ Aliquota - anno 2026",
+   "mansioni": "Resta impregiudicata, per l’Amministrazione, la facoltà, esercitabile in qualunque momento, di  revocare il presente bando di concorso, variare il numero dei posti, modificare o annullare le prove di  concorso, sospendere o rinviare lo svolgimento delle attività previste dal concorso o  l’incorporamento dei vincitori, prorogare il termine di presentazione delle domande del concorso  (fermo restando il termine di…",
+   "titoliStudio": "c) siano in possesso del diploma di istruzione secondaria di primo grado;  d) godano dei diritti civili e politici;  e) non siano stati condannati per delitti non colposi, anche con sentenza di applicazione di pena su  richiesta, a pena condizionalmente sospesa o con decreto penale di condanna o con il beneficio  della non menzione.\ntitolo di studio conseguito, ovvero autocertificazione secondo il modello in…",
+   "requisiti": "Resta impregiudicata, per l’Amministrazione, la facoltà, esercitabile in qualunque momento, di  revocare il presente bando di concorso, variare il numero dei posti, modificare o annullare le prove di  concorso, sospendere o rinviare lo svolgimento delle attività previste dal concorso o  l’incorporamento dei vincitori, prorogare il termine di presentazione delle domande del concorso  (fermo restando il termine di cui al successivo articolo 4, comma 1, per il possesso dei requisiti di\nRequisiti generali di partecipazione\nj) non siano stati sottoposti a misure di prevenzione;  k) siano in possesso del requisito dell’affidabilità di cui…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/7b149ed8-d389-4dd3-aacd-a25853de87de",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2098eea527e84337b571b01a4cf98aad",
+   "linkEnte": "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici",
+   "key": "inpa:2098eea527e84337b571b01a4cf98aad",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Arma dei Carabinieri"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:2482cb63baaa40bb8e8d4d768c0cf44a",
+   "inpaId": "2482cb63baaa40bb8e8d4d768c0cf44a",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Concorso, per esami, per la copertura di n. 1 unità di personale a tempo indeterminato parziale (24 ore) inquadrata nell’area degli Istruttori – profilo professionale Istruttore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999.",
+   "ente": "Provincia di Catanzaro",
+   "profilo": "ISTRUTTORE SERVIZI AMMINISTRATIVI",
    "sedi": [
     "Catanzaro"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-16",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "AVVISO DI SELEZIONE PER UN INCARICO, EX ART. 110 - COMMA 1 - D.LGS. 267/2000,\nA TEMPO DETERMINATO E PART-TIME (18 ORE SETTIMANALI), DI UN\n\"FUNZIONARIO AMMINISTRATIVO\", AREA DEI FUNZIONARI E DELLA ELEVATA\nQUALIFICAZIONE PRESSO L’ AREA AMMINISTRATIVA DEL COMUNE DI SAN VITO\nSULLO IONIO – INDIZIONE",
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "È indetto un concorso per esami, per l’assunzione, a tempo indeterminato parziale (24 ore), di n. 1 unità di personale, inquadrata nell’area degli Istruttori, profilo professionale Istrut-tore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999, iscritti negli elenchi di cui all’art. 8 della medesima legge, alla data di scadenza del termine di presentazione delle domande.",
    "mansioni": "",
    "titoliStudio": "",
-   "requisiti": "Funzionario Amministrativo, mediante procedura selettiva intesa ad accertare il possesso  di comprovata esperienza e professionalità;\nl'art. 110, comma 1, del D.Lgs. n. 267/2000, che disciplina il conferimento di  incarichi a contratto a tempo determinato per la copertura di posti di responsabili  dei servizi o degli uffici, previa selezione pubblica finalizzata all'accertamento della  comprovata esperienza pluriennale e della specifica professionalità nelle materie  oggetto dell'incarico;\nDI APPROVARE l'avviso di selezione pubblica allegato al presente  provvedimento quale parte integrante e sostanziale, contenente i requisiti di …",
-   "prove": "Per titoli e colloquio",
+   "requisiti": "È indetto un concorso per esami, per l’assunzione, a tempo indeterminato parziale (24 ore), di n. 1 unità di personale, inquadrata nell’area degli Istruttori, profilo professionale Istrut-tore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999, iscritti negli elenchi di cui all’art. 8 della medesima legge, alla data di scadenza del termine di presentazione delle domande.",
+   "prove": "Per esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/d1460d5b-f53a-483d-8af6-c2e4f74b45eb",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f3e7867f4d0e4d758dfc88c2a013392b",
-   "linkEnte": "",
-   "key": "inpa:f3e7867f4d0e4d758dfc88c2a013392b",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
-   "inpaId": "ab9d4c81c8924e58aad084a4733dcbdf",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AUFP EI 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 80,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-11-30",
-   "contratto": "",
-   "descrizione": "Concorso per titoli ed esami per 80 (ottanta) allievi al 16° corso allievi ufficiali in ferma prefissata (A.U.F.P.) dell’Esercito per la nomina a Tenenti in ferma prefissata ausiliari del ruolo normale, o Sottotententi ausiliari del ruolo speciale",
-   "mansioni": "Sul portale unico del reclutamento (d i seguito denominato inPA), raggiungibile all’indirizzo  www.inpa.gov.it, verrà pubblicato il presente bando di concorso, i termini per la presentazione  delle domande, il reindirizzamento al portale dei concorsi on -line del Ministero della difesa per le  attività di cui al comma 2; nel portale inPA, inoltre, potranno essere inserite ulteriori informazioni,  comprese quelle…",
-   "titoliStudio": "1) n. 3 (tre) posti per laurea magistrale in ingegneria delle telecomunicazioni, ingegneria  elettronica ovvero in informatica, ingegneria informatica e sicurezza informatica;\n2) n. 2 (due) posti per laurea magistrale in ingegneria meccanica;\n3) n. 10 (dieci) posti per laurea magistrale in ingegneria civile, ingegneria edile e in  architettura e ingegneria edile-architettura;",
-   "requisiti": "Requisiti di partecipazione\nEventuali aumenti dei limiti di età  previsti dalle vigenti disposizioni di legge per l’ammissione ai pubblici impieghi non trovano  applicazione;  b. sono in possesso della cittadinanza italiana;  c. godono dei diritti civili e politici;  d. non sono stati destituiti, dispensati o dichiarati decaduti dall’impiego presso una Pubblica\nAltresì, per il concorrente già  abilitato alla professione in territorio nazionale sarà sufficiente presentare un’autocertificazione di  iscrizione all’Albo Nazionale Professionale.\nIl difetto anche di uno soltanto dei requisiti di cui al presente articolo, determinerà l’esc lusione…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/7521f632-0023-47dc-92e8-30bc0c068f8f",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:9f3cd9ae269a412cabce95564da248c3",
-   "inpaId": "9f3cd9ae269a412cabce95564da248c3",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.644 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 3,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.644 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE UMANE E SOCIALI, PATRIMONIO CULTURALE (DSU) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
-   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/8b38f3f6-eb94-4f2a-85e1-57d6d82246c7",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.644%20RIC",
-   "key": "inpa:9f3cd9ae269a412cabce95564da248c3",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:37a0ceebe21b4e9f8508d52d8aef2c23",
-   "inpaId": "37a0ceebe21b4e9f8508d52d8aef2c23",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.645 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 4,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.645 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 4 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO SCIENZE CHIMICHE E TECNOLOGIE DEI MATERIALI (DSCTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "Le attività di ricerca nelle aree comprendono metodi sperimentali di sintesi, analitici,  spettroscopici, strutturali e cristallografici, teorico-computazionali, sviluppo di metodologie  e strumentazione avanzata, per lo studio e l’applicazione di molecole, materiali e processi  chimici, in un contesto di integrazione interdisciplinare nel quale l’elevata qualificazione e  le solide competenze nelle scienze…",
-   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6a20e86a-1698-44d7-8b08-a546e8043d1e",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.645%20RIC",
-   "key": "inpa:37a0ceebe21b4e9f8508d52d8aef2c23",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:8820e7d3f4d64f2ab42f5e67a37fbcdc",
-   "inpaId": "8820e7d3f4d64f2ab42f5e67a37fbcdc",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.646 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 6,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.646 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI INGEGNERIA, ICT E TECNOLOGIE PER L’ENERGIA E I TRASPORTI (DIITET) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
-   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2ef9a1b8-91a4-4236-9477-1fec7c542ada",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.646%20RIC",
-   "key": "inpa:8820e7d3f4d64f2ab42f5e67a37fbcdc",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:5f72a0fc8f5d48c1b7611a5977aa69bc",
-   "inpaId": "5f72a0fc8f5d48c1b7611a5977aa69bc",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.647 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 3,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.647 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIOMEDICHE (DSBM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
-   "titoliStudio": "5  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca, istanza di riconoscimento…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro che…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/d60192c2-a88b-4fd1-bb22-47328bf1a3cd",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f72a0fc8f5d48c1b7611a5977aa69bc",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.647%20RIC",
-   "key": "inpa:5f72a0fc8f5d48c1b7611a5977aa69bc",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:b468aade966746e7b3ce74d2d179a2d1",
-   "inpaId": "b468aade966746e7b3ce74d2d179a2d1",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.648 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 3,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.648 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIO-AGROALIMENTARI (DISBA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
-   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/90c80b3f-88ea-4212-ad0b-b0ee34118437",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b468aade966746e7b3ce74d2d179a2d1",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.648%20RIC",
-   "key": "inpa:b468aade966746e7b3ce74d2d179a2d1",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:efbbb3dc5ae549fc976910b0c0f58977",
-   "inpaId": "efbbb3dc5ae549fc976910b0c0f58977",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.649 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 8,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.649 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 8 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE FISICHE E TECNOLOGIE DELLA MATERIA (DSFTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
-   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2a7bc583-dcfc-4d2f-a3d4-fce7117efebf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=efbbb3dc5ae549fc976910b0c0f58977",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.649%20RIC",
-   "key": "inpa:efbbb3dc5ae549fc976910b0c0f58977",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:f806968982fd4239827d39246c2a27f0",
-   "inpaId": "f806968982fd4239827d39246c2a27f0",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.650 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Ricercatore III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 6,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.650 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE DI SCIENZE DEL SISTEMA TERRA E TECNOLOGIE PER L’AMBIENTE (DSSTTA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
-   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
-   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/ba429193-60ca-4c11-ae05-1b5da58b4675",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f806968982fd4239827d39246c2a27f0",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.650%20RIC",
-   "key": "inpa:f806968982fd4239827d39246c2a27f0",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:db5986409f2e434b9f95bdd5b39395cc",
-   "inpaId": "db5986409f2e434b9f95bdd5b39395cc",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO CNR N. 367.651 RIC",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "profilo": "Tecnologo III livello professionale",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 15,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CNR N. 367.651 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 15 UNITÀ DI PERSONALE CON PROFILO DI TECNOLOGO III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI I DIPARTIMENTI DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "mansioni": "",
-   "titoliStudio": "Per i candidati non cittadini italiani e non titolari dello  status di rifugiato o di protezione sussidiaria, il godimento dei diritti civili e politici è riferito  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero Diploma di Laurea del Vecchio ordinamento  equiparato;  il titolo di studio posseduto dovrà essere inserito con…",
-   "requisiti": "sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro che siano titolari del diritto di…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/eaf5d971-ebc7-4e4f-bf2e-b4abae9d9a9f",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db5986409f2e434b9f95bdd5b39395cc",
-   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.651%20TEC",
-   "key": "inpa:db5986409f2e434b9f95bdd5b39395cc",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:8e655176736d4d3c94abcf1ae51ffcb8",
-   "inpaId": "8e655176736d4d3c94abcf1ae51ffcb8",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER LA MANIFESTAZIONE D’INTERESSE PER L’ASSUNZIONE A TEMPO DETERMINATO AI SENSI DELL’ART. 90 DEL D.LGS 267/2000 (T.U.E.L.) DI N. 2 ISTRUTTORI AMMINISTRATIVI N. 1 A TEMPO PIENO E N. 1 A TEMPO PARZIALE 50% PRESSO L’UFFICIO DI SUPPORTO AGLI ORGANI POLITICI (STAFF SINDACO)",
-   "ente": "Comune di Cosenza",
-   "profilo": "istruttore amministrativo",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-11-30",
-   "pubblicazione": "2026-11-10",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "n. 2 unità di cui n. 1 a tempo pieno e n. 1 a tempo parziale 50% profilo “Istruttore amministrativo” con funzioni di supporto per la gestione dei flussi documentali e delle attività di segreteria dell’Uffi cio di Staff del Sindaco.",
-   "mansioni": "assunzione a tempo determinato, ai sensi dell’art. 90 del D.Lgs. n. 267/2000, di n. 2 unità di cui n. 1 a tempo pieno e n. 1 a tempo parziale 50% profilo “Istruttore amministrativo” con funzioni di supporto per la gestione dei flussi documentali e delle attività di segreteria dell’Uffi cio di Staff del Sindaco.",
-   "titoliStudio": "essere in possesso di un diploma di scuola secondaria di secondo grado di durata quinquennale  (diploma di maturità).\nI candidati in possesso di un titolo di studio conseguito all’estero possono  chiedere l’ammissione alla selezione con riserva in attesa del riconoscimento di equivalenza del titolo  di studio, dichiarando espressamente nella domanda di partecipazione di aver avviato l’iter  procedurale previsto…",
-   "requisiti": "2547, risulta legittimo conferire gli incarichi de quo mediante avviso pubblico di selezione a nulla  rilevando che l’Amministrazione non abbia preventivamente effettuato una ricognizione delle  professionalità interne volta ad accertare la presenza in organico di soggetti cui conferire il medesimo  incarico, ai quali, ovviamente, non è preclusa la partecipazione qualora ne abbiano i requisiti;\nGli incarichi, connotati da carattere fiduciario, sar anno conferiti a soggetti individuati direttamente  dal Sindaco sulla base dei curricula presentati da coloro che, in possesso dei requisiti richiesti al  successivo art. 2, abbiano manifestato…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/b6c08eeb-c0cb-4fbc-9e1c-a85250eef6fd",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8e655176736d4d3c94abcf1ae51ffcb8",
-   "linkEnte": "https://www.comune.cosenza.it/",
-   "key": "inpa:8e655176736d4d3c94abcf1ae51ffcb8",
-   "primaVista": "2026-11-13",
+   "linkBando": "https://portale.inpa.gov.it/api/media/afdc92ee-4c47-4133-aeca-37b7aa94fcc6",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2482cb63baaa40bb8e8d4d768c0cf44a",
+   "linkEnte": "https://www.provincia.catanzaro.it/",
+   "key": "inpa:2482cb63baaa40bb8e8d4d768c0cf44a",
+   "primaVista": "2026-12-02",
    "entiMonitorati": [
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
   },
   {
-   "id": "inpa:9d258876e09e4746a8d7150aec62e5d0",
-   "inpaId": "9d258876e09e4746a8d7150aec62e5d0",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "PROCEDURA COMPARATIVA PUBBLICA PER TITOLI PER L’INDIVIDUAZIONE DI ESPERTI ESTERNI DESTINATARI DI INCARICHI D’INSEGNAMENTO DI PROPEDEUTICA MUSICALE UTILE PER L’APPROCCIO STRUMENTALE SECONDO LE METODOLOGIE PIU’ ADEGUATE PER L’EDUCAZIONE MUSICALE DEI BIMBI",
-   "ente": "Conservatorio Statale di Musica P.I. Tchaikovsky",
-   "profilo": "DOCENTE",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-01",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo determinato",
-   "descrizione": "PROCEDURA COMPARATIVA PUBBLICA PER TITOLI PER L’INDIVIDUAZIONE DI ESPERTI ESTERNI DESTINATARI DI INCARICHI D’INSEGNAMENTO DI PROPEDEUTICA MUSICALE UTILE PER L’APPROCCIO STRUMENTALE SECONDO LE METODOLOGIE PIU’ ADEGUATE PER L’EDUCAZIONE MUSICALE DEI BIMBI",
-   "mansioni": "attività specifica artistico -professionale attinente all’ambito professionale dell’insegnamento  richiesto: la documentazione artistica sarà valutata con riguardo alla rilevanza performativa, ai  programmi d’insegnamento previsti per la disciplina, al con testo e per la tipologia di Ente nel  quale l’attività dichiarata è stata svolta.",
-   "titoliStudio": "6) diploma di Conservatorio (o Istituto Musicale Pareggiato) ovvero Diploma Accademico di 2° livello per l'insegnamento cui si riferisce l’incarico;\n7) diploma di abilitazione rilasciato della “European Suzuki Association” – ESA (almeno I° livello);\nDiploma di conservatorio",
-   "requisiti": "Possono presentare domanda studiosi o esperti esterni, italiani e stranieri di specifica qualificazione, comprovata dal possesso di titoli artistici/professionali e didattici attinenti alla disciplina oggetto dell’insegnamento cui è destinato il contratto.\nIn particolare, per l’ammissione alla selezione è richiesto il possesso dei seguenti requisiti:\n1) cittadinanza italiana o straniera;\n2) età non inferiore agli anni 18;\n3) idoneità fisica all’impiego;\n4) godimento dei diritti civili e politici. I candidati stranieri devono godere dei diritti civili e politici anche negli Stati di…",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/PROC_COMP_NUOVO_signed_prot.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9d258876e09e4746a8d7150aec62e5d0",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/conservatorio-statale-di-musica-pi-tchaikovsky-concorso-docente-catanzaro-2026-13"
-   ],
-   "key": "inpa:9d258876e09e4746a8d7150aec62e5d0",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [
-    "AFAM – Altri Conservatori e Accademie in Calabria",
-    "AFAM – Conservatorio \"P.I. Tchaikovsky\" di Nocera Terinese"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:39dad351fc594522bc7ad0831352a050",
-   "inpaId": "39dad351fc594522bc7ad0831352a050",
+   "id": "inpa:81e5b56e1b9c475080a951ef2608cca4",
+   "inpaId": "81e5b56e1b9c475080a951ef2608cca4",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FL PER SSUNZIONE A TEMPO PARZIALE E INDETERMINATO DI N. 1 \"FUNZIONARIO AMM.VO-CONTABLE.AREA DEI FUNZI. E EQ",
-   "ente": "Comune di Lamezia Terme",
-   "profilo": "FUNZIONARIO AMMINISTRATIVO CONTABILE",
+   "titolo": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
+   "ente": "Comune di Vibo Valentia",
+   "profilo": "DIRIGENTE AREA TECNICA",
    "sedi": [
-    "Catanzaro"
+    "Vibo Valentia"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-01",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL'ASSUNZIONE A TEMPO PARZIALE E INDETERMINATO DI N. 1 \"FUNZIONARIO AMMINISTRATIVO-CONTABILE\" – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE PRESSO IL COMUNE DI LAMEZIA TERME.",
-   "mansioni": "",
-   "titoliStudio": "· in possesso di titolo di studio specifico previsto per l'assunzione con il ruolo di Funzionario Amministrativo-contabile ;\n· il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo che lo ha rilasciato con relativa sede);",
-   "requisiti": "La procedura di cui al presente avviso è riservata a coloro che sono: \n· interessati all’assunzione a tempo parziale e indeterminato presso il Comune di Lamezia Terme, con la qualifica di Funzionario Amministrativo-contabile – Area dei Funzionari e dell'Elevata Qualificazione; \n· collocati utilmente in graduatorie in corso di validità, approvate da Enti del Comparto Funzioni Locali, in seguito all’espletamento di concorsi pubblici per la copertura di posti a tempo determinato o indeterminato, pieno o parziale, per l'Area e profilo professionale corrispondenti a quelli che questo Ente deve…",
+   "scadenza": "2027-01-01",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
+   "mansioni": " patente di guida: è richiesto il possesso della patente di guida di tipo B, in quanto  l'ordinaria attività di servizio comporta la necessità di effettuare spostamenti sul  territorio comunale anche in maniera rapida e autonoma con i mezzi dell'Ente.",
+   "titoliStudio": " essere in possesso della q ualifica di dirigente in enti e strutture pubbliche non  ricomprese nel campo di applicazione dell'articolo 1, comma 2, del decreto legislativo 30  marzo 2001, n. 165, muniti del diploma di laurea, che hanno svolto per almeno due anni le  funzioni dirigenziali;\n aver ricoperto incarichi dirigenziali o equiparati in amministrazioni pubbliche per un  periodo non inferiore a cinque anni…",
+   "requisiti": "Requisiti per l’ammissione al concorso\nAl concorso possono partecipare i candidati di ambo i sessi in possesso dei requisiti di  seguito indicati, che devono essere posseduti alla data di scadenza del termine stabilito per  la presentazione della domanda di partecipazione e all'atto della sottoscrizione del contratto  individuale di lavoro, fatte salve le specifiche disposizioni previste per i titoli di studio  conseguiti all'estero.\nRequisiti generali:\na) cittadinanza italiana o possesso dei requisiti previsti dall'articolo 38, commi 1, 2 e\n3-bis, del decreto legislativo 30 marzo 2001, n. 165;  b) avere un’età non inferiore agli anni 18 e…",
    "prove": "Per titoli e esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/ecad12c5-a5ef-4ba7-9a85-9f97c75fa257",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=39dad351fc594522bc7ad0831352a050",
-   "linkEnte": "https://www.comune.lamezia-terme.cz.it/it",
-   "key": "inpa:39dad351fc594522bc7ad0831352a050",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:a1d0ba898328481f96369af64be01d38",
-   "inpaId": "a1d0ba898328481f96369af64be01d38",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FL PER ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 \"FUNZIONARIO AMMINISTRATIVO\" – AREA DEI FUNZIONARI E EQ",
-   "ente": "Comune di Lamezia Terme",
-   "profilo": "FUNZIONARIO AMMINISTRATIVO",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-01",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 \"FUNZIONARIO AMMINISTRATIVO\" – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE PRESSO IL COMUNE DI LAMEZIA TERME.",
-   "mansioni": "",
-   "titoliStudio": "· in possesso di titolo di studio specifico previsto per l'assunzione con il ruolo di Funzionario Amministrativo ;\n· il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo che lo ha rilasciato con relativa sede);",
-   "requisiti": "La procedura di cui al presente avviso è riservata a coloro che sono: \n· interessati all’assunzione a tempo pieno e indeterminato presso il Comune di Lamezia Terme, con la qualifica di Funzionario Amministrativo – Area dei Funzionari e dell'Elevata Qualificazione; \n· collocati utilmente in graduatorie in corso di validità, approvate da Enti del Comparto Funzioni Locali, in seguito all’espletamento di concorsi pubblici per la copertura di posti a tempo determinato o indeterminato, pieno o parziale, per l'Area e profilo professionale corrispondenti a quelli che questo Ente deve ricoprire…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/c6a2ab3d-5a16-4675-8cd0-4f26b8e603ce",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a1d0ba898328481f96369af64be01d38",
-   "linkEnte": "https://www.comune.lamezia-terme.cz.it/it",
-   "key": "inpa:a1d0ba898328481f96369af64be01d38",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:3e96f65f29134bdb92c78fc19cdd15c9",
-   "inpaId": "3e96f65f29134bdb92c78fc19cdd15c9",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Ruolo Normale Nomina Diretta EI 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 60,
-   "scadenza": "2026-12-01",
-   "pubblicazione": "2026-11-02",
-   "contratto": "",
-   "descrizione": "Concorso, per titoli ed esami, per la nomina di 60 Tenenti in servizio permanente nei ruoli normali dell’Esercito",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/a299846c-8703-47d0-a3ea-d881ef0e4924",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e96f65f29134bdb92c78fc19cdd15c9",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:3e96f65f29134bdb92c78fc19cdd15c9",
-   "primaVista": "2026-11-13",
+   "linkBando": "https://portale.inpa.gov.it/api/media/7f0febbf-45fc-4252-82c4-559128e073d5",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=81e5b56e1b9c475080a951ef2608cca4",
+   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=23608&ispea=False&anno=2026&idsezione=70&permalink",
+   "key": "inpa:81e5b56e1b9c475080a951ef2608cca4",
+   "primaVista": "2026-12-02",
    "entiMonitorati": [
-    "Esercito Italiano"
+    "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
-   "categoria": "forze"
+   "categoria": "calabria"
   },
   {
    "id": "inpa:47212609897a485c893f3cc244102eb0",
@@ -1586,6 +1167,68 @@
    "categoria": "istruzione"
   },
   {
+   "id": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
+   "inpaId": "4b025e074b2e45ec8d8c4289aaa4190f",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Avviso Pubblico di stabilizzazione, ai sensi dell’art. 3 comma 5 del D.L. 44/2023, convertito in Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso, per…",
+   "ente": "Comune di Gerace",
+   "profilo": "FUNZIONARIO ESPERTO IN COJNTABILITA'",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-11",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Avviso Pubblico di stabilizzazione, ai sensi dell’art. 3 comma 5 del D.L. 44/2023, convertito in Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso, per la copertura, a tempo parziale ( 18 ore settimanali) e indeterminato, di n. 1 posto nel profilo professionale di “ Funzionario esperto in contabilità pubblica e rendicontazione fondi europei” - Area dei funzionari e dell’elevata qualificazione, da assegnare al Settore 2 Finanziario - Tributi.",
+   "mansioni": "I dati forniti verranno utilizzati per la gestione del procedimento di reclutamento di personale  nell’ambito dell’esecuzione dei compiti di interesse pubblico del Comune di Gerace o comunque  connessi all’esercizio dei propri pubblici poteri.",
+   "titoliStudio": "Responsabile della struttura presso la quale presta servizio, da allegare alla domanda, a pena di  esclusione, nella apposita sezione “Allegati” del portale “InPA”;  e) possesso del seguente titolo di studio:\na) diploma di laurea (DL) conseguito secondo gli ordinamenti didattici previgenti al D.M.\n Giurisprudenza;  o titoli equipollenti ai sensi delle vigenti disposizioni di legge;  ovvero:  b) laurea…",
+   "requisiti": "Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a  tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso,  per la copertura, a tempo parziale ( 18 ore settimanali) e indeterminato, di n. 1 posto nel profilo  professionale di “ Funzionario esperto in contabilità pubblica e rendicontazione fondi europei”\nSono ammessi a partecipare alla presente selezione i dipendenti in servizio con rapporto di lavoro a  tempo determinato presso il Comune di Gerace, in possesso dei requisiti di seguito indicati, a pena di  esclusione:\n1.1 – Requisiti generali:  a)…",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/eec97086-accc-4789-bd13-0a03cefa7e5a",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4b025e074b2e45ec8d8c4289aaa4190f",
+   "linkEnte": "",
+   "key": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:14a584d9dd954872b0696efbe9f05642",
+   "inpaId": "14a584d9dd954872b0696efbe9f05642",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "COMUNE DI CENTRACHE – Avviso di stabilizzazione di n. 1 Istruttore Direttivo Tecnico, a tempo indeterminato e part-time (12 ore settimanali), ai sensi dell’art. 3, comma 5, del D.L. n. 44/2023",
+   "ente": "Comune di Centrache",
+   "profilo": "specialista tecnico",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-11",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Procedura riservata di stabilizzazione di n. 1 Istruttore Direttivo Tecnico – Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e part-time (12 ore settimanali), ai sensi dell’art. 3, comma 5, del D.L. n. 44/2023.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "La stabilizzazione è subordinata al previo colloquio selettivo e all’esito positivo della valutazione dell’attività lavorativa svolta.\nPer i requisiti di partecipazione, i termini e le modalità di presentazione delle domande si rinvia all’avviso allegato.",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/c5045ce8-9ed9-4e3f-b2bc-2c2233ed53a1",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=14a584d9dd954872b0696efbe9f05642",
+   "linkEnte": "https://comune.centrache.cz.it/",
+   "key": "inpa:14a584d9dd954872b0696efbe9f05642",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:6bb023febd8045f4862270d679a8c51d",
    "inpaId": "6bb023febd8045f4862270d679a8c51d",
    "fonti": [
@@ -1695,7 +1338,7 @@
    "fonti": [
     "inPA"
    ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Lettering a.a. 2026-2027",
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Grafica Multimediale a.a. 2026-2027",
    "ente": "Accademia di Belle Arti Reggio Calabria",
    "profilo": "Esperto Esterno disciplina di GRAFICHE MULTIMEDIALI",
    "sedi": [
@@ -2065,6 +1708,38 @@
    "categoria": "sanita"
   },
   {
+   "id": "cp:universita-della-calabria-di-rende-concorso-ricercatore-cosenza-2026-6",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università della Calabria di Rende, 3 ricercatore",
+   "ente": "Università della Calabria di Rende",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-12",
+   "pubblicazione": "",
+   "descrizione": "Procedure di selezione per la copertura di tre posti di ricercatore a tempo determinato in tenure track, vari GSD e Dipartimenti. (GU n.92 del 27-11-2026)",
+   "link": "https://www.concorsipubblici.com/universita-della-calabria-di-rende-concorso-ricercatore-cosenza-2026-6",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "Il ricercatore dovrà svolgere attività didattica in insegnamenti afferenti al settore scientifico disciplinare\nGE0S-03/A - Geografia Fisica e Geomorfologia attivati nei corsi di laurea triennale e magistrale oltre che di  dottorato di Ricerca ed eventuali M aster di I e II livello, in base all'offerta formativa erogata e alla  programmazione didattica secondo la disciplina del Regolamento sui compiti didattici dei…",
+   "titoliStudio": "Dottorato di ricerca",
+   "requisiti": "Dottore di ricerca.",
+   "prove": "Discussione pubblica.",
+   "candidatura": "https://pica.cineca.it/unical/",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/dr_1357_2026_bando_un_rtt_dibest_piano_straordinario_no_pnrr_.pdf",
+   "key": "t:universita della calabria di rende|2026-12-12|",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "Università della Calabria (UniCal)"
+   ],
+   "categoria": "istruzione"
+  },
+  {
    "id": "inpa:4383ed3c94f64723a12017dd88b2c16e",
    "inpaId": "4383ed3c94f64723a12017dd88b2c16e",
    "fonti": [
@@ -2100,6 +1775,39 @@
    "primaVista": "2026-11-14",
    "entiMonitorati": [],
    "categoria": "comuni"
+  },
+  {
+   "id": "inpa:152bec64eeb1471c8fd453b0791e45a0",
+   "inpaId": "152bec64eeb1471c8fd453b0791e45a0",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO PER TITOLI E COLLOQUIO, PER LA FORMAZIONE DI UNA GRADUATORIA DI IDONEI PER IL CONFERIMENTO DI N. 1 INCARICO DI LAVORO A TEMPO PIENO E DETERMINATO, PER LA DURATA DI N. 1 ANNO, EVENTUALMENTE PROROGABILE, NEL PROFILO DIRIGENZIALE CON SPECIFICHE COMPETENZE IN MATERIA DI COMUNICAZIONE…",
+   "ente": "Azienda Ospedaliera di Cosenza",
+   "profilo": "DIRIGENTE AMMINISTRATIVO/DIRIGENTE TECNICO",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-14",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "AVVISO PUBBLICO PER TITOLI E COLLOQUIO, PER LA FORMAZIONE DI UNA GRADUATORIA DI IDONEI PER IL CONFERIMENTO DI N. 1 INCARICO DI LAVORO A TEMPO PIENO E DETERMINATO, PER LA DURATA DI N. 1 ANNO, EVENTUALMENTE PROROGABILE, NEL PROFILO DIRIGENZIALE CON SPECIFICHE COMPETENZE IN MATERIA DI COMUNICAZIONE ISTITUZIONALE, INFORMAZIONE E UFFICIO STAMPA DELL'AZIENDA OSPEDALIERA DI COSENZA.",
+   "mansioni": "150 e ss.mm.ii., per quanto attiene alle attività di  informazione e comunicazione delle pubbliche amministrazioni.\nattività di informazione e rapporti con gli organi di stampa;\nattività di supporto agli affari generali, raccordo tra strutture aziendali e coordinamento delle  iniziative istituzionali trasversali.",
+   "titoliStudio": "Diploma di laurea in:\nI candidati che hanno conseguito il titolo di studio all’estero dovranno allegare idonea documentazione attestante il riconoscimento del proprio titolo di studio con quello italiano richiesto ai fini dell’ammissione, in conformità della vigente normativa nazionale e comunitaria ed indicare gli estremi del Decreto Ministeriale di riconoscimento",
+   "requisiti": "A) REQUISITI GENERALI \n1. essere in possesso della cittadinanza italiana, o cittadinanza di uno dei paese membri dell’Unione Europea, o cittadinanza equiparata ai sensi della vigente normativa; \n2. godimento dei diritti civili e politici. Non possono accedere agli impieghi coloro che sono stati esclusi dall’elettorato politico; \n3. non essere stato destituito o dispensato dall'impiego presso una pubblica amministrazione per persistente insufficiente rendimento o dichiarato decaduto per aver conseguito la nomina o l'assunzione mediante la produzione di documenti falsi o viziati da nullità…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/a3beea5c-f78a-4ef0-8c53-7b0da7f94594",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=152bec64eeb1471c8fd453b0791e45a0",
+   "linkEnte": "www.aocosenza.it",
+   "key": "inpa:152bec64eeb1471c8fd453b0791e45a0",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "Azienda Ospedaliera di Cosenza"
+   ],
+   "categoria": "sanita"
   },
   {
    "id": "inpa:25de84d747884932b7c78cb867038ca9",
@@ -2238,6 +1946,37 @@
     "CNR"
    ],
    "categoria": "aziende"
+  },
+  {
+   "id": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
+   "inpaId": "88e25f2f82ad4ff4b60da8511a30b90a",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI…",
+   "ente": "Comune di Praia a Mare",
+   "profilo": "funzionario psicologo",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-15",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI CHE ABBIANO I REQUISITI PREVISTI DALL’ARTICOLO 3, COMMA 5° DEL DECRETO LEGGE N. 44/2023, CONVERTITO IN LEGGE N. 74/2023.",
+   "mansioni": "Pertanto, la figura professionale assunta dovrà svolgere  attività attinente all’ambito del “Sostegno all’inclusione sociale e lotta alla Povertà”.",
+   "titoliStudio": "Tale disposizione non si applica  laddove sia stata già conseguita la riabilitazione alla data di scadenza del concorso;  f) essere in possesso del seguente titolo di studio:\nDiploma di laurea (DL) previgente al DM 509/99 V.O. in psicologia;\nLaurea Magistrale in Psicologia – LM-51;",
+   "requisiti": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI CHE ABBIANO I REQUISITI PREVISTI DALL’ARTICOLO 3, COMMA 5° DEL DECRETO LEGGE N. 44/2023, CONVERTITO IN LEGGE N. 74/2023.",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/bfbc73a9-397e-4470-9677-fa344372a08b",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88e25f2f82ad4ff4b60da8511a30b90a",
+   "linkEnte": "",
+   "key": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:44db8f62413647f58343278827bb4530",
@@ -2472,6 +2211,37 @@
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
+  },
+  {
+   "id": "inpa:f3e7867f4d0e4d758dfc88c2a013392b",
+   "inpaId": "f3e7867f4d0e4d758dfc88c2a013392b",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI SELEZIONE PER UN INCARICO, EX ART. 110 - COMMA 1 - D.LGS. 267/2000, A TEMPO DETERMINATO E PART-TIME (18 ORE SETTIMANALI), DI UN \"FUNZIONARIO AMMINISTRATIVO\", AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE PRESSO L’ AREA AMMINISTRATIVA DEL COMUNE DI SAN VITO SULLO IONIO – INDIZIONE",
+   "ente": "Comune di San Vito sullo Ionio",
+   "profilo": "AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE PRESSO L’ AREA AMMINISTRATIVA",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-16",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "AVVISO DI SELEZIONE PER UN INCARICO, EX ART. 110 - COMMA 1 - D.LGS. 267/2000,\nA TEMPO DETERMINATO E PART-TIME (18 ORE SETTIMANALI), DI UN\n\"FUNZIONARIO AMMINISTRATIVO\", AREA DEI FUNZIONARI E DELLA ELEVATA\nQUALIFICAZIONE PRESSO L’ AREA AMMINISTRATIVA DEL COMUNE DI SAN VITO\nSULLO IONIO – INDIZIONE",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "Funzionario Amministrativo, mediante procedura selettiva intesa ad accertare il possesso  di comprovata esperienza e professionalità;\nl'art. 110, comma 1, del D.Lgs. n. 267/2000, che disciplina il conferimento di  incarichi a contratto a tempo determinato per la copertura di posti di responsabili  dei servizi o degli uffici, previa selezione pubblica finalizzata all'accertamento della  comprovata esperienza pluriennale e della specifica professionalità nelle materie  oggetto dell'incarico;\nDI APPROVARE l'avviso di selezione pubblica allegato al presente  provvedimento quale parte integrante e sostanziale, contenente i requisiti di …",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/d1460d5b-f53a-483d-8af6-c2e4f74b45eb",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f3e7867f4d0e4d758dfc88c2a013392b",
+   "linkEnte": "",
+   "key": "inpa:f3e7867f4d0e4d758dfc88c2a013392b",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:0376e4aa99d44d748d7cebaf42e7f5a5",
@@ -3570,10 +3340,306 @@
    "categoria": "altro"
   },
   {
+   "id": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
+   "inpaId": "ab9d4c81c8924e58aad084a4733dcbdf",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AUFP EI 2026",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 80,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-11-30",
+   "contratto": "",
+   "descrizione": "Concorso per titoli ed esami per 80 (ottanta) allievi al 16° corso allievi ufficiali in ferma prefissata (A.U.F.P.) dell’Esercito per la nomina a Tenenti in ferma prefissata ausiliari del ruolo normale, o Sottotententi ausiliari del ruolo speciale",
+   "mansioni": "Sul portale unico del reclutamento (d i seguito denominato inPA), raggiungibile all’indirizzo  www.inpa.gov.it, verrà pubblicato il presente bando di concorso, i termini per la presentazione  delle domande, il reindirizzamento al portale dei concorsi on -line del Ministero della difesa per le  attività di cui al comma 2; nel portale inPA, inoltre, potranno essere inserite ulteriori informazioni,  comprese quelle…",
+   "titoliStudio": "1) n. 3 (tre) posti per laurea magistrale in ingegneria delle telecomunicazioni, ingegneria  elettronica ovvero in informatica, ingegneria informatica e sicurezza informatica;\n2) n. 2 (due) posti per laurea magistrale in ingegneria meccanica;\n3) n. 10 (dieci) posti per laurea magistrale in ingegneria civile, ingegneria edile e in  architettura e ingegneria edile-architettura;",
+   "requisiti": "Requisiti di partecipazione\nEventuali aumenti dei limiti di età  previsti dalle vigenti disposizioni di legge per l’ammissione ai pubblici impieghi non trovano  applicazione;  b. sono in possesso della cittadinanza italiana;  c. godono dei diritti civili e politici;  d. non sono stati destituiti, dispensati o dichiarati decaduti dall’impiego presso una Pubblica\nAltresì, per il concorrente già  abilitato alla professione in territorio nazionale sarà sufficiente presentare un’autocertificazione di  iscrizione all’Albo Nazionale Professionale.\nIl difetto anche di uno soltanto dei requisiti di cui al presente articolo, determinerà l’esc lusione…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/7521f632-0023-47dc-92e8-30bc0c068f8f",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf",
+   "linkEnte": "https://concorsi.difesa.it",
+   "key": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "Esercito Italiano"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:9f3cd9ae269a412cabce95564da248c3",
+   "inpaId": "9f3cd9ae269a412cabce95564da248c3",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.644 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 3,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.644 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE UMANE E SOCIALI, PATRIMONIO CULTURALE (DSU) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
+   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/8b38f3f6-eb94-4f2a-85e1-57d6d82246c7",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.644%20RIC",
+   "key": "inpa:9f3cd9ae269a412cabce95564da248c3",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:37a0ceebe21b4e9f8508d52d8aef2c23",
+   "inpaId": "37a0ceebe21b4e9f8508d52d8aef2c23",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.645 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 4,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.645 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 4 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO SCIENZE CHIMICHE E TECNOLOGIE DEI MATERIALI (DSCTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "Le attività di ricerca nelle aree comprendono metodi sperimentali di sintesi, analitici,  spettroscopici, strutturali e cristallografici, teorico-computazionali, sviluppo di metodologie  e strumentazione avanzata, per lo studio e l’applicazione di molecole, materiali e processi  chimici, in un contesto di integrazione interdisciplinare nel quale l’elevata qualificazione e  le solide competenze nelle scienze…",
+   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/6a20e86a-1698-44d7-8b08-a546e8043d1e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.645%20RIC",
+   "key": "inpa:37a0ceebe21b4e9f8508d52d8aef2c23",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:8820e7d3f4d64f2ab42f5e67a37fbcdc",
+   "inpaId": "8820e7d3f4d64f2ab42f5e67a37fbcdc",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.646 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 6,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.646 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI INGEGNERIA, ICT E TECNOLOGIE PER L’ENERGIA E I TRASPORTI (DIITET) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
+   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2ef9a1b8-91a4-4236-9477-1fec7c542ada",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.646%20RIC",
+   "key": "inpa:8820e7d3f4d64f2ab42f5e67a37fbcdc",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:5f72a0fc8f5d48c1b7611a5977aa69bc",
+   "inpaId": "5f72a0fc8f5d48c1b7611a5977aa69bc",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.647 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 3,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.647 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIOMEDICHE (DSBM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
+   "titoliStudio": "5  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca, istanza di riconoscimento…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro che…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/d60192c2-a88b-4fd1-bb22-47328bf1a3cd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f72a0fc8f5d48c1b7611a5977aa69bc",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.647%20RIC",
+   "key": "inpa:5f72a0fc8f5d48c1b7611a5977aa69bc",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:b468aade966746e7b3ce74d2d179a2d1",
+   "inpaId": "b468aade966746e7b3ce74d2d179a2d1",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.648 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 3,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.648 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIO-AGROALIMENTARI (DISBA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
+   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/90c80b3f-88ea-4212-ad0b-b0ee34118437",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b468aade966746e7b3ce74d2d179a2d1",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.648%20RIC",
+   "key": "inpa:b468aade966746e7b3ce74d2d179a2d1",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:efbbb3dc5ae549fc976910b0c0f58977",
+   "inpaId": "efbbb3dc5ae549fc976910b0c0f58977",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.649 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 8,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.649 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 8 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE FISICHE E TECNOLOGIE DELLA MATERIA (DSFTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
+   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2a7bc583-dcfc-4d2f-a3d4-fce7117efebf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=efbbb3dc5ae549fc976910b0c0f58977",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.649%20RIC",
+   "key": "inpa:efbbb3dc5ae549fc976910b0c0f58977",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:f806968982fd4239827d39246c2a27f0",
+   "inpaId": "f806968982fd4239827d39246c2a27f0",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.650 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Ricercatore III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 6,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.650 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE DI SCIENZE DEL SISTEMA TERRA E TECNOLOGIE PER L’AMBIENTE (DSSTTA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "esperienze formative e competenze acquisite nel corso dell’attività di ricerca e durante  eventuali periodi all’estero;\nSaranno valutate le esperienze formative e le c ompetenze acquisite ne l corso dell’attività di  ricerca e durante eventuali periodi all’estero, il percorso professionale e i risultati conseguiti, con  un giudizio complessivo motivato entro il limite massimo di 12 punti;",
+   "titoliStudio": "5  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero del Diploma di Laurea del Vecchio ordinamento  equiparato.  il titolo di studio posseduto dovrà essere inserito con l’indicazione della esatta  denominazione, tipologia (LM, LS, DL) e della classe di laurea, la data di conseguimento,  l’Università che lo ha rilasciato;\nRicerca,…",
+   "requisiti": "7094 - del 05/10/2026 con cui  sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’ art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/ba429193-60ca-4c11-ae05-1b5da58b4675",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f806968982fd4239827d39246c2a27f0",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.650%20RIC",
+   "key": "inpa:f806968982fd4239827d39246c2a27f0",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:db5986409f2e434b9f95bdd5b39395cc",
+   "inpaId": "db5986409f2e434b9f95bdd5b39395cc",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO CNR N. 367.651 RIC",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "profilo": "Tecnologo III livello professionale",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 15,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO CNR N. 367.651 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 15 UNITÀ DI PERSONALE CON PROFILO DI TECNOLOGO III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI I DIPARTIMENTI DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "mansioni": "",
+   "titoliStudio": "Per i candidati non cittadini italiani e non titolari dello  status di rifugiato o di protezione sussidiaria, il godimento dei diritti civili e politici è riferito  al Paese di cittadinanza;  f) possesso della Laurea Magistrale (DM 270/04) ovvero possesso della Laurea\nSpecialistica (DM 509/99) ovvero Diploma di Laurea del Vecchio ordinamento  equiparato;  il titolo di studio posseduto dovrà essere inserito con…",
+   "requisiti": "sono stati forniti specifici orientamenti interpretativi in merito all’individuazione dei soggetti  ammessi a partecipare alle procedure di selezione ai sensi dell’art. 1, comma 312, della legge 30  dicembre 2025, n. 199 e alla natura dei rapporti di lavoro rilevanti ai fini del possesso dei requisiti  previsti dalla medesima disposizione;\nPer l’ammissione al concorso sono richiesti i seguenti requisiti:  a) cittadinanza di uno degli Stati membri dell’Unione Europea; possono altresì partecipare i  familiari dei cittadini degli Stati membri dell’Unione Europea non aventi la cittadinanza di  uno Stato membro che siano titolari del diritto di…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/eaf5d971-ebc7-4e4f-bf2e-b4abae9d9a9f",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db5986409f2e434b9f95bdd5b39395cc",
+   "linkEnte": "https://selezionionline.cnr.it/jconon/call-detail?callCode=367.651%20TEC",
+   "key": "inpa:db5986409f2e434b9f95bdd5b39395cc",
+   "primaVista": "2026-11-30",
+   "entiMonitorati": [
+    "CNR"
+   ],
+   "categoria": "aziende"
+  },
+  {
    "id": "inpa:388cf25d4b854fc6bc87e3e5f8c9893f",
    "inpaId": "388cf25d4b854fc6bc87e3e5f8c9893f",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -3588,7 +3654,7 @@
    "scadenza": "2026-12-30",
    "pubblicazione": "2026-10-31",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Conservatorio di Musica Stanislao Giacomantonio di Cosenza indice un concorso pubblico, per esami e titoli, per la formazione di una graduatoria di istituto finalizzata alla copertura di 1 posto a tempo pieno e indeterminato di funzionario, settore amministrativo-gestionale, Area dei Funzionari.\nPer partecipare serve una laurea, almeno triennale, in ambito economico-aziendale o economia e commercio, nelle classi previste dal bando. L'esame prevede una prova scritta tecnica, un questionario comportamentale a risposta multipla e prove orali.",
+   "descrizione": "Concorso pubblico, per esami e titoli , per l’assunzione di n. 1 unità a tempo indeterminato e pieno di personale del profilo di Funzionario amministrativo – gestionale di cui al CCNL Istruzione e Ricerca – comparto AFAM del 18/01/2024",
    "mansioni": "Per come previsto nell’Allegato I - “Declaratoria delle aree del sistema di classificazione del personale  tecnico e amministrativo dell’AFAM” del CCNL del comparto AFAM sottoscritto il 18 gennaio 2024, sono  indicate le relative specifiche professionali:\nLa prova scritta di carattere tecnico e la prova comportamentale scritta si svolgerà in modalità digitale,  utilizzando la strumentazione messa a disposizione…",
    "titoliStudio": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77) - Economia e commercio\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze economico-aziendali (84/S – LM-77)\nEconomia…",
    "requisiti": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\n- Economia aziendale\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77) - Economia e commercio\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze economico-aziendali (84/S – LM-77)",
@@ -3598,8 +3664,7 @@
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=388cf25d4b854fc6bc87e3e5f8c9893f",
    "linkEnte": "https://www.conservatoriocosenza.it/amministrazione-trasparente/concorsi/",
    "altriLink": [
-    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-funzionario-amministrativo",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-presso-il-conservatorio-di-musica-stanislao-giacomantonio-di-cosenza/"
+    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-funzionario-amministrativo"
    ],
    "key": "inpa:388cf25d4b854fc6bc87e3e5f8c9893f",
    "primaVista": "2026-11-13",
