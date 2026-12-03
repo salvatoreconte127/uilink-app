@@ -1,354 +1,153 @@
 {
- "aggiornato": "2026-12-02T00:02+00:00",
+ "aggiornato": "2026-12-03T05:19+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 106
+   "bandi": 107
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 42
+   "bandi": 47
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 17
+   "bandi": 19
   }
  },
- "totale": 111,
- "nuoviOggi": 7,
+ "totale": 112,
+ "nuoviOggi": 4,
  "bandi": [
   {
-   "id": "inpa:88413e80e14848859292ecf2054a6522",
-   "inpaId": "88413e80e14848859292ecf2054a6522",
+   "id": "inpa:eb8c2bf604294acab1010e8e863a99b4",
+   "inpaId": "eb8c2bf604294acab1010e8e863a99b4",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E FULL- TIME EX ART. 110, COMMA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUN-ZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO MANUTENTIVO",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "Funzionario tecnico - manutentivo",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-12-01",
-   "contratto": "tempo determinato",
-   "descrizione": "Selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Manutentivo del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (36 ore settimanali).",
-   "mansioni": "Igiene urbana: gestione dei servizi e delle attività di competenza comunale in materia  di igiene urbana.  d) Gli aspiranti inoltre devono essere in possesso di:",
-   "titoliStudio": "Funzione Pubblica 5 maggio 2004 recante \"Equiparazione dei diplomi di laurea secondo il vecchio  ordinamento alle nuove classi delle lauree specialistiche, a i fini della partecipazione ai concorsi  pubblici”;\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria…",
-   "requisiti": "2 - REQUISITI PER L’AMMISSIONE ALLA SELEZIONE\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria  per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M.\n1) cittadinanza italiana - tale requisito non è richiesto per i soggetti appartenenti alla Unione europea fatte  salve le eccezioni di cui al Decreto del Presidente del Consiglio dei Ministri 7 febbraio 1994;\n2) non aver riportato condanne penali o altre misure che, ai…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2e84b19e-a85a-460b-a919-6346777552f9",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88413e80e14848859292ecf2054a6522",
-   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
-   "key": "inpa:88413e80e14848859292ecf2054a6522",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "inpaId": "5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E PART-TIME 50% EX ART. 110, COM-MA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO URBANISTICA",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "Funzionario tecnico - urbanistica",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-12-01",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "E’ indetta una selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Urbanistica del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (18 ore settimanali).",
-   "mansioni": "",
-   "titoliStudio": "Funzione Pubblica 5 maggio 2004 recante \"Equiparazione dei diplomi di laurea secondo il vecchio  ordinamento alle nuove classi delle lauree specialistiche, a i fini della partecipazione ai concorsi  pubblici”;\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria…",
-   "requisiti": "2 - REQUISITI PER L’AMMISSIONE ALLA SELEZIONE\nPer poter essere ammessi alla selezione, gli aspiranti devono essere in possesso dei seguenti requisiti  soggettivi:  a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria  per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M.\n1) cittadinanza italiana - tale requisito non è richiesto per i soggetti appartenenti alla Unione europea fatte  salve le eccezioni di cui al Decreto del Presidente del Consiglio dei Ministri 7 febbraio 1994;\n2) non aver riportato condanne penali o altre misure che, ai…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/db41a6fa-57bb-4761-a42b-ca0fb3c54a0b",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
-   "key": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:a526b6f16c7340e3ab662cd7928fa2e1",
-   "inpaId": "a526b6f16c7340e3ab662cd7928fa2e1",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI –…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "Dirigente Medico",
-   "sedi": [
-    "Catanzaro",
-    "Crotone",
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 9,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-02",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA, DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla procedura  di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso (30 giorni)  decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul Portale del",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6ec9aabd-e0b0-4b59-831e-eb53aa9ed609",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a526b6f16c7340e3ab662cd7928fa2e1",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22763",
-   "key": "inpa:a526b6f16c7340e3ab662cd7928fa2e1",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:273076ec3fcb4709a036c9f4665b5a33",
-   "inpaId": "273076ec3fcb4709a036c9f4665b5a33",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA,…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "Dirigente Medico",
-   "sedi": [
-    "Cosenza",
-    "Catanzaro",
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 9,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-02",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA, DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla procedura  di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso (30 giorni)  decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul Portale del",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/d43a3b62-b4c5-48bf-a820-a33a0c7e0810",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=273076ec3fcb4709a036c9f4665b5a33",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22744",
-   "key": "inpa:273076ec3fcb4709a036c9f4665b5a33",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:2098eea527e84337b571b01a4cf98aad",
-   "inpaId": "2098eea527e84337b571b01a4cf98aad",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "CONCORSO PUBBLICO, PER TITOLI, PER IL RECLUTAMENTO DI 20 ALLIEVI CARABINIERI, IN QUALITÀ DI ATLETI, PER IL CENTRO SPORTIVO DELL’ARMA DEI CARABINIERI. 2^ ALIQUOTA - ANNO 2026.",
-   "ente": "Arma dei Carabinieri - Centro Nazionale Selezione e Reclutamento",
-   "profilo": "Allievi carabinieri in qualità di atleti per il Centro Sportivo dell'Arma dei Carabinieri",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 20,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-02",
-   "contratto": "",
-   "descrizione": "Concorso pubblico, per titoli, per il reclutamento di 20 allievi carabinieri, in qualità di atleti, per il centro sportivo dell’arma dei carabinieri. 2^ Aliquota - anno 2026",
-   "mansioni": "Resta impregiudicata, per l’Amministrazione, la facoltà, esercitabile in qualunque momento, di  revocare il presente bando di concorso, variare il numero dei posti, modificare o annullare le prove di  concorso, sospendere o rinviare lo svolgimento delle attività previste dal concorso o  l’incorporamento dei vincitori, prorogare il termine di presentazione delle domande del concorso  (fermo restando il termine di…",
-   "titoliStudio": "c) siano in possesso del diploma di istruzione secondaria di primo grado;  d) godano dei diritti civili e politici;  e) non siano stati condannati per delitti non colposi, anche con sentenza di applicazione di pena su  richiesta, a pena condizionalmente sospesa o con decreto penale di condanna o con il beneficio  della non menzione.\ntitolo di studio conseguito, ovvero autocertificazione secondo il modello in…",
-   "requisiti": "Resta impregiudicata, per l’Amministrazione, la facoltà, esercitabile in qualunque momento, di  revocare il presente bando di concorso, variare il numero dei posti, modificare o annullare le prove di  concorso, sospendere o rinviare lo svolgimento delle attività previste dal concorso o  l’incorporamento dei vincitori, prorogare il termine di presentazione delle domande del concorso  (fermo restando il termine di cui al successivo articolo 4, comma 1, per il possesso dei requisiti di\nRequisiti generali di partecipazione\nj) non siano stati sottoposti a misure di prevenzione;  k) siano in possesso del requisito dell’affidabilità di cui…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/7b149ed8-d389-4dd3-aacd-a25853de87de",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2098eea527e84337b571b01a4cf98aad",
-   "linkEnte": "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici",
-   "key": "inpa:2098eea527e84337b571b01a4cf98aad",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [
-    "Arma dei Carabinieri"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:2482cb63baaa40bb8e8d4d768c0cf44a",
-   "inpaId": "2482cb63baaa40bb8e8d4d768c0cf44a",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorso, per esami, per la copertura di n. 1 unità di personale a tempo indeterminato parziale (24 ore) inquadrata nell’area degli Istruttori – profilo professionale Istruttore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999.",
-   "ente": "Provincia di Catanzaro",
-   "profilo": "ISTRUTTORE SERVIZI AMMINISTRATIVI",
+   "titolo": "AVVISO PER LA STABILIZZAZIONE DEL PERSONALE PRECARIO PNRR PER LA COPERTURA RISERVATA AL PERSONALE A TEMPO DETERMINATO IN POSSESSO DEI REQUISITI DI LEGGE DI N. 1 POSTO – A TEMPO INDETERMINATO E PART-TIME (18 ORE SETTIMANALI) – APPARTENENTE ALL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE PROFILO…",
+   "ente": "Comune di San Vito sullo Ionio",
+   "profilo": "AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE PRESSO L’ AREA TECNICA",
    "sedi": [
     "Catanzaro"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-01",
+   "scadenza": "2026-12-14",
+   "pubblicazione": "2026-12-02",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "È indetto un concorso per esami, per l’assunzione, a tempo indeterminato parziale (24 ore), di n. 1 unità di personale, inquadrata nell’area degli Istruttori, profilo professionale Istrut-tore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999, iscritti negli elenchi di cui all’art. 8 della medesima legge, alla data di scadenza del termine di presentazione delle domande.",
+   "descrizione": "AVVISO PER LA STABILIZZAZIONE DEL PERSONALE PRECARIO PNRR PER LA COPERTURA RISERVATA AL PERSONALE A TEMPO DETERMINATO IN POSSESSO DEI REQUISITI DI LEGGE DI N. 1 POSTO – A TEMPO INDETERMINATO E PART-TIME AL 50% (18 ORE SETTIMANALI) – APPARTENENTE ALL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D), PROFILO PROFESSIONALE ISTRUTTORE DIRETTIVO TECNICO, PRESSO L’AREA TECNICA COMUNALE DEL COMUNE DI SAN VITO SULLO IONIO (CZ).",
    "mansioni": "",
    "titoliStudio": "",
-   "requisiti": "È indetto un concorso per esami, per l’assunzione, a tempo indeterminato parziale (24 ore), di n. 1 unità di personale, inquadrata nell’area degli Istruttori, profilo professionale Istrut-tore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999, iscritti negli elenchi di cui all’art. 8 della medesima legge, alla data di scadenza del termine di presentazione delle domande.",
-   "prove": "Per esami",
+   "requisiti": "Elevata Qualificazione (ex Cat. D) con profilo di Istruttore Direttivo Tecnico, in possesso di  specifica competenza ed esperienza e avente i requisiti previsti dall’art. 3, comma 5, del D.L. n.\nDI APPROVARE l’elenco del personale a tempo determinato in possesso dei requisiti  previsti dall’art. 3, comma 5, del Decreto-Legge 22 aprile 2023, n. 44, convertito con  modificazioni dalla Legge 21 giugno 2023, n. 74 agli atti;",
+   "prove": "Per colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/afdc92ee-4c47-4133-aeca-37b7aa94fcc6",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2482cb63baaa40bb8e8d4d768c0cf44a",
-   "linkEnte": "https://www.provincia.catanzaro.it/",
-   "key": "inpa:2482cb63baaa40bb8e8d4d768c0cf44a",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
+   "linkBando": "https://portale.inpa.gov.it/api/media/618f78e0-f9b6-4851-9c1f-9d25e03f7cb2",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eb8c2bf604294acab1010e8e863a99b4",
+   "linkEnte": "",
+   "key": "inpa:eb8c2bf604294acab1010e8e863a99b4",
+   "primaVista": "2026-12-03",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
-   "id": "inpa:81e5b56e1b9c475080a951ef2608cca4",
-   "inpaId": "81e5b56e1b9c475080a951ef2608cca4",
+   "id": "inpa:c10df156dc224dc7828cefdcd4c2787e",
+   "inpaId": "c10df156dc224dc7828cefdcd4c2787e",
    "fonti": [
     "inPA"
    ],
-   "titolo": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
-   "ente": "Comune di Vibo Valentia",
-   "profilo": "DIRIGENTE AREA TECNICA",
+   "titolo": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 1 INCARICO DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO - EX ART. 110 COMMA 2 DEL D.LGS. 267/2000",
+   "ente": "Comune di Reggio Calabria",
+   "profilo": "dirigente tecnico",
    "sedi": [
-    "Vibo Valentia"
+    "Reggio Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2027-01-01",
-   "pubblicazione": "2026-12-01",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
-   "mansioni": " patente di guida: è richiesto il possesso della patente di guida di tipo B, in quanto  l'ordinaria attività di servizio comporta la necessità di effettuare spostamenti sul  territorio comunale anche in maniera rapida e autonoma con i mezzi dell'Ente.",
-   "titoliStudio": " essere in possesso della q ualifica di dirigente in enti e strutture pubbliche non  ricomprese nel campo di applicazione dell'articolo 1, comma 2, del decreto legislativo 30  marzo 2001, n. 165, muniti del diploma di laurea, che hanno svolto per almeno due anni le  funzioni dirigenziali;\n aver ricoperto incarichi dirigenziali o equiparati in amministrazioni pubbliche per un  periodo non inferiore a cinque anni…",
-   "requisiti": "Requisiti per l’ammissione al concorso\nAl concorso possono partecipare i candidati di ambo i sessi in possesso dei requisiti di  seguito indicati, che devono essere posseduti alla data di scadenza del termine stabilito per  la presentazione della domanda di partecipazione e all'atto della sottoscrizione del contratto  individuale di lavoro, fatte salve le specifiche disposizioni previste per i titoli di studio  conseguiti all'estero.\nRequisiti generali:\na) cittadinanza italiana o possesso dei requisiti previsti dall'articolo 38, commi 1, 2 e\n3-bis, del decreto legislativo 30 marzo 2001, n. 165;  b) avere un’età non inferiore agli anni 18 e…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/7f0febbf-45fc-4252-82c4-559128e073d5",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=81e5b56e1b9c475080a951ef2608cca4",
-   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=23608&ispea=False&anno=2026&idsezione=70&permalink",
-   "key": "inpa:81e5b56e1b9c475080a951ef2608cca4",
-   "primaVista": "2026-12-02",
+   "scadenza": "2026-12-18",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 1 INCARICO DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO DI DURATA NON SUPERIORE A QUELLA DEL MANDATO DEL SINDACO - EX ART. 110 COMMA 2 DEL D.LGS. 267/2000",
+   "mansioni": "Il curriculum vitae deve contenere tutte le indicazioni utili a valutare la formazione (titoli di studio pos- seduti, con data e sede del conseguimento, votazione riportata; l’esatta indicazione di percorsi di  formazione professionale, specializzazioni, dottorati, o altri titoli) e le attività professionali svolte (in- carichi ricoperti e relative mansioni ed inquadramento contrattuale, enti, sedi e periodi nei…",
+   "titoliStudio": "A. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:  c_h224.Comune di Reggio Calabria - Prot.\nC. CLASSI DI LAUREA MAGISTRALE DM 270/04:",
+   "requisiti": "Negli altri enti, il regolamento sull'ordinamento degli uffici e dei servizi stabilisce i limiti, i  criteri e le modalità con cui possono essere stipulati, al di fuori della dotazione organica, solo in assenza  di professionalità analoghe presenti all'interno dell'ente, contratti a tempo determinato di dirigenti, alte  specializzazioni o funzionari dell 'area direttiva, fermi restando i requisiti richiesti per la qualifica da  ricoprire.\nIl candidato dovrà possedere i seguenti requisiti:\nRequisiti specifici\nÈ richiesto il possesso dei seguenti specifici requisiti:\nConoscenza della lingua inglese e dei programmi informatici più diffusi;",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/536f56bf-56ad-4694-9784-df529b82f17f",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c10df156dc224dc7828cefdcd4c2787e",
+   "linkEnte": "https://trasparenza.reggiocal.it/it/trasparenza/bandi-di-concorso/avvisi.html",
+   "key": "inpa:c10df156dc224dc7828cefdcd4c2787e",
+   "primaVista": "2026-12-03",
    "entiMonitorati": [
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
   },
   {
-   "id": "inpa:47212609897a485c893f3cc244102eb0",
-   "inpaId": "47212609897a485c893f3cc244102eb0",
+   "id": "inpa:238098ffd70141218a37c2985ad514a1",
+   "inpaId": "238098ffd70141218a37c2985ad514a1",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FL PER ASSUNZIONE A TEMPO PIENO E IND.TO DI N 3 \"FUNZIONARIO ASSISTENTE SOCIALE\" AREA DEI FUNZIONARI E EQ",
-   "ente": "Comune di Lamezia Terme",
-   "profilo": "FUNZIONARIO ASSISTENTE SOCIALE - AREA DEI FUNZIONARI E EQ",
+   "titolo": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 3 INCARICHI DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO - EX ART. 110 COMMA 1 DEL D.LGS. 267/2000",
+   "ente": "Comune di Reggio Calabria",
+   "profilo": "dirigente tecnico",
    "sedi": [
-    "Catanzaro"
+    "Reggio Calabria"
    ],
    "nazionale": false,
    "posti": 3,
-   "scadenza": "2026-12-02",
-   "pubblicazione": "2026-11-17",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 \"FUNZIONARIO ASSISTENTE SOCIALE\" – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE PRESSO IL COMUNE DI LAMEZIA TERME",
-   "mansioni": "",
-   "titoliStudio": "· in possesso di titolo di studio specifico previsto per l'assunzione con il ruolo di Funzionario Assistente Sociale ;\n· il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo che lo ha rilasciato con relativa sede);",
-   "requisiti": "La procedura di cui al presente avviso è riservata a coloro che sono: \n· interessati all’assunzione a tempo pieno e indeterminato presso il Comune di Lamezia Terme, con la qualifica di Funzionario Assistente Sociale – Area dei Funzionari e dell'Elevata Qualificazione; \n· collocati utilmente in graduatorie in corso di validità, approvate da Enti del Comparto Funzioni Locali, in seguito all’espletamento di concorsi pubblici per la copertura di posti a tempo indeterminato, pieno o parziale, per l'Area e profilo professionale corrispondenti a quelli che questo Ente deve ricoprire (Funzionario…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/0af84d91-fa04-44d7-8fe9-0d39d1891878",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47212609897a485c893f3cc244102eb0",
-   "linkEnte": "https://www.comune.lamezia-terme.cz.it/it",
-   "key": "inpa:47212609897a485c893f3cc244102eb0",
-   "primaVista": "2026-11-18",
-   "entiMonitorati": [],
-   "categoria": "comuni"
+   "scadenza": "2026-12-18",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 3 INCARICHI DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO DI DURATA NON SUPERIORE A QUELLA DEL MANDATO DEL SINDACO - EX ART. 110 COMMA 1 DEL D.LGS. 267/2000",
+   "mansioni": "4 | 6  formazione professionale, specializzazioni, dottorati, o altri titoli) e le attività professionali svolte  (incarichi ricoperti e relative mansioni ed inquadramento contrattuale, enti, sedi e periodi nei quali sono  state svolte le attività), in relazione ai requisiti richiesti.",
+   "titoliStudio": "107, 109 e 110 comma 1 rubricato “Incarichi a contratto , che testualmente recita: “Lo statuto può  prevedere che la copertura dei posti di responsabili dei servizi o degli uffici, di qualifiche dirigenziali o di alta  specializzazione, possa avvenire mediante contratto a tempo determinato.\nA. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:",
+   "requisiti": "Fermi restando i requisiti richiesti per la  qualifica da ricoprire, gli incarichi a contratto di cui al presente comma sono conferiti previa selezione pubblica  volta ad accertare, in capo ai soggetti interessati, il possesso di comprovata esperienza pluriennale e specifica  professionalità nelle materie oggetto dell' incarico”\nIl candidato dovrà possedere i seguenti requisiti:\nRequisiti specifici\nÈ richiesto il possesso dei seguenti specifici requisiti:\nConoscenza della lingua inglese e dei programmi informatici più diffusi;",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/a2b85916-0bdd-46f4-bc5c-72426f41ac22",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=238098ffd70141218a37c2985ad514a1",
+   "linkEnte": "https://trasparenza.reggiocal.it/it/trasparenza/bandi-di-concorso/avvisi.html",
+   "key": "inpa:238098ffd70141218a37c2985ad514a1",
+   "primaVista": "2026-12-03",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
   },
   {
-   "id": "inpa:3fa1620abafa408cb8c559519f37be90",
-   "inpaId": "3fa1620abafa408cb8c559519f37be90",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL'ASSUNZIONE A TEMPO PARZIALE E INDETERMINATO (18 ORE SETT.li) DI N. 1 \"FUNZIONARIO COORDINATORE PEDAGOGICO\" AREA DEI FUNZIONARI E EQ",
-   "ente": "Comune di Lamezia Terme",
-   "profilo": "FUNZIONARIO COORDINATORE PEDAGOGICO",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-02",
-   "pubblicazione": "2026-11-17",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL'ASSUNZIONE A TEMPO PARZIALE E INDETERMINATO (18 ORE SETTIMANALI) DI N. 1 \"FUNZIONARIO COORDINATORE PEDAGOGICO\" – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE PRESSO IL COMUNE DI LAMEZIA TERME.",
-   "mansioni": "",
-   "titoliStudio": "· in possesso di titolo di studio specifico previsto per l'assunzione con il ruolo di Funzionario Amministrativo-contabile ;\n· il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo che lo ha rilasciato con relativa sede);",
-   "requisiti": "La procedura di cui al presente avviso è riservata a coloro che sono: \n· interessati all’assunzione a tempo parziale e indeterminato presso il Comune di Lamezia Terme, con la qualifica di Funzionario Coordinatore Pedagogico – Area dei Funzionari e dell'Elevata Qualificazione; \n· collocati utilmente in graduatorie in corso di validità, approvate da Enti del Comparto Funzioni Locali, in seguito all’espletamento di concorsi pubblici per la copertura di posti a tempo indeterminato, pieno o parziale, per l'Area e profilo professionale corrispondenti a quelli che questo Ente deve ricoprire…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/fb43f275-5352-4c05-aaa0-e6f85e7a6213",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3fa1620abafa408cb8c559519f37be90",
-   "linkEnte": "https://www.comune.lamezia-terme.cz.it/it",
-   "key": "inpa:3fa1620abafa408cb8c559519f37be90",
-   "primaVista": "2026-11-18",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:93cc698d59df43a680b3684cfd502b81",
-   "inpaId": "93cc698d59df43a680b3684cfd502b81",
+   "id": "inpa:e1f893174d85457ba42afbe1f941a7ca",
+   "inpaId": "e1f893174d85457ba42afbe1f941a7ca",
    "fonti": [
     "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "PROCEDURA COMPARATIVA PUBBLICA PER TITOLI PER L’INDIVIDUAZIONE DI ESPERTI ESTERNI DESTINATARI DI INCARICHI D’INSEGNAMENTO PER FLAUTO (CORSI NON ACCADEMICI DI FORMAZIONE DI BASE – SEDE DI CROTONE), CHITARRA CLASSICA – (CORSI NON ACCADEMICI DI FORMAZIONE DI BASE - TUTTE LE SEDI DEL CONSERVATORIO)",
-   "ente": "Conservatorio Statale di Musica P.I. Tchaikovsky",
-   "profilo": "DOCENTE",
+   "titolo": "SELEZIONE PUBBLICA, PER TITOLI E COLLOQUIO, FINALIZZATA ALL’ASSUNZIONE DI N. 2 UNITA’ DI PERSONALE, DA ASSUMERE CON CONTRATTO DI LAVORO A TEMPO DETERMINATO, PART TIME ALL’83.33%, PER N. 06 (SEI) MESI, IDONEI ALL'ESERCIZIO DI FUNZIONI ASCRIVIBILI AL PROFILO PROFESSIONALE DI RICERCATORE, LIV. III,…",
+   "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
+   "profilo": "Ricercatore III livello",
    "sedi": [
-    "Catanzaro"
+    "Cosenza"
    ],
    "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-02",
-   "pubblicazione": "2026-11-17",
-   "contratto": "tempo determinato",
-   "descrizione": "PROCEDURA COMPARATIVA PUBBLICA PER TITOLI PER L’INDIVIDUAZIONE DI ESPERTI ESTERNI DESTINATARI DI INCARICHI D’INSEGNAMENTO PER FLAUTO (CORSI NON ACCADEMICI DI FORMAZIONE DI BASE – SEDE DI CROTONE), CHITARRA CLASSICA – (CORSI NON ACCADEMICI DI FORMAZIONE DI BASE - TUTTE LE SEDI DEL CONSERVATORIO)",
-   "mansioni": "attività specifica artistico -professionale attinente all’ambito professionale dell’insegnamento  richiesto: la documentazione artistica sarà valutata con riguardo alla rilevanza performativa, ai  programmi d’insegnamento previsti per la disciplina, al con testo e per la tipologia di Ente nel  quale l’attività dichiarata è stata svolta.",
-   "titoliStudio": "Diploma di conservatorio",
-   "requisiti": "Possono presentare domanda di partecipazione alla procedura coloro i quali siano in possesso di un adeguato curriculum professionale attinente all’insegnamento per il quale si concorre. \nPer l'ammissione al concorso è richiesto il possesso, pena l’esclusione, dei seguenti requisiti:\n età non inferiore ad anni diciotto;\n cittadinanza italiana o di uno Stato membro dell’Unione Europea;\n idoneità fisica all’impiego;\n godimento dei diritti civili e politici;\n assenza di situazioni di incompatibilità previste dalla normativa vigente;\n non essere stato destituito o dispensato dall’impiego…",
-   "prove": "Per titoli.",
+   "posti": 2,
+   "scadenza": "2027-01-04",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Selezione finalizzata alla assunzione di n. 02 unità di personale, con contratto di lavoro subordinato a tempo determinato, part time all’83.33% , per n. 06 (sei) mesi, per l’esercizio di funzioni ascrivibili al profilo di RICERCATORE, livello III , nel settore scientifico disciplinare/area di specializzazione AGR/07 – Genetica agraria - Area 07 - Scienze agrarie e veterinarie , nell’ambito del progetto “TEA4IT_PLAS - “Tecnologie di Evoluzione Assistita per le filiere agroalimentari Italiane: Piattaforma per lo sviluppo sperimentale di Linee TEA qualitativamente Avanzate e Sostenibili”,…",
+   "mansioni": "Per l’ammissione alla selezione, è, altresì, richiesto il possesso del Dottorato di ricerca attinente all’attività  indicata dall’art. 1 del presente bando, oppure, in assenza di dottorato di ricerca, di aver svolto per un triennio  post-laurea attività di ricerca ovvero tecnologica e/o professionale attinente all’attività richiesta dal bando,  maturata presso qualificati Enti di Ricerca o Università pubblici e…",
+   "titoliStudio": "Laurea Magistrale (DM 270/04):\nLM-7 Biotecnologie agrarie;\nLM-8 Bioinformatica;\nScienze Biologiche \nBiotecnologie \nScienze tecnologie agrarie \nFarmacia \nDottorato di ricerca",
+   "requisiti": "Laurea Magistrale (DM 270/04):\n• LM-6 Biologia;\n• LM-7 Biotecnologie agrarie;\n• LM-8 Bioinformatica;\n• LM-69 Scienze e Tecnologie agrarie;\n• LM-13 Farmacia e Farmacia Industriale;\nSono altresì ammesse le Lauree Specialistiche (LS) e i Diplomi di Laurea (DL) equiparati, ai sensi del Decreto Interministeriale 9 luglio 2009, alle suddette Lauree Magistrali (LM), nonché i titoli dichiarati equipollenti ai medesimi ai sensi della normativa vigente.\nPer l’ammissione alla selezione, è, altresì, richiesto il possesso del Dottorato di ricerca attinente.",
+   "prove": "Colloquio, volto ad accertare la professionalità, le competenze e l’attitudine dei candidati in relazione al profilo oggetto della selezione.",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/PROC_COMP_26_27_Non%20Accademici_signed_prot.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=93cc698d59df43a680b3684cfd502b81",
-   "linkEnte": "",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/BANDO%20Codice%20OFA_2026_TD_RIC_TEA4ITPLAS_02.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1f893174d85457ba42afbe1f941a7ca",
+   "linkEnte": "https://www.crea.gov.it/bandi-a-tempo-determinato",
    "altriLink": [
-    "https://www.concorsipubblici.com/conservatorio-statale-di-musica-pi-tchaikovsky-concorso-docente-catanzaro-2026-12"
+    "https://www.concorsipubblici.com/consiglio-la-ricerca-agricoltura-e-lanalisi-delleconomia-agraria-concorso-ricercatore-cosenza-2027"
    ],
-   "key": "inpa:93cc698d59df43a680b3684cfd502b81",
-   "primaVista": "2026-11-17",
-   "entiMonitorati": [
-    "AFAM – Altri Conservatori e Accademie in Calabria",
-    "AFAM – Conservatorio \"P.I. Tchaikovsky\" di Nocera Terinese"
-   ],
-   "categoria": "istruzione"
+   "key": "inpa:e1f893174d85457ba42afbe1f941a7ca",
+   "primaVista": "2026-12-03",
+   "entiMonitorati": [],
+   "categoria": "altro"
   },
   {
    "id": "inpa:b9ebbd89966b4957a08d8af1cd5ed8b3",
@@ -1946,6 +1745,76 @@
     "CNR"
    ],
    "categoria": "aziende"
+  },
+  {
+   "id": "inpa:88413e80e14848859292ecf2054a6522",
+   "inpaId": "88413e80e14848859292ecf2054a6522",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E FULL- TIME EX ART. 110, COMMA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUN-ZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO MANUTENTIVO",
+   "ente": "Comune di Rocca di Neto",
+   "profilo": "Funzionario tecnico - manutentivo",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-15",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo determinato",
+   "descrizione": "Selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Manutentivo del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (36 ore settimanali).",
+   "mansioni": "Igiene urbana: gestione dei servizi e delle attività di competenza comunale in materia  di igiene urbana.  d) Gli aspiranti inoltre devono essere in possesso di:",
+   "titoliStudio": "b) Abilitazione all’esercizio della professione di Ingegnere o Architetto e iscrizione almeno quinquennale al relativo ordine di appartenenza (l’iscrizione all’ordine non è richiesta nel caso in cui il partecipante abbia dovuto, per ragioni di ufficio, procedere alla cancellazione, stanti previsioni regolamentari e legislative che ne statuiscono la incompatibilità per via della professione esercitata);\narchitettura…",
+   "requisiti": "a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M. 03.11.1999, n.509 e successive modificazioni ed integrazioni, ovvero il possesso delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/99 ovvero delle corrispondenti Lauree Magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, sulla base della tabella di equiparazione contenuta nel nuovo Decreto interministeriale 9 luglio…",
+   "prove": "Il colloquio verterà sulle seguenti materie: patrimonio pubblico e sua gestione e valorizzazione,opere pubbliche e manutenzioni, igiene urbano, appalti e contratti pubblici, ordinamento enti locali, legge sul procedimento amministrativo, competenze ed esperienze maturate, problem solving.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso%20di%20selezione%20pubblica%20incarico%20ex%20art.%20110%20Tecnico%20%281%29.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88413e80e14848859292ecf2054a6522",
+   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026-0"
+   ],
+   "key": "inpa:88413e80e14848859292ecf2054a6522",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "inpaId": "5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E PART-TIME 50% EX ART. 110, COM-MA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO URBANISTICA",
+   "ente": "Comune di Rocca di Neto",
+   "profilo": "Funzionario tecnico - urbanistica",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-15",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "E’ indetta una selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Urbanistica del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (18 ore settimanali).",
+   "mansioni": "",
+   "titoliStudio": "b) Abilitazione all’esercizio della professione di Ingegnere o Architetto e iscrizione almeno quinquennale al relativo ordine di appartenenza (l’iscrizione all’ordine non è richiesta nel caso in cui il partecipante abbia dovuto, per ragioni di ufficio, procedere alla cancellazione, stanti previsioni regolamentari e legislative che ne statuiscono la incompatibilità per via della professione esercitata);\narchitettura…",
+   "requisiti": "a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M. 03.11.1999, n.509 e successive modificazioni ed integrazioni, ovvero il possesso delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/99 ovvero delle corrispondenti Lauree Magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, sulla base della tabella di equiparazione contenuta nel nuovo Decreto interministeriale 9 luglio…",
+   "prove": "Il colloquio verterà sulle seguenti materie: urbanistica, edilizia piubblica, pianificazione territoriale, lavori pubblici, appalti e contratti pubblici, ambiente e paesaggio, ordinamento enti locali, legge sul procedimento amministrativo, competenze ed esperienze maturate, problem solving.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso%20di%20selezione%20pubblica%20incarico%20ex%20art.%20110%20Tecnico.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026"
+   ],
+   "key": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
@@ -3673,6 +3542,193 @@
     "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:a526b6f16c7340e3ab662cd7928fa2e1",
+   "inpaId": "a526b6f16c7340e3ab662cd7928fa2e1",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI –…",
+   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
+   "profilo": "Dirigente Medico",
+   "sedi": [
+    "Catanzaro",
+    "Crotone",
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 9,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA, DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla procedura  di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso (30 giorni)  decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul Portale del",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/6ec9aabd-e0b0-4b59-831e-eb53aa9ed609",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a526b6f16c7340e3ab662cd7928fa2e1",
+   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22763",
+   "key": "inpa:a526b6f16c7340e3ab662cd7928fa2e1",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Regione Calabria – Bandi e avvisi",
+    "Azienda Zero Calabria"
+   ],
+   "categoria": "sanita"
+  },
+  {
+   "id": "inpa:273076ec3fcb4709a036c9f4665b5a33",
+   "inpaId": "273076ec3fcb4709a036c9f4665b5a33",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 9 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI FARMACOLOGIA E TOSSICOLOGIA CLINICA,…",
+   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
+   "profilo": "medico farmacologo , medico tossicologo",
+   "sedi": [
+    "Cosenza",
+    "Catanzaro",
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 9,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-02",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "azienda per il governo della sanità della regione calabria – azienda zero – concorso pubblico, per titoli ed esami, per la copertura a tempo pieno e indeterminato di n. 9 posti di dirigente medico – area della medicina diagnostica e dei servizi – disciplina di farmacologia e tossicologia clinica, da destinare alle aziende del servizio sanitario regionale",
+   "mansioni": "3) prova orale (max 20 punti): sulle materie inerenti alla disciplina a concorso nonché sui compiti connessi alla funzione da conferire.\nLa data e la sede in cui si svolgeranno le prove d’esame saranno notificate ai candidati mediante avviso pubblicato su “inPA” almeno 15 giorni prima dell’inizio delle prove scritta e pratica ed almeno 20 giorni prima della prova orale.",
+   "titoliStudio": " Titolo di studio: Laurea in Medicina e Chirurgia;\n Iscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro).\nL’iscrizione al corrispondente Albo Professionale di uno dei Paesi dell’Unione Europea consente la partecipazione al concorso pubblico, fermo restando l’obbligo dell’iscrizione all’Albo in Italia…",
+   "requisiti": " Titolo di studio: Laurea in Medicina e Chirurgia; \n Iscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro). L’iscrizione al corrispondente Albo Professionale di uno dei Paesi dell’Unione Europea consente la partecipazione al concorso pubblico, fermo restando l’obbligo dell’iscrizione all’Albo in Italia prima dell’assunzione in servizio; \n Specializzazione in Farmacologia e Tossicologia Clinica e/o in discipline equipollenti e/o affini o in alternativa: \n▪ iscrizione al Corso di…",
+   "prove": "Le prove di esame, per le quali la Commissione dispone di 80 punti, sono articolate come previsto dall’art. 26 del D.P.R. del 10 dicembre 1997, n. 483 e s.m.i. in: \n1) prova scritta (max 30 punti): relazione su caso clinico simulato o su argomenti inerenti alla disciplina messa a concorso o…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Allegato%202%20-%20Concorso%20Pubblico%20FARMACOLOGIA%20E%20TOSSICOLOGIA%20CLINICA.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=273076ec3fcb4709a036c9f4665b5a33",
+   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22744",
+   "altriLink": [
+    "https://www.concorsipubblici.com/azienda-il-governo-della-sanita-della-regione-calabria-azienda-zero-concorso-medico-farmacologo"
+   ],
+   "key": "inpa:273076ec3fcb4709a036c9f4665b5a33",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Azienda Zero Calabria",
+    "Regione Calabria – Bandi e avvisi"
+   ],
+   "categoria": "sanita"
+  },
+  {
+   "id": "inpa:2098eea527e84337b571b01a4cf98aad",
+   "inpaId": "2098eea527e84337b571b01a4cf98aad",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONCORSO PUBBLICO, PER TITOLI, PER IL RECLUTAMENTO DI 20 ALLIEVI CARABINIERI, IN QUALITÀ DI ATLETI, PER IL CENTRO SPORTIVO DELL’ARMA DEI CARABINIERI. 2^ ALIQUOTA - ANNO 2026.",
+   "ente": "Arma dei Carabinieri - Centro Nazionale Selezione e Reclutamento",
+   "profilo": "Allievi carabinieri in qualità di atleti per il Centro Sportivo dell'Arma dei Carabinieri",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 20,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-02",
+   "contratto": "",
+   "descrizione": "Concorso pubblico, per titoli, per il reclutamento di 20 allievi carabinieri, in qualità di atleti, per il centro sportivo dell’arma dei carabinieri. 2^ Aliquota - anno 2026",
+   "mansioni": "Resta impregiudicata, per l’Amministrazione, la facoltà, esercitabile in qualunque momento, di  revocare il presente bando di concorso, variare il numero dei posti, modificare o annullare le prove di  concorso, sospendere o rinviare lo svolgimento delle attività previste dal concorso o  l’incorporamento dei vincitori, prorogare il termine di presentazione delle domande del concorso  (fermo restando il termine di…",
+   "titoliStudio": "c) siano in possesso del diploma di istruzione secondaria di primo grado;  d) godano dei diritti civili e politici;  e) non siano stati condannati per delitti non colposi, anche con sentenza di applicazione di pena su  richiesta, a pena condizionalmente sospesa o con decreto penale di condanna o con il beneficio  della non menzione.\ntitolo di studio conseguito, ovvero autocertificazione secondo il modello in…",
+   "requisiti": "Resta impregiudicata, per l’Amministrazione, la facoltà, esercitabile in qualunque momento, di  revocare il presente bando di concorso, variare il numero dei posti, modificare o annullare le prove di  concorso, sospendere o rinviare lo svolgimento delle attività previste dal concorso o  l’incorporamento dei vincitori, prorogare il termine di presentazione delle domande del concorso  (fermo restando il termine di cui al successivo articolo 4, comma 1, per il possesso dei requisiti di\nRequisiti generali di partecipazione\nj) non siano stati sottoposti a misure di prevenzione;  k) siano in possesso del requisito dell’affidabilità di cui…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/7b149ed8-d389-4dd3-aacd-a25853de87de",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2098eea527e84337b571b01a4cf98aad",
+   "linkEnte": "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici",
+   "key": "inpa:2098eea527e84337b571b01a4cf98aad",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Arma dei Carabinieri"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:2482cb63baaa40bb8e8d4d768c0cf44a",
+   "inpaId": "2482cb63baaa40bb8e8d4d768c0cf44a",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Concorso, per esami, per la copertura di n. 1 unità di personale a tempo indeterminato parziale (24 ore) inquadrata nell’area degli Istruttori – profilo professionale Istruttore servizi amministrativi, riservato ai soggetti in possesso dei requisiti di cui alla L. 68/1999.",
+   "ente": "Provincia di Catanzaro",
+   "profilo": "ISTRUTTORE SERVIZI AMMINISTRATIVI",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "La Provincia di Catanzaro indice un concorso pubblico, per esami, per assumere a tempo parziale (24 ore settimanali) e indeterminato 1 istruttore servizi amministrativi (area degli istruttori, ex cat. C1). Il posto è riservato alle persone con disabilità iscritte negli elenchi della legge 68/1999.\nServe il diploma di scuola secondaria superiore di durata quinquennale e l'iscrizione negli elenchi del collocamento mirato. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quiz.",
+   "mansioni": "Le mansioni del profilo selezionato sono quelle riferite ai contenuti professionali propri  delle attribuzioni del personale dell’Area degli Istruttori - secondo il nuovo sistema di  classificazione del personale previsto dal titolo III del CCNL 16/11/2022 comparto\nLa figura individuata dovrà svolgere tutte le mansioni che gli saranno affidate relative alla  categoria di appartenenza di cui si enucleano, a mero…",
+   "titoliStudio": "c) essere in possesso del seguente titolo di studio: Diploma di scuola secondaria superiore di durata quinquennale (maturità), rilasciato da Istituti secondari di secondo grado riconosciuti a norma dell’ordinamento scolastico dello Stato italiano.\nPer qualsiasi diploma",
+   "requisiti": "A pena di esclusione, il candidato deve possedere tutti i seguenti requisiti speciali: \na) essere in possesso dei requisiti di cui all’art. 1 della Legge n.68/1999 “Norme per il diritto al lavoro dei disabili” e successive modifiche e integrazioni (la condizione di disabilità deve essere accertata secondo le modalità indicate dall’art. 1, comma 4, della Legge n. 68/1999); \nb) essere iscritti nelle liste di cui all’art. 8 della Legge n. 68/1999, indicando, in fase di compilazione della domanda, il Centro Impiego di iscrizione. Tale iscrizione deve essere posseduta alla data di scadenza del…",
+   "prove": "Le prove d'esame verteranno sulle seguenti materie:\n- Ordinamento delle Autonomie Locali (T.U. 267/2000 e ss.mm.ii.);\n- Elementi di contabilità armonizzata (D.Lgs. 118/2011 e ss.mm.ii.)\n- Elementi di Diritto amministrativo;\n- Nozioni sul procedimento amministrativo e diritto di accesso ai…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/20654_BANDO_ISTRUTTORE_SERVIZI_AMMINISTR1999.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2482cb63baaa40bb8e8d4d768c0cf44a",
+   "linkEnte": "https://www.provincia.catanzaro.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/provincia-di-catanzaro-concorso-riservato-istruttore-amministrativo-catanzaro-2026-0",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-servizi-amministrativi-presso-la-provincia-di-catanzaro/"
+   ],
+   "key": "inpa:2482cb63baaa40bb8e8d4d768c0cf44a",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:81e5b56e1b9c475080a951ef2608cca4",
+   "inpaId": "81e5b56e1b9c475080a951ef2608cca4",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
+   "ente": "Comune di Vibo Valentia",
+   "profilo": "DIRIGENTE AREA TECNICA",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-01",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Il Comune di Vibo Valentia indice un concorso pubblico, per titoli ed esami, per assumere a tempo pieno e indeterminato 1 dirigente dell'area tecnica (dirigente tecnico, area funzioni locali) presso il Settore Urbanistica.\nServe una laurea nelle classi previste dal bando, in ambito architettonico e ingegneristico, con almeno cinque anni di servizio o di esperienza professionale. È prevista una preselezione con test a risposta multipla; seguono prove scritte e prova orale.",
+   "mansioni": " patente di guida: è richiesto il possesso della patente di guida di tipo B, in quanto  l'ordinaria attività di servizio comporta la necessità di effettuare spostamenti sul  territorio comunale anche in maniera rapida e autonoma con i mezzi dell'Ente.",
+   "titoliStudio": "Diploma di Laurea (DL) conseguito secondo l’ordinamento previgente al D.M. 3 novembre 1999, n. 509:\noppure Laurea Specialistica (LS) di cui al D.M. 509/1999 nelle seguenti discipline:\noppure Laurea Magistrale (LM) di cui al D.M. 270/2004 nelle seguenti discipline:\narchitettura \nIngegneria civile \nIngegneria edile",
+   "requisiti": "Esperienza di servizio o professionale che rientri in uno dei seguenti punti: • essere dipendenti di ruolo di una Pubblica Amministrazione che abbiano compiuto almeno cinque anni di servizio o, se in possesso del dottorato di ricerca o del diploma di specializzazione conseguito presso le scuole di specializzazione individuate con decreto del Presidente del Consiglio dei Ministri, di concerto con il Ministro dell'Istruzione, dell'Università e della Ricerca, almeno tre anni di servizio, svolti in posizioni funzionali per l'accesso alle quali è richiesto il possesso del dottorato di ricerca o…",
+   "prove": "Prova preselettiva \nL’Amministrazione procederà, nel caso in cui il numero di domande sia superiore a n. 50, ad una prova preselettiva consistente nella somministrazione di 30 test a risposta multipla di tipo attitudinale e/o test a risposta multipla vertente sulle materie d’esame. Ogni test sarà…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/BANDO%2BCONCORSO%2BPUBBLICO%20Dirigente%20Tecnico.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=81e5b56e1b9c475080a951ef2608cca4",
+   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=23608&ispea=False&anno=2026&idsezione=70&permalink",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-vibo-valentia-concorso-dirigente-tecnico-vibo-valentia-2027",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-dirigente-area-tecnica-presso-il-comune-di-vibo-valentia/"
+   ],
+   "key": "inpa:81e5b56e1b9c475080a951ef2608cca4",
+   "primaVista": "2026-12-02",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
   },
   {
    "id": "inpa:57411ee993a54405a13a7ac451447256",
