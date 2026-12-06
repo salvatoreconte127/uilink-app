@@ -1,159 +1,22 @@
 {
- "aggiornato": "2026-12-05T14:32+00:00",
+ "aggiornato": "2026-12-06T14:33+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 109
+   "bandi": 108
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 63
+   "bandi": 62
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 19
+   "bandi": 18
   }
  },
- "totale": 116,
- "nuoviOggi": 2,
+ "totale": 114,
+ "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:1c1657c7c59e485fadbfa9bcf0663eaf",
-   "inpaId": "1c1657c7c59e485fadbfa9bcf0663eaf",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando per conferimento incarico di collaborazione ufficio stampa e comunicazione 2026-2028 (seconda pubblicazione)",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Collaboratore per ufficio stampa e comunicazione delle attività istituzionali",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "2026-12-04",
-   "contratto": "tempo determinato",
-   "descrizione": "Procedura selettiva pubblica, per soli titoli, per il conferimento di un incarico di lavoro autonomo di natura professionale, per lo svolgimento di attività di Collaborazione per ufficio stampa e comunicazione delle attività istituzionali",
-   "mansioni": "È indetta una procedura selettiva pubblica, per soli titoli, per il conferimento di un incarico di lavoro autonomo di natura professionale, ai sensi dell'art. 2222 cod. civ., per lo svolgimento di attività di Collaborazione per ufficio stampa e comunicazione delle attività istituzionali.",
-   "titoliStudio": "a) diploma di laurea magistrale o vecchio ordinamento in discipline umanistiche (per es.\nb) iscrizione all’Ordine Nazionale dei giornalisti pubblicisti o professionisti;\nLauree umanistiche \nScienze della comunicazione",
-   "requisiti": "a) diploma di laurea magistrale o vecchio ordinamento in discipline umanistiche (per es. Lettere, Filosofia, Storia, Scienze Politiche, Scienze della Comunicazione);\nb) iscrizione all'Ordine Nazionale dei giornalisti pubblicisti o professionisti;\nc) caratteristiche curriculari comprovanti una significativa esperienza di redazione giornalistica coerente con l'oggetto della prestazione.\nPer la partecipazione alla selezione sono richiesti, altresì, pena l'esclusione, i seguenti requisiti:\n• cittadinanza italiana, fatte salve le equiparazioni stabilite dalle leggi vigenti, o cittadinanza di uno…",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/c6e8eb29-5b02-47ff-a19d-760c390d6384",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c1657c7c59e485fadbfa9bcf0663eaf",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-addetto-stampa-giornalista-reggio-calabria-2026"
-   ],
-   "key": "inpa:1c1657c7c59e485fadbfa9bcf0663eaf",
-   "primaVista": "2026-12-05",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "inpaId": "0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Selezione comparativa per l’assunzione, ex articolo 90 del D.Lgs. n. 267/2000 smi, a tempo determinato e parziale (24h settimanali), di n.1 Istruttore amministrativo addetto al supporto agli organi di governo – Area degli Istruttori CCNL Comparto Funzioni Locali",
-   "ente": "Comune di Castrovillari",
-   "profilo": "Istruttore amministrativo",
-   "sedi": [
-    "Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-12-05",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Selezione comparativa per l'assunzione a tempo determinato ae parziale di n. 1 Istruttore amministrativo addetto al supporto agli organi di governo",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/300de21a-06ff-48ea-9b81-7bc0ba5084c6",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "linkEnte": "www.comune.castrovillari.cs.it",
-   "key": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "primaVista": "2026-12-05",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:67cdd6d4f2f24922ada35fc99c7ff246",
-   "inpaId": "67cdd6d4f2f24922ada35fc99c7ff246",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER LA MOBILITA’ VOLONTARIA",
-   "ente": "Comune di Decollatura",
-   "profilo": "ISTRUTTORE CONTABILE",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-05",
-   "pubblicazione": "2026-11-05",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO PUBBLICO PER LA MOBILITA’ VOLONTARIA PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N°1 UNITA’ DI PERSONALE DELL’AREA DEGLI ISTRUTTORI – PROFILO PROFESSIONALE “ISTRUTTORE CONTABILE”,",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/58fea64a-6eda-46c7-9f0f-83787b92a224",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=67cdd6d4f2f24922ada35fc99c7ff246",
-   "linkEnte": "https://decollatura.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/1813200",
-   "key": "inpa:67cdd6d4f2f24922ada35fc99c7ff246",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "cp:accademia-di-belle-arti-reggio-calabria-concorso-operatore-reggio-calabria-2026",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Accademia di Belle Arti Reggio Calabria, 1 operatore",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "operatore",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-05",
-   "pubblicazione": "",
-   "descrizione": "L'Accademia di Belle Arti di Reggio Calabria indice una procedura per soli titoli per formare la graduatoria permanente d'Istituto del profilo di operatore (Area degli Operatori, CCNL AFAM), finalizzata all'assunzione a tempo indeterminato di 1 unità.\nLa procedura è riservata al personale in servizio presso l'Accademia con contratto a tempo determinato, assunto prima del 1° novembre 2025 e con almeno 24 mesi di servizio nel profilo. Serve il diploma di istruzione secondaria di secondo grado. Non sono previste prove: si valutano solo i titoli.",
-   "link": "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-operatore-reggio-calabria-2026",
-   "inpaId": "41053534fa8849948bef97fa1356bfbc",
-   "contratto": "tempo indeterminato",
-   "mansioni": "",
-   "titoliStudio": "h) Possesso del seguente titolo di studio: diploma di scuola secondaria superiore.\nPer qualsiasi diploma",
-   "requisiti": "Alla procedura è ammesso a partecipare il personale in servizio presso l’Accademia di Belle Arti di Reggio Calabria, con contratto di lavoro a tempo determinato, assunto prima del 1.11.2025 e con almeno 24 mesi di servizio prestato senza demerito ed in relazione alle medesime attività svolte, anche non continuativamente, nelle Istituzioni dell’Alta Formazione Artistica Musicale e coreutica, nel profilo professionale di “Operatore - ex Coadiutore” - Area Prima, alla data della scadenza del presente bando.\nI candidati devono essere in possesso, altresì, dei seguenti requisiti:\na) Cittadinanza…",
-   "prove": "Non sono previste prove: si valutano solo i titoli.",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20formazione%20graduatoria%20permanente%20per%20soli%20titoli%20Operatore_signed.pdf",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operatore-presso-laccademia-di-belle-arti-di-reggio-calabria/"
-   ],
-   "key": "inpa:41053534fa8849948bef97fa1356bfbc",
-   "primaVista": "2026-11-21",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
   {
    "id": "inpa:bd3aa5f64bfa48e98facfc2150d7fc3a",
    "inpaId": "bd3aa5f64bfa48e98facfc2150d7fc3a",
@@ -1380,6 +1243,44 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:1c1657c7c59e485fadbfa9bcf0663eaf",
+   "inpaId": "1c1657c7c59e485fadbfa9bcf0663eaf",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando per conferimento incarico di collaborazione ufficio stampa e comunicazione 2026-2028 (seconda pubblicazione)",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Collaboratore per ufficio stampa e comunicazione delle attività istituzionali",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-14",
+   "pubblicazione": "2026-12-04",
+   "contratto": "tempo determinato",
+   "descrizione": "Procedura selettiva pubblica, per soli titoli, per il conferimento di un incarico di lavoro autonomo di natura professionale, per lo svolgimento di attività di Collaborazione per ufficio stampa e comunicazione delle attività istituzionali",
+   "mansioni": "È indetta una procedura selettiva pubblica, per soli titoli, per il conferimento di un incarico di lavoro autonomo di natura professionale, ai sensi dell'art. 2222 cod. civ., per lo svolgimento di attività di Collaborazione per ufficio stampa e comunicazione delle attività istituzionali.",
+   "titoliStudio": "a) diploma di laurea magistrale o vecchio ordinamento in discipline umanistiche (per es.\nb) iscrizione all’Ordine Nazionale dei giornalisti pubblicisti o professionisti;\nLauree umanistiche \nScienze della comunicazione",
+   "requisiti": "a) diploma di laurea magistrale o vecchio ordinamento in discipline umanistiche (per es. Lettere, Filosofia, Storia, Scienze Politiche, Scienze della Comunicazione);\nb) iscrizione all'Ordine Nazionale dei giornalisti pubblicisti o professionisti;\nc) caratteristiche curriculari comprovanti una significativa esperienza di redazione giornalistica coerente con l'oggetto della prestazione.\nPer la partecipazione alla selezione sono richiesti, altresì, pena l'esclusione, i seguenti requisiti:\n• cittadinanza italiana, fatte salve le equiparazioni stabilite dalle leggi vigenti, o cittadinanza di uno…",
+   "prove": "Per titoli.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/c6e8eb29-5b02-47ff-a19d-760c390d6384",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c1657c7c59e485fadbfa9bcf0663eaf",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-addetto-stampa-giornalista-reggio-calabria-2026"
+   ],
+   "key": "inpa:1c1657c7c59e485fadbfa9bcf0663eaf",
+   "primaVista": "2026-12-05",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
    "id": "inpa:11d983bb41ad41cb90e848b5c971f1fc",
    "inpaId": "11d983bb41ad41cb90e848b5c971f1fc",
    "fonti": [
@@ -1646,6 +1547,37 @@
     "CNR"
    ],
    "categoria": "aziende"
+  },
+  {
+   "id": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
+   "inpaId": "0fdf7f3fa86c4a74b8ef8473ff579cee",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Selezione comparativa per l’assunzione, ex articolo 90 del D.Lgs. n. 267/2000 smi, a tempo determinato e parziale (24h settimanali), di n.1 Istruttore amministrativo addetto al supporto agli organi di governo – Area degli Istruttori CCNL Comparto Funzioni Locali",
+   "ente": "Comune di Castrovillari",
+   "profilo": "Istruttore amministrativo",
+   "sedi": [
+    "Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-15",
+   "pubblicazione": "2026-12-05",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Selezione comparativa per l'assunzione a tempo determinato ae parziale di n. 1 Istruttore amministrativo addetto al supporto agli organi di governo",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/300de21a-06ff-48ea-9b81-7bc0ba5084c6",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0fdf7f3fa86c4a74b8ef8473ff579cee",
+   "linkEnte": "www.comune.castrovillari.cs.it",
+   "key": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
+   "primaVista": "2026-12-05",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:88413e80e14848859292ecf2054a6522",
