@@ -1,120 +1,125 @@
 {
- "aggiornato": "2026-12-06T14:33+00:00",
+ "aggiornato": "2026-12-07T17:17+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 108
+   "bandi": 105
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 62
+   "bandi": 69
   },
   "Concorsando": {
    "ok": true,
    "bandi": 18
   }
  },
- "totale": 114,
- "nuoviOggi": 0,
+ "totale": 115,
+ "nuoviOggi": 3,
  "bandi": [
   {
-   "id": "inpa:bd3aa5f64bfa48e98facfc2150d7fc3a",
-   "inpaId": "bd3aa5f64bfa48e98facfc2150d7fc3a",
+   "id": "cp:universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
    "fonti": [
-    "inPA"
+    "ConcorsiPubblici"
    ],
-   "titolo": "AVVISO PUBBLICO per la stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 22 aprile 2023, n. 44, convertito con modificazioni dalla Legge 21 giugno 2023, n. 74, di n. 1 unità già assunta ai sensi dell’art. 31-bis del D.L. 6 novembre 2021, n. 152, convertito con modificazioni dalla Legge 29…",
-   "ente": "Comune di Longobardi",
-   "profilo": "Funzionario Tecnico",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-06",
-   "pubblicazione": "2026-11-26",
-   "contratto": "",
-   "descrizione": "Stabilizzazione PNRR",
-   "mansioni": "",
-   "titoliStudio": "possesso di laurea in Ingegneria Edile- Architettura o titolo equipollente secondo la  normativa vigente.\nPer i candidati in possesso di titolo di studio conseguito all’estero, l’assunzione è subordinata al  rilascio, da parte delle competenti autorità, del provvedimento di equivalenza del titolo posseduto  a quello richiesto, ai sensi dell’art. 38 del D.lgs. 30 marzo 2001, n. 165.\ndisciplinari ai sensi della…",
-   "requisiti": "il suddetto dipendente, entro il termine previsto dalla normativa vigente, ha maturato i  requisiti temporali e professionali prescritti dall’art. 3, comma 5, del D.L. n. 44/2023 ai fini  della stabilizzazione nel profilo professionale rivestito;\nRequisiti generali\nI candidati devono essere in possesso dei requisiti generali previsti dalla normativa vigente per  l’accesso al pubblico impiego e precisamente:\ni cittadini degli Stati membri dell’Unione Europea e i loro familiari non aventi la  cittadinanza di uno Stato membro che siano titolari del diritto di soggiorno o del diritto di  soggiorno permanente;\nil godimento dei diritti civili e…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/ae44026e-8a5d-4d8c-b625-18291a00197b",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd3aa5f64bfa48e98facfc2150d7fc3a",
-   "linkEnte": "",
-   "key": "inpa:bd3aa5f64bfa48e98facfc2150d7fc3a",
-   "primaVista": "2026-11-26",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:0b32e86ec10e40f994648b27f08a851d",
-   "inpaId": "0b32e86ec10e40f994648b27f08a851d",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Bando di Selezione Pubblica per il conferimento di n. 1 (uno) incarico di collaborazione individuale a un/una Esperto/a per lo svolgimento delle attività relative ai Work Package WP1 nell’ambito del progetto “STAR X”.",
-   "ente": "UNIVERSITA' DELLA CALABRIA",
-   "profilo": "Esperto/a in controllo di macchina e data management per le linee sperimentali STAR",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-11-27",
-   "contratto": "tempo determinato",
-   "descrizione": "Bando di Selezione Pubblica per il conferimento di n. 1 (uno) incarico di collaborazione individuale a un/una Esperto/a per lo svolgimento delle attività relative ai Work Package WP1 nell’ambito del progetto “STAR X”.",
-   "mansioni": "che la materia oggetto della selezione è connessa/non è connessa all’attività di lavoro  autonomo esercitata abitualmente.\nI/Le candidati/e dichiarati/e vincitori/trici saranno invitati/e a stipulare un contratto di prestazione d’opera  di diritto privato con il quale sar anno obbligati/e a fornire l’attività di cui al presente bando.\nProfilo  professionale e  attività da svolgere",
-   "titoliStudio": "● Diploma di laurea conseguito secondo l’ordinamento previgente al D.M. 509/99 oppure Laurea Specialistica (LS) o Laurea Magistrale/Magistrale a Ciclo Unico (LM/LMCU) in Fisica o Ingegneria Informatica o equiparate;\nFisica \nIngegneria informatica",
-   "requisiti": "● Diploma di laurea conseguito secondo l’ordinamento previgente al D.M. 509/99 oppure Laurea Specialistica (LS) o Laurea Magistrale/Magistrale a Ciclo Unico (LM/LMCU) in Fisica o Ingegneria Informatica o equiparate; \n● Esperienza professionale di almeno 3 (tre) anni coerente con il profilo richiesto in ambito pubblico e/o privato e grandi strutture di ricerca europee.",
-   "prove": "Colloquio.\nSono necessarie conoscenze e competenze nei seguenti ambiti:\n• EPICS: controllori I/O (IOC), integrazione strumentale, supervisione, archiviazione storica e allarmi.\n• Python, Linux, versionamento, test e documentazione.\n• Gestione dati: buffering, trasferimenti, integrità, metadati,…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20n.%20386%20del%2026.11.2026%20-%201%20esperto%20STAR%20X.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0b32e86ec10e40f994648b27f08a851d",
-   "linkEnte": "https://www.unical.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/universita-della-calabria-concorso-collaboratore-cosenza-2026-7"
-   ],
-   "key": "inpa:0b32e86ec10e40f994648b27f08a851d",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Università della Calabria (UniCal)"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:3007d4f2fde34920a782791f2224bfc3",
-   "inpaId": "3007d4f2fde34920a782791f2224bfc3",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE A RICOPRIRE L’INCARICO DI COMPONENTI ESTERNI DELLA COMMISSIONE ESAMINATRICE PER IL CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI) DI N. 2 POSTI DI \"COLLABORATORE ESPERTO TECNICO\" – AREA DEGLI…",
-   "ente": "Comune di Rosarno",
-   "profilo": "COMPONENTE DI CONCORSO",
+   "titolo": "Università «Mediterranea» di Reggio Calabria, 3 ricercatori",
+   "ente": "Università «Mediterranea» di Reggio Calabria",
+   "profilo": "professore di prima fascia",
    "sedi": [
     "Reggio Calabria"
    ],
    "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-11-19",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE A RICOPRIRE L’INCARICO DI COMPONENTI ESTERNI DELLA COMMISSIONE ESAMINATRICE PER IL CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI) DI N. 2 POSTI DI \"COLLABORATORE ESPERTO TECNICO\" – AREA DEGLI OPERATORI ESPERTI DA ASSEGNARE AL SERVIZIO DI TRASPORTO SCOLASTICO E SERVIZI ANALOGHI",
-   "mansioni": "",
-   "titoliStudio": "Di possedere il seguente titolo di studio: ______________________________;",
-   "requisiti": "I candidati inoltre devono essere in possesso dei seguenti requisiti:\nNon aver riportato condanne penali, anche se non passate in giudicato e di non aver  procedimenti in corso per i reati contro il patrimonio e la pubblica amministrazione o che  comportino l'interdizione dai pubblici e uffici o che comunque impediscano la cos tituzione  del rapporto di lavoro con la P.A.;\nIl conferimento dei dati anagrafic i e dei dati relativi al possesso dei requisiti è\nDi essere esperto esterno / docente con specifica e comprovata esperienza nel settore:",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/01f23f12-aa80-4f07-8f49-2d83ed358386",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3007d4f2fde34920a782791f2224bfc3",
-   "linkEnte": "",
-   "key": "inpa:3007d4f2fde34920a782791f2224bfc3",
-   "primaVista": "2026-11-20",
-   "entiMonitorati": [],
-   "categoria": "comuni"
+   "posti": null,
+   "scadenza": "2027-01-03",
+   "pubblicazione": "",
+   "descrizione": "Valutazione comparativa, per titoli e discussione pubblica, per la copertura di tre posti di ricercatore a tempo determinato in tenure track, vari GSD. (GU n.94 del 04-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
+   "inpaId": null,
+   "contratto": "tempo indeterminato",
+   "mansioni": "Attività didattiche e di ricerca da  svolgere\nIl docente svolgerà attività didattica coerentemente con la  programmazione didattica del Dipartimento; terrà moduli  nell’ambito del SSD CEAR-02/A (ex ICAR/03) nei Corsi di Laurea  di cui il Dipartimento è responsabile nell’ Ateneo e/o a cui il\nAttività di ricerca con riferimento alle tematiche del settore,  secondo quanto previsto dalla declaratoria del settore CEAR",
+   "titoliStudio": "a) i candidati che abbiano conseguito l’abilitazione scientifica nazionale ai sensi dell’art. 16 della Legge 240/2010 per il settore concorsuale (o per il nuovo GSD), ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per la fascia cui si riferisce la procedura di selezione;\nDottorato di ricerca",
+   "requisiti": "Alla selezione possono partecipare: \na) i candidati che abbiano conseguito l’abilitazione scientifica nazionale ai sensi dell’art. 16 della Legge 240/2010 per il settore concorsuale (o per il nuovo GSD), ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per la fascia cui si riferisce la procedura di selezione; \nb) i candidati che abbiano conseguito l’idoneità ai sensi della Legge 210/1998 in un settore scientificodisciplinare ricompreso nel settore concorsuale indicato nel bando (o per il nuovo GSD) e nella fascia corrispondente a quella per la quale viene emanato…",
+   "prove": "Eventuale prova didattica limitatamente ai candidati che non abbiano ricoperto il ruolo di professore di seconda fascia.\nLa prova didattica consiste nello svolgimento di una lezione della durata di 45 minuti su un argomento, relativo alle tematiche del settore scientifico-disciplinare, sorteggiato…",
+   "candidatura": "La domanda deve essere trasmessa per via telematica al seguente indirizzo di posta elettronica certificata: [email protected] - i files allegati al messaggio di posta elettronica dovranno essere in formato PDF (la data di presentazione della domanda e' attestata dalla ricevuta di accettazione).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando_n2_posti_i_fascia_art18_c1_signed_1.pdf",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-2027"
+   ],
+   "key": "t:universita mediterranea di reggio calabr|2027-01-03|",
+   "primaVista": "2026-12-07",
+   "entiMonitorati": [
+    "Università Mediterranea di Reggio Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "cp:universita-stranieri-dante-alighieri-di-reggio-di-calabria-concorso-ricercatore-reggio-calabria-0",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università per Stranieri «Dante Alighieri» di Reggio di Calabria, 1 ricercatore",
+   "ente": "Università per Stranieri «Dante Alighieri» di Reggio di Calabria",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-03",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato in tenure track, GSD 10/LIFI-01 - Linguistica e filologia italiana, per il Dipartimento di scienze della societa' e della formazione d'area mediterranea. (GU n.94 del 04-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-stranieri-dante-alighieri-di-reggio-di-calabria-concorso-ricercatore-reggio-calabria-0",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "il Regolamento per la chiamata, la mobilità, i compiti didattici, il conferimento di incarichi di  insegnamento e di didattica integrativa, il rilascio di autorizzazioni per attività esterne dei professori e  ricercatori, in particolare gli artt. 5, 8–12, 15, 16, 26 e 42;\nCome previsto dalla declaratoria del S.S.D. LIFI-01/A, il/la ricercatore/  ricercatrice svolge attività scientifica relativa allo studio della…",
+   "titoliStudio": "Dottorato di ricerca",
+   "requisiti": "Sono ammessi a partecipare i candidati, cittadini italiani o stranieri, in possesso del titolo di dottore di ricerca o di titolo equivalente conseguito all’estero.",
+   "prove": "Discussione pubblica.",
+   "candidatura": "La domanda è presentata esclusivamente per via telematica mediante la piattaforma raggiungibile all’indirizzo https://www.unidarc.it/concorsi/rtt-lifi01a/ e dalla pagina «Bandi - Concorsi» del sito istituzionale, entro le ore 23:59 (ora italiana) del trentesimo giorno successivo alla data di…",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/2026_11_17-Decreto-Presidenziale-n%C2%B081-Bando_RTT_LIFI-01A_IT.pdf",
+   "key": "t:universita per stranieri dante alighieri|2027-01-03|",
+   "primaVista": "2026-12-07",
+   "entiMonitorati": [
+    "Università per Stranieri Dante Alighieri – RC"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università «Magna Graecia» di Catanzaro, 1 ricercatore",
+   "ente": "Università «Magna Graecia» di Catanzaro",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-04",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 05/BIOS-09 - Biochimica clinica e biologia molecolare clinica. (GU n.94 del 04-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "Indicazione dell’attività di ricerca: il/la candidato/a sarà chiamato/a a svolgere la propria attività di  ricerca nell’ambito degli indirizzi di ricerca dipartimentali, con riferimento ai temi e alle metodologie  proprie del gruppo scientifico - disciplinare 05/BIOS-14 Genetica, nel settore scientifico - disciplinare\nIn particolare, l’attività di ricerca dovrà essere svolta con riferimento alle  tematiche proprie…",
+   "titoliStudio": "Titolo di Dottore di Ricerca coerente con il BIOS-09/A - Biochimica clinica e biologia molecolare clinica, ovvero Diploma di Specializzazione Medica pertinente;\nDottorato di ricerca",
+   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• Titolo di Dottore di Ricerca coerente con il BIOS-09/A - Biochimica clinica e biologia molecolare clinica, ovvero Diploma di Specializzazione Medica pertinente; \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato nell’ambito di un progetto integralmente finanziato…",
+   "prove": "Discussione pubblica.",
+   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link: https://pica.cineca.it/unicz/dr-1735-2026/domande/ dalle ore 00:00 del 04.12.2026 alle ore 23:59 del 04.01.2027.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-28.pdf",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-2",
+    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-0",
+    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-1"
+   ],
+   "key": "t:universita magna graecia di catanzaro|2027-01-04|",
+   "primaVista": "2026-12-07",
+   "entiMonitorati": [
+    "Università Magna Graecia di Catanzaro"
+   ],
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:fa8161fcc90141c195e4e90e3cfc516a",
@@ -282,6 +287,38 @@
     "Esercito Italiano"
    ],
    "categoria": "forze"
+  },
+  {
+   "id": "cp:universita-della-calabria-concorso-collaboratore-cosenza-2026-7",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università della Calabria, 1 collaboratore",
+   "ente": "Università della Calabria",
+   "profilo": "collaboratore",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-07",
+   "pubblicazione": "",
+   "descrizione": "Bando di Selezione Pubblica per il conferimento di n. 1 (uno) incarico di collaborazione individuale a un/una Esperto/a per lo svolgimento delle attività relative ai Work Package WP1 nell’ambito del progetto “STAR X”.",
+   "link": "https://www.concorsipubblici.com/universita-della-calabria-concorso-collaboratore-cosenza-2026-7",
+   "inpaId": "0b32e86ec10e40f994648b27f08a851d",
+   "contratto": "tempo determinato",
+   "mansioni": "che la materia oggetto della selezione è connessa/non è connessa all’attività di lavoro  autonomo esercitata abitualmente.\nI/Le candidati/e dichiarati/e vincitori/trici saranno invitati/e a stipulare un contratto di prestazione d’opera  di diritto privato con il quale sar anno obbligati/e a fornire l’attività di cui al presente bando.\nProfilo  professionale e  attività da svolgere",
+   "titoliStudio": "● Diploma di laurea conseguito secondo l’ordinamento previgente al D.M. 509/99 oppure Laurea Specialistica (LS) o Laurea Magistrale/Magistrale a Ciclo Unico (LM/LMCU) in Fisica o Ingegneria Informatica o equiparate;\nFisica \nIngegneria informatica",
+   "requisiti": "● Diploma di laurea conseguito secondo l’ordinamento previgente al D.M. 509/99 oppure Laurea Specialistica (LS) o Laurea Magistrale/Magistrale a Ciclo Unico (LM/LMCU) in Fisica o Ingegneria Informatica o equiparate; \n● Esperienza professionale di almeno 3 (tre) anni coerente con il profilo richiesto in ambito pubblico e/o privato e grandi strutture di ricerca europee.",
+   "prove": "Colloquio.\nSono necessarie conoscenze e competenze nei seguenti ambiti:\n• EPICS: controllori I/O (IOC), integrazione strumentale, supervisione, archiviazione storica e allarmi.\n• Python, Linux, versionamento, test e documentazione.\n• Gestione dati: buffering, trasferimenti, integrità, metadati,…",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20n.%20386%20del%2026.11.2026%20-%201%20esperto%20STAR%20X.pdf",
+   "key": "inpa:0b32e86ec10e40f994648b27f08a851d",
+   "primaVista": "2026-11-27",
+   "entiMonitorati": [
+    "Università della Calabria (UniCal)"
+   ],
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:fd91ac92bd40467d93b48d23ca07f90e",
@@ -2052,78 +2089,6 @@
    "categoria": "istruzione"
   },
   {
-   "id": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "inpaId": "a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
-   "ente": "Comune di Crotone",
-   "profilo": "Dirigente Area Tecnica",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-17",
-   "pubblicazione": "2026-12-04",
-   "contratto": "tempo indeterminato",
-   "descrizione": "Il Comune di Crotone indice un concorso pubblico, per soli esami, per assumere a tempo indeterminato 1 dirigente dell'area tecnica (CCNL Funzioni Locali, area dirigenza), con competenze in urbanistica, lavori pubblici, appalti, PNRR, patrimonio, ambiente e sicurezza. Il concorso è correlato alla procedura per il dirigente contabile ai sensi dell'art. 28, comma 1-bis, del D.L. 75/2023.\nServe una laurea nelle classi previste dal bando, l'abilitazione professionale e una delle esperienze di servizio o professionali richieste (ad esempio 5 anni di servizio in una pubblica amministrazione in…",
-   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di…",
-   "requisiti": "Titolo di studio \n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica; Pianificazione territoriale, urbanistica e ambientale; Politica del territorio; Urbanistica e titoli equipollenti; \n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra indicati, ai sensi del Decreto Interministeriale 9 luglio…",
-   "prove": "MATERIE OGGETTO DI ESAME\n1. Legislazione in materia di urbanistica ed edilizia;\n2. legislazione in materia ambientale (D.lgs 152/2006 e s.m.i.)\n3. La legislazione in materia di contenimento energetico;\n4. Demanio e patrimonio, concessioni e normativa in materia di espropriazione per pubblica…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando_Dirigente%20Area%20Tecnica_signed_Marcato.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "linkEnte": "https://www.comune.crotone.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-crotone-concorso-dirigente-tecnico-crotone-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-dirigente-area-tecnica-presso-il-comune-di-crotone/"
-   ],
-   "key": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
-   "inpaId": "eeb81cd86b4f4cf781260cd1547dad2d",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CROTONE -  BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO…",
-   "ente": "Comune di Crotone",
-   "profilo": "Dirigente Contabile",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-17",
-   "pubblicazione": "2026-12-04",
-   "contratto": "",
-   "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO DALL’ESTERNO",
-   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in Economia e Commercio o titolo accademico del vecchio ordinamento equipollente;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata al diploma di laurea sopra indicato, ai sensi del Decreto Interministeriale 9 luglio 2009.",
-   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e2c7a589-2157-44dd-a719-fb3849da1241",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eeb81cd86b4f4cf781260cd1547dad2d",
-   "linkEnte": "https://www.comune.crotone.it/",
-   "key": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
    "id": "inpa:74690c61652845d4a9abb7e0c8995188",
    "inpaId": "74690c61652845d4a9abb7e0c8995188",
    "fonti": [
@@ -3174,6 +3139,78 @@
    "primaVista": "2026-11-26",
    "entiMonitorati": [],
    "categoria": "comuni"
+  },
+  {
+   "id": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "inpaId": "a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
+   "ente": "Comune di Crotone",
+   "profilo": "Dirigente Area Tecnica",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-28",
+   "pubblicazione": "2026-12-07",
+   "contratto": "tempo indeterminato",
+   "descrizione": "Il Comune di Crotone indice un concorso pubblico, per soli esami, per assumere a tempo indeterminato 1 dirigente dell'area tecnica (CCNL Funzioni Locali, area dirigenza), con competenze in urbanistica, lavori pubblici, appalti, PNRR, patrimonio, ambiente e sicurezza. Il concorso è correlato alla procedura per il dirigente contabile ai sensi dell'art. 28, comma 1-bis, del D.L. 75/2023.\nServe una laurea nelle classi previste dal bando, l'abilitazione professionale e una delle esperienze di servizio o professionali richieste (ad esempio 5 anni di servizio in una pubblica amministrazione in…",
+   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
+   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di…",
+   "requisiti": "Titolo di studio \n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica; Pianificazione territoriale, urbanistica e ambientale; Politica del territorio; Urbanistica e titoli equipollenti; \n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra indicati, ai sensi del Decreto Interministeriale 9 luglio…",
+   "prove": "MATERIE OGGETTO DI ESAME\n1. Legislazione in materia di urbanistica ed edilizia;\n2. legislazione in materia ambientale (D.lgs 152/2006 e s.m.i.)\n3. La legislazione in materia di contenimento energetico;\n4. Demanio e patrimonio, concessioni e normativa in materia di espropriazione per pubblica…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando_Dirigente%20Area%20Tecnica_signed_Marcato.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "linkEnte": "https://www.comune.crotone.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-crotone-concorso-dirigente-tecnico-crotone-2026",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-dirigente-area-tecnica-presso-il-comune-di-crotone/"
+   ],
+   "key": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "primaVista": "2026-11-27",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
+   "inpaId": "eeb81cd86b4f4cf781260cd1547dad2d",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "COMUNE DI CROTONE -  BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO…",
+   "ente": "Comune di Crotone",
+   "profilo": "Dirigente Contabile",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-28",
+   "pubblicazione": "2026-12-07",
+   "contratto": "",
+   "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO DALL’ESTERNO",
+   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
+   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in Economia e Commercio o titolo accademico del vecchio ordinamento equipollente;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata al diploma di laurea sopra indicato, ai sensi del Decreto Interministeriale 9 luglio 2009.",
+   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e2c7a589-2157-44dd-a719-fb3849da1241",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eeb81cd86b4f4cf781260cd1547dad2d",
+   "linkEnte": "https://www.comune.crotone.it/",
+   "key": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
+   "primaVista": "2026-11-27",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
   },
   {
    "id": "inpa:211cde6a663b4dfbab88b9ed5f694240",
