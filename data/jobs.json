@@ -1,325 +1,22 @@
 {
- "aggiornato": "2026-12-07T17:17+00:00",
+ "aggiornato": "2026-12-08T16:55+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 105
+   "bandi": 100
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 69
+   "bandi": 66
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 18
+   "bandi": 17
   }
  },
- "totale": 115,
- "nuoviOggi": 3,
+ "totale": 108,
+ "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "cp:universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università «Mediterranea» di Reggio Calabria, 3 ricercatori",
-   "ente": "Università «Mediterranea» di Reggio Calabria",
-   "profilo": "professore di prima fascia",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-03",
-   "pubblicazione": "",
-   "descrizione": "Valutazione comparativa, per titoli e discussione pubblica, per la copertura di tre posti di ricercatore a tempo determinato in tenure track, vari GSD. (GU n.94 del 04-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
-   "inpaId": null,
-   "contratto": "tempo indeterminato",
-   "mansioni": "Attività didattiche e di ricerca da  svolgere\nIl docente svolgerà attività didattica coerentemente con la  programmazione didattica del Dipartimento; terrà moduli  nell’ambito del SSD CEAR-02/A (ex ICAR/03) nei Corsi di Laurea  di cui il Dipartimento è responsabile nell’ Ateneo e/o a cui il\nAttività di ricerca con riferimento alle tematiche del settore,  secondo quanto previsto dalla declaratoria del settore CEAR",
-   "titoliStudio": "a) i candidati che abbiano conseguito l’abilitazione scientifica nazionale ai sensi dell’art. 16 della Legge 240/2010 per il settore concorsuale (o per il nuovo GSD), ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per la fascia cui si riferisce la procedura di selezione;\nDottorato di ricerca",
-   "requisiti": "Alla selezione possono partecipare: \na) i candidati che abbiano conseguito l’abilitazione scientifica nazionale ai sensi dell’art. 16 della Legge 240/2010 per il settore concorsuale (o per il nuovo GSD), ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per la fascia cui si riferisce la procedura di selezione; \nb) i candidati che abbiano conseguito l’idoneità ai sensi della Legge 210/1998 in un settore scientificodisciplinare ricompreso nel settore concorsuale indicato nel bando (o per il nuovo GSD) e nella fascia corrispondente a quella per la quale viene emanato…",
-   "prove": "Eventuale prova didattica limitatamente ai candidati che non abbiano ricoperto il ruolo di professore di seconda fascia.\nLa prova didattica consiste nello svolgimento di una lezione della durata di 45 minuti su un argomento, relativo alle tematiche del settore scientifico-disciplinare, sorteggiato…",
-   "candidatura": "La domanda deve essere trasmessa per via telematica al seguente indirizzo di posta elettronica certificata: [email protected] - i files allegati al messaggio di posta elettronica dovranno essere in formato PDF (la data di presentazione della domanda e' attestata dalla ricevuta di accettazione).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando_n2_posti_i_fascia_art18_c1_signed_1.pdf",
-   "altriLink": [
-    "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-2027"
-   ],
-   "key": "t:universita mediterranea di reggio calabr|2027-01-03|",
-   "primaVista": "2026-12-07",
-   "entiMonitorati": [
-    "Università Mediterranea di Reggio Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "cp:universita-stranieri-dante-alighieri-di-reggio-di-calabria-concorso-ricercatore-reggio-calabria-0",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università per Stranieri «Dante Alighieri» di Reggio di Calabria, 1 ricercatore",
-   "ente": "Università per Stranieri «Dante Alighieri» di Reggio di Calabria",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-03",
-   "pubblicazione": "",
-   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato in tenure track, GSD 10/LIFI-01 - Linguistica e filologia italiana, per il Dipartimento di scienze della societa' e della formazione d'area mediterranea. (GU n.94 del 04-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-stranieri-dante-alighieri-di-reggio-di-calabria-concorso-ricercatore-reggio-calabria-0",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "il Regolamento per la chiamata, la mobilità, i compiti didattici, il conferimento di incarichi di  insegnamento e di didattica integrativa, il rilascio di autorizzazioni per attività esterne dei professori e  ricercatori, in particolare gli artt. 5, 8–12, 15, 16, 26 e 42;\nCome previsto dalla declaratoria del S.S.D. LIFI-01/A, il/la ricercatore/  ricercatrice svolge attività scientifica relativa allo studio della…",
-   "titoliStudio": "Dottorato di ricerca",
-   "requisiti": "Sono ammessi a partecipare i candidati, cittadini italiani o stranieri, in possesso del titolo di dottore di ricerca o di titolo equivalente conseguito all’estero.",
-   "prove": "Discussione pubblica.",
-   "candidatura": "La domanda è presentata esclusivamente per via telematica mediante la piattaforma raggiungibile all’indirizzo https://www.unidarc.it/concorsi/rtt-lifi01a/ e dalla pagina «Bandi - Concorsi» del sito istituzionale, entro le ore 23:59 (ora italiana) del trentesimo giorno successivo alla data di…",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/2026_11_17-Decreto-Presidenziale-n%C2%B081-Bando_RTT_LIFI-01A_IT.pdf",
-   "key": "t:universita per stranieri dante alighieri|2027-01-03|",
-   "primaVista": "2026-12-07",
-   "entiMonitorati": [
-    "Università per Stranieri Dante Alighieri – RC"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università «Magna Graecia» di Catanzaro, 1 ricercatore",
-   "ente": "Università «Magna Graecia» di Catanzaro",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-04",
-   "pubblicazione": "",
-   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 05/BIOS-09 - Biochimica clinica e biologia molecolare clinica. (GU n.94 del 04-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "Indicazione dell’attività di ricerca: il/la candidato/a sarà chiamato/a a svolgere la propria attività di  ricerca nell’ambito degli indirizzi di ricerca dipartimentali, con riferimento ai temi e alle metodologie  proprie del gruppo scientifico - disciplinare 05/BIOS-14 Genetica, nel settore scientifico - disciplinare\nIn particolare, l’attività di ricerca dovrà essere svolta con riferimento alle  tematiche proprie…",
-   "titoliStudio": "Titolo di Dottore di Ricerca coerente con il BIOS-09/A - Biochimica clinica e biologia molecolare clinica, ovvero Diploma di Specializzazione Medica pertinente;\nDottorato di ricerca",
-   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• Titolo di Dottore di Ricerca coerente con il BIOS-09/A - Biochimica clinica e biologia molecolare clinica, ovvero Diploma di Specializzazione Medica pertinente; \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato nell’ambito di un progetto integralmente finanziato…",
-   "prove": "Discussione pubblica.",
-   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link: https://pica.cineca.it/unicz/dr-1735-2026/domande/ dalle ore 00:00 del 04.12.2026 alle ore 23:59 del 04.01.2027.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-28.pdf",
-   "altriLink": [
-    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-2",
-    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-0",
-    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-1"
-   ],
-   "key": "t:universita magna graecia di catanzaro|2027-01-04|",
-   "primaVista": "2026-12-07",
-   "entiMonitorati": [
-    "Università Magna Graecia di Catanzaro"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:fa8161fcc90141c195e4e90e3cfc516a",
-   "inpaId": "fa8161fcc90141c195e4e90e3cfc516a",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "copertura di N. 1 POSTO A TEMPO PARZIALE (17 ORE SETTIMANALI) E INDETERMINATO, nel profilo professionale di OPERATORE ESPERTO TECNICO-MANUTENTIVO –Area degli Operatori esperti – CCNL Comparto Funzioni Locali",
-   "ente": "Comune di Sant'Onofrio",
-   "profilo": "operatore esperto",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-11-06",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Sant’Onofrio, in provincia di Vibo Valentia, indice un concorso pubblico per soli esami per la copertura a tempo parziale (17 ore settimanali) e indeterminato di 1 operatore esperto tecnico-manutentivo (Area degli Operatori esperti, CCNL Funzioni Locali) presso i servizi tecnico-manutentivi.\nPer partecipare servono il diploma di istruzione secondaria di secondo grado, una qualifica professionale in un settore tecnico affine alle mansioni e la patente B. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quesiti a risposta multipla. Il contributo di…",
-   "mansioni": "Per partecipare servono il diploma di istruzione secondaria di secondo grado, una qualifica professionale in un settore tecnico affine alle mansioni e la patente B. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quesiti a risposta multipla.",
-   "titoliStudio": "Per partecipare servono il diploma di istruzione secondaria di secondo grado, una qualifica professionale in un settore tecnico affine alle mansioni e la patente B. Sono previste una prova scritta e una prova orale, con eventuale preselezione a quesiti a risposta multipla.",
-   "requisiti": "Sono richiesti congiuntamente tutti i seguenti requisiti.\n- Diploma di istruzione secondaria di secondo grado.\n- Almeno una qualifica professionale formalmente rilasciata per uno dei seguenti settori: edilizia, segnaletica o toponomastica, manutenzione, impiantistica, comunicazione digitale, arti ausiliari professionali, oppure altro settore tecnico affine alle mansioni di cui all’art. 2. La qualifica deve risultare da un attestato o titolo professionale rilasciato da un istituto scolastico, da un ente di formazione accreditato o da altro soggetto abilitato.\n- Patente di guida di categoria B…",
-   "prove": "Prima prova scritta \nLa prova scritta, Consiste in quesiti a risposta sintetica, quesiti a risposta multipla o nella soluzione di un caso operativo, secondo le modalità definite dalla Commissione. Le materie sono manutenzione di strade, verde, immobili e aree cimiteriali, piccoli lavori edili e…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20CONCORCO%20OPERATORE%20ESPERTO%20%20X%20CAT.B.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa8161fcc90141c195e4e90e3cfc516a",
-   "linkEnte": "https://www.comune.santonofrio.vv.it/it",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-santonofrio-concorso-operatore-tecnico-vibo-valentia-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operatore-esperto-tecnico-manutentivo-presso-comune-di-santonofrio/"
-   ],
-   "key": "inpa:fa8161fcc90141c195e4e90e3cfc516a",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:889ca824b9a74f709eed6fe2f46b3a79",
-   "inpaId": "889ca824b9a74f709eed6fe2f46b3a79",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA ESTERNA, AI SENSI DELL’ART. 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165, PER TITOLI E COLLOQUIO, PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO AMMINISTRATIVO, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, A TEMPO PIENO E INDETERMINATO, DA ASSEGNARE…",
-   "ente": "Comune di Sorbo San Basile",
-   "profilo": "Funzionario amministrativo, Area dei Funzionari e dell’Elevata Qualificazione",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-11-06",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "procedura di mobilità volontaria esterna, per titoli e colloquio, per la copertura di n. 1 posto di Funzionario amministrativo dell’Elevata Qualificazione - a tempo pieno e indeterminato,",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=889ca824b9a74f709eed6fe2f46b3a79",
-   "linkEnte": "https://sorbo.soluzionipa.it/openweb/albo/albo_dettagli.php?id=1184&CSRF=dea733967f926e01341951d91fbf1629",
-   "key": "inpa:889ca824b9a74f709eed6fe2f46b3a79",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:af6765fb6d5a470eacf6582848f08771",
-   "inpaId": "af6765fb6d5a470eacf6582848f08771",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Marescialli nomina diretta AM 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Sottufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 60,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-10-30",
-   "contratto": "",
-   "descrizione": "concorso pubblico, per titoli ed esami, per il reclutamento, a nomina diretta, di 60 Marescialli di 3^ Cl. da immettere nel Ruolo dei Marescialli dell’Aeronautica Militare in s.p. per la Categoria Supporto, Specialità Sanità/Servizi Tecnici",
-   "mansioni": "Sul po rtale del reclutamento (da ora in poi portale inPA), raggiungibile all’indirizzo  www.inpa.gov.it, verr anno pubblicati il presente bando d i concorso, i termini per la  presentazione delle domande, il reindirizzamento al portal e per le attività di cui ai precedenti  commi 2 e 3; nel portale inPA, inoltre, potranno essere inserite ulteriori informazioni, comprese  quelle relative all’avvenuta pubblicazione…",
-   "titoliStudio": "singole Forze armate, possano essere banditi, nei limiti delle risorse finanziarie  disponibili, concorsi per titoli ed esami per trarre, con il gr ado di maresciallo e  corrispondenti, giovani d i età non superiore a 32 anni alla data indicata nel bando di  concorso e in possesso di laurea definita con Decreto del Ministro della difesa, di  concerto con il Ministro delle infrastrutture e dei trasporti pe r i…",
-   "requisiti": "agli articoli 645 e 681 del c itato Decreto Le gislativo 15 marzo 2010, n. 66, in possesso dei  prescritti requisiti , che abbiano ripor tato il punteggio più alto nell’ordine della relativa  graduatoria di merito .\nI vincitori saranno ammessi qual i Marescialli di 3^ Classe alla frequenza del corso applicativo  con riserva di accertamento, anche successiva all ’ammissione, dei requisiti prescritti e  subordinatamente all ’autorizzazione a effettuare assunzioni eventualmente previste dalla  normativa vigente.\nRequisiti generali di partecipazione\nPer partecipare al concorso di cui al presente bando i concorrenti devono possedere i seguenti …",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/83bad1e8-d94a-492d-b473-dadf485752c9",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=af6765fb6d5a470eacf6582848f08771",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:af6765fb6d5a470eacf6582848f08771",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:4562979f4dba4d3b80fbe366c436c47d",
-   "inpaId": "4562979f4dba4d3b80fbe366c436c47d",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Marescialli nomina diretta EI 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Sottufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 51,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-10-30",
-   "contratto": "",
-   "descrizione": "Concorso pubblico, per titoli ed esami, per il reclutamento, a nomina diretta, di 62 Marescialli da immettere nel Ruolo dei Marescialli dell’Esercito in servizio permanente",
-   "mansioni": "I concorrenti in s ervizio potranno fruire d ella licenza s traordinaria per esami limitatamente ai  giorni di svolgimento delle fasi concorsuali , nonché al te mpo strettamente necessario per il  raggiungimento della sede ove si svolgeranno tali fasi e per il rientro nella sede di servizio.",
-   "titoliStudio": "corrispondenti, giovani d i età non superiore a 32 anni alla data indicata nel bando di  concorso e in possesso di laurea definita con Decreto del Ministro della difesa, di  concerto con il Ministro delle infras trutture e dei trasporti per i concorsi relativi al\nSpecializzazione Sa nità e co n la Spec ializzazione Comando .\nSono altresì previsti i seguenti requisiti speciali per l ’accesso al ruolo de i…",
-   "requisiti": "645 e 681 del citato D ecreto Legislati vo 1 5 marzo 2010, n. 66, in possesso dei prescritti  requisiti, che abbiano riportato il punteggio più alto nell’ordine della relativa graduatoria finale\nRequisiti generali di partecipazione\nPer partecipare al concorso di cui al presente bando i concorrenti devono possedere i seguenti  requisiti generali:  a) essere cittadini italiani;  b) essere in pos sesso del tito lo di studio indicato tra i re quisiti s peciali di cui al successivo  comma 3 .\nIl requisito di cui al comma 1, lettera d), non è nuovamente accertato nei confronti del personale  militare in servi zio in posse sso dell’idoneità…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/3fb30d19-7a1a-4c04-aca6-f6e71a20c158",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4562979f4dba4d3b80fbe366c436c47d",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:4562979f4dba4d3b80fbe366c436c47d",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:4677f52ce26b479ba14ab21da6869c07",
-   "inpaId": "4677f52ce26b479ba14ab21da6869c07",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Marescialli nomina diretta MM 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Sottufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 33,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "2026-10-30",
-   "contratto": "",
-   "descrizione": "Concorso pubblico, per titoli ed esami, per il reclutamento, a nomina diretta, di 33 capi di 3^ cl. da immettere nel Ruolo Marescialli della Marina Militare",
-   "mansioni": "Sul portale del reclutamento (da ora in poi portale inPA), raggiun gibile all’indirizzo  www.inpa.gov.it, verranno pubblicati il presente bando di concorso, i termini per la presentazione  delle domande, il reindirizzamento al portale per le attività di cui ai precedenti commi 2 e 3; nel  portale i nPA, inoltre, potranno essere inser ite ulteriori informazioni, comprese quelle relative  all’avvenuta pubblicazione…",
-   "titoliStudio": "Per partecipare al concorso di cui al presente bando i concorrenti devono possedere i seguenti  requisiti generali:  a) essere cittadini italiani;  b) essere in possesso del titolo di studio indicato tra i requisiti speciali di c ui al succ essivo  comma 3.\nMarina ai sensi dell’art. 682 del Decreto Legislativo 15 marzo 2010, n. 66:  a) essere in possesso di uno dei titoli di studio indicati nell’appendice al…",
-   "requisiti": "Marina Militare, dall’ Opera nazionale per i figli degli a viatori e dall’ Opera nazionale di  assistenza per gli orfani dei m ilitari dell’Arma dei carabinieri di cui agli articoli 645 e 681 del  citato Decreto Legislativo 15 marz o 2010, n. 66, in pos sesso dei prescritti requisiti, che abbiano\nI vincitori saranno ammessi quali Capi di 3^cl. alla frequenza del corso applicativo con riserva di  accertamento, anche successiva all’ammissione, dei requisiti prescritti e subordinatamente  all’autorizzazione a effettuare assunzioni eventualmente previste dalla normativa vigente.\nRequisiti generali di partecipazione\nPer partecipare al concorso…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/810db08e-2d9f-4501-97c7-3f2d17a75d05",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4677f52ce26b479ba14ab21da6869c07",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:4677f52ce26b479ba14ab21da6869c07",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "cp:universita-della-calabria-concorso-collaboratore-cosenza-2026-7",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università della Calabria, 1 collaboratore",
-   "ente": "Università della Calabria",
-   "profilo": "collaboratore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-07",
-   "pubblicazione": "",
-   "descrizione": "Bando di Selezione Pubblica per il conferimento di n. 1 (uno) incarico di collaborazione individuale a un/una Esperto/a per lo svolgimento delle attività relative ai Work Package WP1 nell’ambito del progetto “STAR X”.",
-   "link": "https://www.concorsipubblici.com/universita-della-calabria-concorso-collaboratore-cosenza-2026-7",
-   "inpaId": "0b32e86ec10e40f994648b27f08a851d",
-   "contratto": "tempo determinato",
-   "mansioni": "che la materia oggetto della selezione è connessa/non è connessa all’attività di lavoro  autonomo esercitata abitualmente.\nI/Le candidati/e dichiarati/e vincitori/trici saranno invitati/e a stipulare un contratto di prestazione d’opera  di diritto privato con il quale sar anno obbligati/e a fornire l’attività di cui al presente bando.\nProfilo  professionale e  attività da svolgere",
-   "titoliStudio": "● Diploma di laurea conseguito secondo l’ordinamento previgente al D.M. 509/99 oppure Laurea Specialistica (LS) o Laurea Magistrale/Magistrale a Ciclo Unico (LM/LMCU) in Fisica o Ingegneria Informatica o equiparate;\nFisica \nIngegneria informatica",
-   "requisiti": "● Diploma di laurea conseguito secondo l’ordinamento previgente al D.M. 509/99 oppure Laurea Specialistica (LS) o Laurea Magistrale/Magistrale a Ciclo Unico (LM/LMCU) in Fisica o Ingegneria Informatica o equiparate; \n● Esperienza professionale di almeno 3 (tre) anni coerente con il profilo richiesto in ambito pubblico e/o privato e grandi strutture di ricerca europee.",
-   "prove": "Colloquio.\nSono necessarie conoscenze e competenze nei seguenti ambiti:\n• EPICS: controllori I/O (IOC), integrazione strumentale, supervisione, archiviazione storica e allarmi.\n• Python, Linux, versionamento, test e documentazione.\n• Gestione dati: buffering, trasferimenti, integrità, metadati,…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20n.%20386%20del%2026.11.2026%20-%201%20esperto%20STAR%20X.pdf",
-   "key": "inpa:0b32e86ec10e40f994648b27f08a851d",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Università della Calabria (UniCal)"
-   ],
-   "categoria": "istruzione"
-  },
   {
    "id": "inpa:fd91ac92bd40467d93b48d23ca07f90e",
    "inpaId": "fd91ac92bd40467d93b48d23ca07f90e",
@@ -567,12 +264,11 @@
    "id": "inpa:4685c692cf904e9b8e037186ef41cccb",
    "inpaId": "4685c692cf904e9b8e037186ef41cccb",
    "fonti": [
-    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "Concorso pubblico, per esami, per l’assunzione part time 50% a tempo indeterminato di n. 1 Funzionario Tecnico – Area dei Funzionari e dell’Elevata Qualificazione – CCNL Funzioni Locali – del Comune di San Sosti",
    "ente": "Comune di San Sosti",
-   "profilo": "funzionario tecnico",
+   "profilo": "tecnic",
    "sedi": [
     "Cosenza"
    ],
@@ -583,55 +279,17 @@
    "contratto": "tempo indeterminato, part time",
    "descrizione": "Il profilo di Funzionario tecnico individuato attraverso la presente procedura sarà ascritto all’Area \ndei Funzionari e dell’Elevata Qualificazione, di cui al vigente sistema di classificazione professionale \ndel CCNL Funzioni Locali (CCNL 2022-2024). \nAppartengono a quest’area i lavoratori strutturalmente inseriti nei processi amministrativi-contabili \ne tecnici e nei sistemi di erogazione dei servizi che nel quadro di indirizzi generali, assicurano il \npresidio di importanti e diversi processi, concorrendo al raggiungimento degli obiettivi stabiliti, \nassicurando la qualità dei servizi e…",
    "mansioni": "organizzativa, professionale atta a consentire lo svolgimento di attività di conduzione,",
-   "titoliStudio": "a) Per partecipare alla procedura concorsuale è richiesto il possesso di uno dei seguenti titoli di studio, ovvero di titolo riconosciuto equipollente o equiparato dalla normativa vigente: laurea magistrale (D.M. 270/04) appartenente a una delle seguenti classi: LM-3 Architettura del paesaggio;\nLM-4 Architettura e ingegneria edile-architettura;\nLM-23 Ingegneria civile;\narchitettura \nIngegneria civile \nIngegneria…",
-   "requisiti": "a) Per partecipare alla procedura concorsuale è richiesto il possesso di uno dei seguenti titoli di studio, ovvero di titolo riconosciuto equipollente o equiparato dalla normativa vigente: laurea magistrale (D.M. 270/04) appartenente a una delle seguenti classi: LM-3 Architettura del paesaggio; LM-4 Architettura e ingegneria edile-architettura; LM-23 Ingegneria civile; LM-24 Ingegneria dei sistemi edilizi; LM-26 Ingegneria della sicurezza; LM-35 Ingegneria per l'ambiente e il territorio; LM-48 Pianificazione territoriale urbanistica e ambientale; ovvero laurea specialistica (D.M. 509/99) o…",
-   "prove": "Materie:\nConoscenze generali su enti locali, lavori e contratti pubblici, sicurezza, sostenibilità;\nOrdinamento degli enti locali (D.Lgs. 267/2000 e s.m.i.);\nNormativa in materia di urbanistica ed edilizia privata;\nD.Lgs. 36/2023 e s.m.i. - Codice dei contratti pubblici;\nD.P.R. 207/2010 (parti…",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-10/bando%20concorso%20funzionario%20tecnico.pdf",
+   "linkBando": "https://portale.inpa.gov.it/api/media/474af244-baa1-457f-82c5-3182c5edb68e",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4685c692cf904e9b8e037186ef41cccb",
    "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-san-sosti-concorso-funzionario-tecnico-cosenza-2026"
-   ],
    "key": "inpa:4685c692cf904e9b8e037186ef41cccb",
    "primaVista": "2026-11-13",
    "entiMonitorati": [],
    "categoria": "comuni"
-  },
-  {
-   "id": "cp:universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-2",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Universita' degli studi Mediterranea di Reggio Calabria, due professori di prima fascia, vari GSD",
-   "ente": "Università «Mediterranea» di Reggio Calabria",
-   "profilo": "professore di prima fascia",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-10",
-   "pubblicazione": "",
-   "descrizione": "Valutazione comparativa, per titoli e discussione pubblica, per la\ncopertura di quattro posti di ricercatore a tempo determinato in\ntenure track, vari GSD. \n(GU n.87 del 10-11-2026)",
-   "link": "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-2",
-   "inpaId": null,
-   "contratto": "tempo indeterminato",
-   "mansioni": "",
-   "titoliStudio": "Dottorato di ricerca",
-   "requisiti": "titolo di dottore di ricerca o titolo equivalente, conseguito in Italia o all'estero",
-   "prove": "Valutazione dei titoli, del curriculum, della produzione scientifica, conoscenza della lingua straniera",
-   "candidatura": "https://unirc.portaleamministrazionetrasparente.it/pagina640_concorsi-attivi.html\nLa domanda deve essere trasmessa per via telematica al seguente\nindirizzo di posta elettronica certificata:\n[email protected] ; i files allegati al messaggio di posta\nelettronica dovranno essere in formato PDF (la…",
-   "linkBando": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2026"
-   ],
-   "key": "t:universita mediterranea di reggio calabr|2026-12-10|",
-   "primaVista": "2026-11-13",
-   "entiMonitorati": [
-    "Università Mediterranea di Reggio Calabria"
-   ],
-   "categoria": "istruzione"
   },
   {
    "id": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
@@ -1589,28 +1247,32 @@
    "id": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
    "inpaId": "0fdf7f3fa86c4a74b8ef8473ff579cee",
    "fonti": [
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "Selezione comparativa per l’assunzione, ex articolo 90 del D.Lgs. n. 267/2000 smi, a tempo determinato e parziale (24h settimanali), di n.1 Istruttore amministrativo addetto al supporto agli organi di governo – Area degli Istruttori CCNL Comparto Funzioni Locali",
    "ente": "Comune di Castrovillari",
    "profilo": "Istruttore amministrativo",
    "sedi": [
-    "Calabria"
+    "Cosenza"
    ],
    "nazionale": false,
    "posti": 1,
    "scadenza": "2026-12-15",
    "pubblicazione": "2026-12-05",
    "contratto": "tempo determinato, part time",
-   "descrizione": "Selezione comparativa per l'assunzione a tempo determinato ae parziale di n. 1 Istruttore amministrativo addetto al supporto agli organi di governo",
+   "descrizione": "Selezione comparativa per l’assunzione, ex articolo 90 del D.Lgs. n. 267/2000 smi, a tempo determinato e parziale (24h settimanali), di n.1 Istruttore amministrativo addetto al supporto agli organi di governo – Area degli Istruttori CCNL Comparto Funzioni Locali",
    "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
+   "titoliStudio": "Diploma di scuola secondaria di secondo grado (maturità) di durata quinquennale.\nPer qualsiasi diploma",
+   "requisiti": "Diploma di scuola secondaria di secondo grado (maturità) di durata quinquennale.",
+   "prove": "Il Sindaco si riserva la facoltà di sottoporre i candidati ad un colloquio volto a valutare l'esperienza e le qualità professionali possedute. In tal caso verrà inviata tempestiva comunicazione ai soggetti che abbiano presentato valida istanza di partecipazione, con indicazione della data fissata…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/300de21a-06ff-48ea-9b81-7bc0ba5084c6",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0fdf7f3fa86c4a74b8ef8473ff579cee",
    "linkEnte": "www.comune.castrovillari.cs.it",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-castrovillari-concorso-istruttore-amministrativo-cosenza-2026"
+   ],
    "key": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
    "primaVista": "2026-12-05",
    "entiMonitorati": [],
@@ -3945,6 +3607,73 @@
    "categoria": "forze"
   },
   {
+   "id": "cp:universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università «Mediterranea» di Reggio Calabria, 3 ricercatori",
+   "ente": "Università «Mediterranea» di Reggio Calabria",
+   "profilo": "professore di prima fascia",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-03",
+   "pubblicazione": "",
+   "descrizione": "Valutazione comparativa, per titoli e discussione pubblica, per la copertura di tre posti di ricercatore a tempo determinato in tenure track, vari GSD. (GU n.94 del 04-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
+   "inpaId": null,
+   "contratto": "tempo indeterminato",
+   "mansioni": "Attività didattiche e di ricerca da  svolgere\nIl docente svolgerà attività didattica coerentemente con la  programmazione didattica del Dipartimento; terrà moduli  nell’ambito del SSD CEAR-02/A (ex ICAR/03) nei Corsi di Laurea  di cui il Dipartimento è responsabile nell’ Ateneo e/o a cui il\nAttività di ricerca con riferimento alle tematiche del settore,  secondo quanto previsto dalla declaratoria del settore CEAR",
+   "titoliStudio": "a) i candidati che abbiano conseguito l’abilitazione scientifica nazionale ai sensi dell’art. 16 della Legge 240/2010 per il settore concorsuale (o per il nuovo GSD), ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per la fascia cui si riferisce la procedura di selezione;\nDottorato di ricerca",
+   "requisiti": "Alla selezione possono partecipare: \na) i candidati che abbiano conseguito l’abilitazione scientifica nazionale ai sensi dell’art. 16 della Legge 240/2010 per il settore concorsuale (o per il nuovo GSD), ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per la fascia cui si riferisce la procedura di selezione; \nb) i candidati che abbiano conseguito l’idoneità ai sensi della Legge 210/1998 in un settore scientificodisciplinare ricompreso nel settore concorsuale indicato nel bando (o per il nuovo GSD) e nella fascia corrispondente a quella per la quale viene emanato…",
+   "prove": "Eventuale prova didattica limitatamente ai candidati che non abbiano ricoperto il ruolo di professore di seconda fascia.\nLa prova didattica consiste nello svolgimento di una lezione della durata di 45 minuti su un argomento, relativo alle tematiche del settore scientifico-disciplinare, sorteggiato…",
+   "candidatura": "La domanda deve essere trasmessa per via telematica al seguente indirizzo di posta elettronica certificata: [email protected] - i files allegati al messaggio di posta elettronica dovranno essere in formato PDF (la data di presentazione della domanda e' attestata dalla ricevuta di accettazione).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando_n2_posti_i_fascia_art18_c1_signed_1.pdf",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-2027"
+   ],
+   "key": "t:universita mediterranea di reggio calabr|2027-01-03|",
+   "primaVista": "2026-12-07",
+   "entiMonitorati": [
+    "Università Mediterranea di Reggio Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "cp:universita-stranieri-dante-alighieri-di-reggio-di-calabria-concorso-ricercatore-reggio-calabria-0",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università per Stranieri «Dante Alighieri» di Reggio di Calabria, 1 ricercatore",
+   "ente": "Università per Stranieri «Dante Alighieri» di Reggio di Calabria",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-03",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato in tenure track, GSD 10/LIFI-01 - Linguistica e filologia italiana, per il Dipartimento di scienze della societa' e della formazione d'area mediterranea. (GU n.94 del 04-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-stranieri-dante-alighieri-di-reggio-di-calabria-concorso-ricercatore-reggio-calabria-0",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "il Regolamento per la chiamata, la mobilità, i compiti didattici, il conferimento di incarichi di  insegnamento e di didattica integrativa, il rilascio di autorizzazioni per attività esterne dei professori e  ricercatori, in particolare gli artt. 5, 8–12, 15, 16, 26 e 42;\nCome previsto dalla declaratoria del S.S.D. LIFI-01/A, il/la ricercatore/  ricercatrice svolge attività scientifica relativa allo studio della…",
+   "titoliStudio": "Dottorato di ricerca",
+   "requisiti": "Sono ammessi a partecipare i candidati, cittadini italiani o stranieri, in possesso del titolo di dottore di ricerca o di titolo equivalente conseguito all’estero.",
+   "prove": "Discussione pubblica.",
+   "candidatura": "La domanda è presentata esclusivamente per via telematica mediante la piattaforma raggiungibile all’indirizzo https://www.unidarc.it/concorsi/rtt-lifi01a/ e dalla pagina «Bandi - Concorsi» del sito istituzionale, entro le ore 23:59 (ora italiana) del trentesimo giorno successivo alla data di…",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/2026_11_17-Decreto-Presidenziale-n%C2%B081-Bando_RTT_LIFI-01A_IT.pdf",
+   "key": "t:universita per stranieri dante alighieri|2027-01-03|",
+   "primaVista": "2026-12-07",
+   "entiMonitorati": [
+    "Università per Stranieri Dante Alighieri – RC"
+   ],
+   "categoria": "istruzione"
+  },
+  {
    "id": "inpa:e1f893174d85457ba42afbe1f941a7ca",
    "inpaId": "e1f893174d85457ba42afbe1f941a7ca",
    "fonti": [
@@ -3978,6 +3707,43 @@
    "primaVista": "2026-12-03",
    "entiMonitorati": [],
    "categoria": "altro"
+  },
+  {
+   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università «Magna Graecia» di Catanzaro, 1 ricercatore",
+   "ente": "Università «Magna Graecia» di Catanzaro",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-04",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 05/BIOS-09 - Biochimica clinica e biologia molecolare clinica. (GU n.94 del 04-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "Indicazione dell’attività di ricerca: il/la candidato/a sarà chiamato/a a svolgere la propria attività di  ricerca nell’ambito degli indirizzi di ricerca dipartimentali, con riferimento ai temi e alle metodologie  proprie del gruppo scientifico - disciplinare 05/BIOS-14 Genetica, nel settore scientifico - disciplinare\nIn particolare, l’attività di ricerca dovrà essere svolta con riferimento alle  tematiche proprie…",
+   "titoliStudio": "Titolo di Dottore di Ricerca coerente con il BIOS-09/A - Biochimica clinica e biologia molecolare clinica, ovvero Diploma di Specializzazione Medica pertinente;\nDottorato di ricerca",
+   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• Titolo di Dottore di Ricerca coerente con il BIOS-09/A - Biochimica clinica e biologia molecolare clinica, ovvero Diploma di Specializzazione Medica pertinente; \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato nell’ambito di un progetto integralmente finanziato…",
+   "prove": "Discussione pubblica.",
+   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link: https://pica.cineca.it/unicz/dr-1735-2026/domande/ dalle ore 00:00 del 04.12.2026 alle ore 23:59 del 04.01.2027.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-28.pdf",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-2",
+    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-0",
+    "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-1"
+   ],
+   "key": "t:universita magna graecia di catanzaro|2027-01-04|",
+   "primaVista": "2026-12-07",
+   "entiMonitorati": [
+    "Università Magna Graecia di Catanzaro"
+   ],
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:57411ee993a54405a13a7ac451447256",
