@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T16:55+00:00",
+ "aggiornato": "2026-12-09T19:09+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
@@ -7,46 +7,74 @@
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 66
+   "bandi": 69
   },
   "Concorsando": {
    "ok": true,
    "bandi": 17
   }
  },
- "totale": 108,
- "nuoviOggi": 0,
+ "totale": 109,
+ "nuoviOggi": 1,
  "bandi": [
   {
-   "id": "inpa:fd91ac92bd40467d93b48d23ca07f90e",
-   "inpaId": "fd91ac92bd40467d93b48d23ca07f90e",
+   "id": "inpa:11e018725d934502b138e511c84903ef",
+   "inpaId": "11e018725d934502b138e511c84903ef",
    "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "SELEZIONE FUNZIONARIO CONTABILE E.Q.",
+   "titolo": "Comune di Amato – Selezione per titoli ed esami per 1 Funzionario tecnico a tempo determinato (36 mesi) e parziale (12 ore settimanali) – AMATO-FT_2026",
+   "ente": "Comune di Amato",
+   "profilo": "Funzionario tecnico",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-19",
+   "pubblicazione": "2026-12-09",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Selezione per 1 Funzionario tecnico per 36 mesi e 12 ore settimanali, Area Tecnica del Comune di Amato (CZ).",
+   "mansioni": "La sede di lavoro è il Comune di Amato, ferma restando la necessità di effettuare sopralluoghi e attività  esterne connesse alle mansioni attribuite.\nLa prova scritta si svolgerà in una data distinta da quella eventualmente fissata per la preselezione.\nIl dipendente svolgerà attività tecniche e amministrative riconducibili al profilo di Funzionario tecnico,  nell’ambito delle competenze dell’Area di assegnazione e…",
+   "titoliStudio": "Laurea Triennale ai sensi del D.M. n. 270/2004 appartenente ad una delle seguenti classi: L -2\nLaurea Triennale ai sensi del D.M. n. 509/1999 appartenente ad una delle seguenti classi: 01\nLaurea Magistrale ai sensi del D.M. n. 270/2004 appartenente ad una delle seguenti classi: LM- 3",
+   "requisiti": "Il dipendente svolgerà attività tecniche e amministrative riconducibili al profilo di Funzionario tecnico,  nell’ambito delle competenze dell’Area di assegnazione e nel rispetto dei requisiti professionali  eventualmente prescritti per specifiche attività.\nc) Competenza linguistica: adeguata conoscenza della lingua inglese;\nArticolo 5 – Requisiti generali di ammissione\nPossono partecipare alla selezione i candidati e le candidate che, alla data di scadenza del presente bando,  siano in possesso dei seguenti requisiti:  a) cittadinanza italiana, salvo le equiparazioni stabilite dalle leggi vigenti (cittadinanza della Repubblica di\nsiano in…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/90b0627c-13e8-4b92-8243-65723014520e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=11e018725d934502b138e511c84903ef",
+   "linkEnte": "https://comune.amato.cz.it/it",
+   "key": "inpa:11e018725d934502b138e511c84903ef",
+   "primaVista": "2026-12-09",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "cp:comune-di-calopezzati-concorso-funzionario-contabile-cosenza-2026",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Comune di Calopezzati, 1 funzionario contabile",
    "ente": "Comune di Calopezzati",
    "profilo": "funzionario contabile",
    "sedi": [
     "Cosenza"
    ],
    "nazionale": false,
-   "posti": 1,
+   "posti": null,
    "scadenza": "2026-12-09",
-   "pubblicazione": "2026-11-09",
-   "contratto": "tempo indeterminato, part time",
+   "pubblicazione": "",
    "descrizione": "Il Comune di Calopezzati, in provincia di Cosenza, indice un concorso pubblico per esami per la copertura a tempo indeterminato e parziale (91,67%, 33 ore settimanali) di 1 funzionario contabile (Area dei Funzionari e dell’Elevata Qualificazione) da assegnare all’Area Finanziaria.\nPer partecipare serve una laurea nelle classi previste dal bando (area economico-statistica), triennale o magistrale. Le prove sono una prova scritta e una prova orale; se le domande sono troppe può essere svolta una preselezione a risposta multipla. La tassa di concorso è di 10 euro.",
+   "link": "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-contabile-cosenza-2026",
+   "inpaId": "fd91ac92bd40467d93b48d23ca07f90e",
+   "contratto": "tempo indeterminato, part time",
    "mansioni": "Le date e il luogo dove si svolgeranno le prove d ’esame verrà pubblicato almeno quindici giorni prima  dello svolgimento delle stesse, mediante apposito a vviso sul portale INPA e sul sito  www.comune.calopezzati.cs.it nella sezione “Amminis trazione Trasparente” – sottosezione “Bandi di  concorso”; tale avviso ha valore di notifica a tutt i gli effetti e non seguirà pertanto nessun’altra  comunicazione al riguardo.",
    "titoliStudio": "Laurea Magistrale ex D.M. 270/2004 nelle seguenti classi:\n− LM-56 Scienze dell’economia;\n− LM-77 Scienze Economico-Aziendali;\nScienze Economico Aziendali \nScienze statistiche",
    "requisiti": "Possesso di uno dei seguenti titoli di studio:\nLaurea Magistrale ex D.M. 270/2004 nelle seguenti classi:\n− LM-56 Scienze dell’economia;\n− LM-77 Scienze Economico-Aziendali;\n− LM-82 Scienze Statistiche;\n− Lauree Specialistiche (LS) di cui al D.M. 509/99 e i Diplomi di Laurea vecchio ordinamento (DL) ad esse equiparate unicamente così come previsto dalla Tabella allegata al Decreto Interministeriale 09-07-2009 (09A11795).\nQualora un Diploma di Laurea conseguito secondo il vecchio ordinamento, trovi corrispondenza con più classi di Laurea Specialistiche o Magistrali ai sensi del citato Decreto…",
    "prove": "Preselezione: la commissione esaminatrice si riserva di sottoporre i candidati ad una prova preselettiva a risposta multipla sulle stesse materie oggetto delle prove d’esame, qualora a seguito di insindacabile giudizio della medesima il numero delle domande pervenute dovesse essere ritenuto…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
    "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando-Concorso_FUNZIONARIO-CONTABILE%20_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fd91ac92bd40467d93b48d23ca07f90e",
-   "linkEnte": "https://comune.calopezzati.cs.it/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-contabile-cosenza-2026",
     "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-contabile-presso-comune-di-calopezzati/"
    ],
    "key": "inpa:fd91ac92bd40467d93b48d23ca07f90e",
@@ -288,6 +316,41 @@
    "linkEnte": "",
    "key": "inpa:4685c692cf904e9b8e037186ef41cccb",
    "primaVista": "2026-11-13",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:88413e80e14848859292ecf2054a6522",
+   "inpaId": "88413e80e14848859292ecf2054a6522",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "*REVOCATO* - AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E FULL- TIME EX ART. 110, COMMA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUN-ZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO MANUTENTIVO",
+   "ente": "Comune di Rocca di Neto",
+   "profilo": "Funzionario tecnico - manutentivo",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-11",
+   "pubblicazione": "2026-12-01",
+   "contratto": "tempo determinato",
+   "descrizione": "Selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Manutentivo del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (36 ore settimanali).",
+   "mansioni": "Igiene urbana: gestione dei servizi e delle attività di competenza comunale in materia  di igiene urbana.  d) Gli aspiranti inoltre devono essere in possesso di:",
+   "titoliStudio": "b) Abilitazione all’esercizio della professione di Ingegnere o Architetto e iscrizione almeno quinquennale al relativo ordine di appartenenza (l’iscrizione all’ordine non è richiesta nel caso in cui il partecipante abbia dovuto, per ragioni di ufficio, procedere alla cancellazione, stanti previsioni regolamentari e legislative che ne statuiscono la incompatibilità per via della professione esercitata);\narchitettura…",
+   "requisiti": "a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M. 03.11.1999, n.509 e successive modificazioni ed integrazioni, ovvero il possesso delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/99 ovvero delle corrispondenti Lauree Magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, sulla base della tabella di equiparazione contenuta nel nuovo Decreto interministeriale 9 luglio…",
+   "prove": "Il colloquio verterà sulle seguenti materie: patrimonio pubblico e sua gestione e valorizzazione,opere pubbliche e manutenzioni, igiene urbano, appalti e contratti pubblici, ordinamento enti locali, legge sul procedimento amministrativo, competenze ed esperienze maturate, problem solving.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso%20di%20selezione%20pubblica%20incarico%20ex%20art.%20110%20Tecnico%20%281%29.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88413e80e14848859292ecf2054a6522",
+   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026-0"
+   ],
+   "key": "inpa:88413e80e14848859292ecf2054a6522",
+   "primaVista": "2026-12-02",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -1010,6 +1073,7 @@
    "id": "inpa:c9dfa407895c4926b8a9577bddd40e31",
    "inpaId": "c9dfa407895c4926b8a9577bddd40e31",
    "fonti": [
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "Selezione ex art. 110 TUEL – n. 1 Funzionario Tecnico, 18 ore, Area VII Riserva Valli Cupe",
@@ -1026,12 +1090,15 @@
    "descrizione": "Selezione ex art. 110, c. 1, TUEL – n. 1 Funzionario Tecnico ad alta specializzazione, tempo determinato e parziale (18 ore), Area VII – Riserva Valli Cupe.",
    "mansioni": "",
    "titoliStudio": "Selezione ex art. 110, c. 1, TUEL – n. 1 Funzionario Tecnico ad alta specializzazione, tempo determinato e parziale (18 ore), Area VII – Riserva Valli Cupe.\nAVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO E PARZIALE (18 ORE SETTIMANALI), AI SENSI DELL'ART. 110, COMMA 1, D.LGS. 267/2000, DI FUNZIONARIO TECNICO AD ALTA SPECIALIZZAZIONE PRESSO L'AREA VII – AMBIENTE, TURISMO E…",
-   "requisiti": "Requisiti generali\n1. cittadinanza italiana o di uno Stato membro dell'Unione europea, nei limiti dell'art. 38 D.Lgs.\n2. età non inferiore a 18 anni e non superiore all'età prevista per il collocamento a riposo  d'ufficio;\n3. godimento dei diritti civili e politici;\n4. idoneità fisica all'impiego e alle mansioni;",
+   "requisiti": "1. Titolo di studio: Laurea Magistrale (LM) appartenente a una delle seguenti classi: LM-3, LM-4, LM-23, LM-24, LM-26, LM-35, LM-48, ovvero Laurea Specialistica (LS) o Diploma di Laurea (DL) del vecchio ordinamento equipollenti per legge, ovvero equiparati alle suddette classi dalla tabella allegata al decreto interministeriale del 9 luglio 2009. In caso di equipollenza, il candidato deve dichiarare espressamente la norma di legge che stabilisce l'equipollenza del titolo posseduto a una delle lauree sopra indicate. \n2. Requisiti di servizio:\na) comprovata esperienza professionale pluriennale…",
    "prove": "Per colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/33d7474c-ee43-4e2b-a1e6-80459d90c754",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso_art110_Funzionario_Tecnico_Area_VII_Valli_Cupe..pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c9dfa407895c4926b8a9577bddd40e31",
    "linkEnte": "https://webapp.comune.sersale.cz.it/AlboPretorio/Public/Pubblicazioni?codice=1&pagina=Cronologico",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-sersale-concorso-funzionario-tecnico-catanzaro-2026"
+   ],
    "key": "inpa:c9dfa407895c4926b8a9577bddd40e31",
    "primaVista": "2026-12-04",
    "entiMonitorati": [],
@@ -1275,41 +1342,6 @@
    ],
    "key": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
    "primaVista": "2026-12-05",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:88413e80e14848859292ecf2054a6522",
-   "inpaId": "88413e80e14848859292ecf2054a6522",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E FULL- TIME EX ART. 110, COMMA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUN-ZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO MANUTENTIVO",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "Funzionario tecnico - manutentivo",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-12-01",
-   "contratto": "tempo determinato",
-   "descrizione": "Selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Manutentivo del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (36 ore settimanali).",
-   "mansioni": "Igiene urbana: gestione dei servizi e delle attività di competenza comunale in materia  di igiene urbana.  d) Gli aspiranti inoltre devono essere in possesso di:",
-   "titoliStudio": "b) Abilitazione all’esercizio della professione di Ingegnere o Architetto e iscrizione almeno quinquennale al relativo ordine di appartenenza (l’iscrizione all’ordine non è richiesta nel caso in cui il partecipante abbia dovuto, per ragioni di ufficio, procedere alla cancellazione, stanti previsioni regolamentari e legislative che ne statuiscono la incompatibilità per via della professione esercitata);\narchitettura…",
-   "requisiti": "a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M. 03.11.1999, n.509 e successive modificazioni ed integrazioni, ovvero il possesso delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/99 ovvero delle corrispondenti Lauree Magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, sulla base della tabella di equiparazione contenuta nel nuovo Decreto interministeriale 9 luglio…",
-   "prove": "Il colloquio verterà sulle seguenti materie: patrimonio pubblico e sua gestione e valorizzazione,opere pubbliche e manutenzioni, igiene urbano, appalti e contratti pubblici, ordinamento enti locali, legge sul procedimento amministrativo, competenze ed esperienze maturate, problem solving.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso%20di%20selezione%20pubblica%20incarico%20ex%20art.%20110%20Tecnico%20%281%29.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88413e80e14848859292ecf2054a6522",
-   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026-0"
-   ],
-   "key": "inpa:88413e80e14848859292ecf2054a6522",
-   "primaVista": "2026-12-02",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -2160,6 +2192,7 @@
    "id": "inpa:c10df156dc224dc7828cefdcd4c2787e",
    "inpaId": "c10df156dc224dc7828cefdcd4c2787e",
    "fonti": [
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 1 INCARICO DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO - EX ART. 110 COMMA 2 DEL D.LGS. 267/2000",
@@ -2175,13 +2208,16 @@
    "contratto": "tempo determinato, tempo pieno",
    "descrizione": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 1 INCARICO DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO DI DURATA NON SUPERIORE A QUELLA DEL MANDATO DEL SINDACO - EX ART. 110 COMMA 2 DEL D.LGS. 267/2000",
    "mansioni": "Il curriculum vitae deve contenere tutte le indicazioni utili a valutare la formazione (titoli di studio pos- seduti, con data e sede del conseguimento, votazione riportata; l’esatta indicazione di percorsi di  formazione professionale, specializzazioni, dottorati, o altri titoli) e le attività professionali svolte (in- carichi ricoperti e relative mansioni ed inquadramento contrattuale, enti, sedi e periodi nei…",
-   "titoliStudio": "A. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:  c_h224.Comune di Reggio Calabria - Prot.\nC. CLASSI DI LAUREA MAGISTRALE DM 270/04:",
-   "requisiti": "Negli altri enti, il regolamento sull'ordinamento degli uffici e dei servizi stabilisce i limiti, i  criteri e le modalità con cui possono essere stipulati, al di fuori della dotazione organica, solo in assenza  di professionalità analoghe presenti all'interno dell'ente, contratti a tempo determinato di dirigenti, alte  specializzazioni o funzionari dell 'area direttiva, fermi restando i requisiti richiesti per la qualifica da  ricoprire.\nIl candidato dovrà possedere i seguenti requisiti:\nRequisiti specifici\nÈ richiesto il possesso dei seguenti specifici requisiti:\nConoscenza della lingua inglese e dei programmi informatici più diffusi;",
+   "titoliStudio": "A. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:\nC. CLASSI DI LAUREA MAGISTRALE DM 270/04:\narchitettura \nIngegneria civile \nIngegneria edile \nScienze geologiche",
+   "requisiti": "È richiesto il possesso dei seguenti specifici requisiti:\nA. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nArchitettura;\nIngegneria (civile; edile; per l’ambiente ed il territorio; edile – architettura);\nUrbanistica;\nPianificazione Territoriale ed Urbanistica;\nPolitica del Territorio;\nScienze Geologiche\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:\nc_h224.Comune di Reggio Calabria - Prot. 02/12/2026.0305342.I \n3/S Architettura del paesaggio\n4/S Architettura e ingegneria edile\n28/S Ingegneria civile\n54/S Pianificazione territoriale, urbanistica e ambientale\nC. CLASSI DI…",
    "prove": "Per titoli e colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/536f56bf-56ad-4694-9784-df529b82f17f",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO_N._1_DIRIGENTE%20area%20tecnica%20art%20110%20comma%202%20tuel.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c10df156dc224dc7828cefdcd4c2787e",
    "linkEnte": "https://trasparenza.reggiocal.it/it/trasparenza/bandi-di-concorso/avvisi.html",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-reggio-calabria-concorso-dirigente-tecnico-reggio-calabria-2026-0"
+   ],
    "key": "inpa:c10df156dc224dc7828cefdcd4c2787e",
    "primaVista": "2026-12-03",
    "entiMonitorati": [
@@ -2193,6 +2229,7 @@
    "id": "inpa:238098ffd70141218a37c2985ad514a1",
    "inpaId": "238098ffd70141218a37c2985ad514a1",
    "fonti": [
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 3 INCARICHI DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO - EX ART. 110 COMMA 1 DEL D.LGS. 267/2000",
@@ -2208,13 +2245,16 @@
    "contratto": "tempo determinato, tempo pieno",
    "descrizione": "AVVISO ESPLORATIVO PER IL CONFERIMENTO DI N. 3 INCARICHI DI DIRIGENTE AREA TECNICA A TEMPO PIENO E DETERMINATO DI DURATA NON SUPERIORE A QUELLA DEL MANDATO DEL SINDACO - EX ART. 110 COMMA 1 DEL D.LGS. 267/2000",
    "mansioni": "4 | 6  formazione professionale, specializzazioni, dottorati, o altri titoli) e le attività professionali svolte  (incarichi ricoperti e relative mansioni ed inquadramento contrattuale, enti, sedi e periodi nei quali sono  state svolte le attività), in relazione ai requisiti richiesti.",
-   "titoliStudio": "107, 109 e 110 comma 1 rubricato “Incarichi a contratto , che testualmente recita: “Lo statuto può  prevedere che la copertura dei posti di responsabili dei servizi o degli uffici, di qualifiche dirigenziali o di alta  specializzazione, possa avvenire mediante contratto a tempo determinato.\nA. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:",
-   "requisiti": "Fermi restando i requisiti richiesti per la  qualifica da ricoprire, gli incarichi a contratto di cui al presente comma sono conferiti previa selezione pubblica  volta ad accertare, in capo ai soggetti interessati, il possesso di comprovata esperienza pluriennale e specifica  professionalità nelle materie oggetto dell' incarico”\nIl candidato dovrà possedere i seguenti requisiti:\nRequisiti specifici\nÈ richiesto il possesso dei seguenti specifici requisiti:\nConoscenza della lingua inglese e dei programmi informatici più diffusi;",
-   "prove": "Per titoli e colloquio",
+   "titoliStudio": "A. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:\nC. CLASSI DI LAUREA MAGISTRALE DM 270/04:\narchitettura \nIngegneria civile \nIngegneria edile",
+   "requisiti": "È richiesto il possesso dei seguenti specifici requisiti:\nA. DIPLOMA DI LAUREA (DL) CONSEGUITO CON IL VECCHIO ORDINAMENTO IN:\nArchitettura;\nIngegneria (civile; edile; per l’ambiente ed il territorio; edile – architettura);\nUrbanistica;\nPianificazione Territoriale ed Urbanistica;\nPolitica del Territorio;\nScienze Geologiche\nB. CLASSI DI LAUREA SPECIALISTICA DM 509/99:\n3/S Architettura del paesaggio\n4/S Architettura e ingegneria edile\n28/S Ingegneria civile\n54/S Pianificazione territoriale, urbanistica e ambientale\nC. CLASSI DI LAUREA MAGISTRALE DM 270/04:\nLM-3 Architettura del Paesaggio\nLM-4…",
+   "prove": "La valutazione delle candidature avverrà sulla base dei seguenti criteri, desumibili dalla domanda, dal curriculum e dall'eventuale colloquio: a) coerenza del percorso formativo e professionale con le funzioni dell'Area Tecnica; b) esperienza dirigenziale o apicale maturata in ambiti tecnici,…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/a2b85916-0bdd-46f4-bc5c-72426f41ac22",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO_N._3__DIRIGENTI%20AREA%20TECNICA%20EX%20ART.%20110%20COMMA%201%20tuel.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=238098ffd70141218a37c2985ad514a1",
    "linkEnte": "https://trasparenza.reggiocal.it/it/trasparenza/bandi-di-concorso/avvisi.html",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-reggio-calabria-concorso-dirigente-tecnico-reggio-calabria-2026"
+   ],
    "key": "inpa:238098ffd70141218a37c2985ad514a1",
    "primaVista": "2026-12-03",
    "entiMonitorati": [
@@ -2803,78 +2843,6 @@
    "categoria": "comuni"
   },
   {
-   "id": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "inpaId": "a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
-   "ente": "Comune di Crotone",
-   "profilo": "Dirigente Area Tecnica",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-12-07",
-   "contratto": "tempo indeterminato",
-   "descrizione": "Il Comune di Crotone indice un concorso pubblico, per soli esami, per assumere a tempo indeterminato 1 dirigente dell'area tecnica (CCNL Funzioni Locali, area dirigenza), con competenze in urbanistica, lavori pubblici, appalti, PNRR, patrimonio, ambiente e sicurezza. Il concorso è correlato alla procedura per il dirigente contabile ai sensi dell'art. 28, comma 1-bis, del D.L. 75/2023.\nServe una laurea nelle classi previste dal bando, l'abilitazione professionale e una delle esperienze di servizio o professionali richieste (ad esempio 5 anni di servizio in una pubblica amministrazione in…",
-   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di…",
-   "requisiti": "Titolo di studio \n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica; Pianificazione territoriale, urbanistica e ambientale; Politica del territorio; Urbanistica e titoli equipollenti; \n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra indicati, ai sensi del Decreto Interministeriale 9 luglio…",
-   "prove": "MATERIE OGGETTO DI ESAME\n1. Legislazione in materia di urbanistica ed edilizia;\n2. legislazione in materia ambientale (D.lgs 152/2006 e s.m.i.)\n3. La legislazione in materia di contenimento energetico;\n4. Demanio e patrimonio, concessioni e normativa in materia di espropriazione per pubblica…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando_Dirigente%20Area%20Tecnica_signed_Marcato.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "linkEnte": "https://www.comune.crotone.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-crotone-concorso-dirigente-tecnico-crotone-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-dirigente-area-tecnica-presso-il-comune-di-crotone/"
-   ],
-   "key": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
-   "inpaId": "eeb81cd86b4f4cf781260cd1547dad2d",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CROTONE -  BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO…",
-   "ente": "Comune di Crotone",
-   "profilo": "Dirigente Contabile",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-12-07",
-   "contratto": "",
-   "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO DALL’ESTERNO",
-   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in Economia e Commercio o titolo accademico del vecchio ordinamento equipollente;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata al diploma di laurea sopra indicato, ai sensi del Decreto Interministeriale 9 luglio 2009.",
-   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e2c7a589-2157-44dd-a719-fb3849da1241",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eeb81cd86b4f4cf781260cd1547dad2d",
-   "linkEnte": "https://www.comune.crotone.it/",
-   "key": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
    "id": "inpa:211cde6a663b4dfbab88b9ed5f694240",
    "inpaId": "211cde6a663b4dfbab88b9ed5f694240",
    "fonti": [
@@ -3050,6 +3018,78 @@
     "Esercito Italiano"
    ],
    "categoria": "forze"
+  },
+  {
+   "id": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "inpaId": "a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
+   "ente": "Comune di Crotone",
+   "profilo": "Dirigente Area Tecnica",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-11-27",
+   "contratto": "tempo indeterminato",
+   "descrizione": "Il Comune di Crotone indice un concorso pubblico, per soli esami, per assumere a tempo indeterminato 1 dirigente dell'area tecnica (CCNL Funzioni Locali, area dirigenza), con competenze in urbanistica, lavori pubblici, appalti, PNRR, patrimonio, ambiente e sicurezza. Il concorso è correlato alla procedura per il dirigente contabile ai sensi dell'art. 28, comma 1-bis, del D.L. 75/2023.\nServe una laurea nelle classi previste dal bando, l'abilitazione professionale e una delle esperienze di servizio o professionali richieste (ad esempio 5 anni di servizio in una pubblica amministrazione in…",
+   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
+   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di…",
+   "requisiti": "Titolo di studio \n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica; Pianificazione territoriale, urbanistica e ambientale; Politica del territorio; Urbanistica e titoli equipollenti; \n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra indicati, ai sensi del Decreto Interministeriale 9 luglio…",
+   "prove": "MATERIE OGGETTO DI ESAME\n1. Legislazione in materia di urbanistica ed edilizia;\n2. legislazione in materia ambientale (D.lgs 152/2006 e s.m.i.)\n3. La legislazione in materia di contenimento energetico;\n4. Demanio e patrimonio, concessioni e normativa in materia di espropriazione per pubblica…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando_Dirigente%20Area%20Tecnica_signed_Marcato.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "linkEnte": "https://www.comune.crotone.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-crotone-concorso-dirigente-tecnico-crotone-2026",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-dirigente-area-tecnica-presso-il-comune-di-crotone/"
+   ],
+   "key": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
+   "primaVista": "2026-11-27",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
+   "inpaId": "eeb81cd86b4f4cf781260cd1547dad2d",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "COMUNE DI CROTONE -  BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO…",
+   "ente": "Comune di Crotone",
+   "profilo": "Dirigente Contabile",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-11-27",
+   "contratto": "",
+   "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO DALL’ESTERNO",
+   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
+   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in Economia e Commercio o titolo accademico del vecchio ordinamento equipollente;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata al diploma di laurea sopra indicato, ai sensi del Decreto Interministeriale 9 luglio 2009.",
+   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e2c7a589-2157-44dd-a719-fb3849da1241",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eeb81cd86b4f4cf781260cd1547dad2d",
+   "linkEnte": "https://www.comune.crotone.it/",
+   "key": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
+   "primaVista": "2026-11-27",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
   },
   {
    "id": "inpa:9f3cd9ae269a412cabce95564da248c3",
