@@ -1,506 +1,22 @@
 {
- "aggiornato": "2026-12-11T22:09+00:00",
+ "aggiornato": "2026-12-12T20:53+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 102
+   "bandi": 99
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 72
+   "bandi": 70
   },
   "Concorsando": {
    "ok": true,
    "bandi": 18
   }
  },
- "totale": 112,
- "nuoviOggi": 11,
+ "totale": 109,
+ "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:2593563cab584620ab8eed4355a50208",
-   "inpaId": "2593563cab584620ab8eed4355a50208",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "SCELTA COMUNE VINCITORI - Concorso pubblico su base territoriale, per esami, per il reclutamento di n. 36 funzionari con competenze economiche e contabili (cod. ECO-02, ECO-03, ECO-11)",
-   "ente": "Comune di Portigliola",
-   "profilo": "Funzionario con competenze economiche e contabili - Codice ECO-02",
-   "sedi": [
-    "Campania",
-    "Sicilia"
-   ],
-   "nazionale": false,
-   "posti": 6,
-   "scadenza": "2026-12-16",
-   "pubblicazione": "2026-12-11",
-   "contratto": "",
-   "descrizione": "SCELTA COMUNE VINCITORI - Concorso pubblico su base territoriale, per esami, per il reclutamento di n. 36 funzionari con competenze economiche e contabili (cod. ECO-02, ECO-03, ECO-11)",
-   "mansioni": "Nell’ambito della procedura concorsuale di cui al presente bando la Commissione  interministeriale RIPAM, da ora in avanti Commissione RIPAM, svolge i compiti di cui  all’articolo 35, comma 5, del decreto legislativo 30 marzo 2001, n. 165, fatte salve le competenze  della commissione esaminatrice.",
-   "titoliStudio": "Laurea Magistrale (LM) in:\nStudi  europei (LM-90) o titoli equiparati secondo la normativa vigente;\nScienze economiche per l’ambiente e la  cultura (LM-76);",
-   "requisiti": "“Reclutamento per l’innovazione e lo sviluppo nei piccoli comuni ” e i piccoli Comuni non  ammessi a seguito della verifica del possesso dei requisiti indicati nel citato avviso;\nRequisiti per l’ammissione\nPer l’ammissione al concorso sono richiesti i seguenti requisiti che devono essere posseduti  sia alla data di scadenza del termine stabilito per la presentazione delle domande che all’atto  della sottoscrizione del contratto di lavoro:\nPer i candidati non cittadini italiani e non titolari dello status di rifugiato o di protezione  sussidiaria, il godimento dei diritti civili e politici di cui al comma 1, lettera c), è riferito al Paese …",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/01e7ab33-0e27-40d1-9054-0e7ffc507be4",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2593563cab584620ab8eed4355a50208",
-   "linkEnte": "",
-   "key": "inpa:2593563cab584620ab8eed4355a50208",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:bcfb21ec6e224851ba73ddbaf768f2d3",
-   "inpaId": "bcfb21ec6e224851ba73ddbaf768f2d3",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVIO DELLA PROCEDURA DI STABILIZZAZIONE, AI SENSI DELL'ART. 3, COMMA 5, DEL DECRETO-LEGGE 22 APRILE 2023, N. 44, CONVERTITO CON MODIFICAZIONI DALLA LEGGE 21 GIUGNO 2023, N. 74, PER L'ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI) DI N. 2 UNITÀ DI PERSONALE NON DIRIGENZIALE –…",
-   "ente": "Comune di Filadelfia",
-   "profilo": "esecutore/cuoco",
-   "sedi": [
-    "Calabria"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-21",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "https://www.comune.filadelfia.vv.it/",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "LEGGE",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bcfb21ec6e224851ba73ddbaf768f2d3",
-   "linkEnte": "https://www.comune.filadelfia.vv.it/",
-   "key": "inpa:bcfb21ec6e224851ba73ddbaf768f2d3",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:aa4cd226c1e04459924575c96eaa567b",
-   "inpaId": "aa4cd226c1e04459924575c96eaa567b",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI UN POSTO, A TEMPO PIENO E INDETERMINATO, DI N.1 UNITA’ AREA DEGLI ISTRUTTORI - CCNL FUNZIONI LOCALI - DA DESTINARE AL SERVIZIO AFFARI GENERALI",
-   "ente": "Comune di Mesoraca",
-   "profilo": "istruttore amministrativo",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-21",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Il Comune di Mesoraca (Crotone) bandisce un concorso pubblico, per soli esami, per l'assunzione a tempo pieno e indeterminato di 1 istruttore amministrativo, area degli istruttori, da assegnare al Servizio Affari Generali.\nServono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici. Sono previste una prova scritta e una prova orale, con un'eventuale preselezione a quiz. Il bando è subordinato all'esito negativo della procedura di mobilità dell'art. 34 bis e viene revocato se il posto è coperto in quel modo.",
-   "mansioni": "PRINCIPALI COMPITI E MANSIONI\nL'istruttore amministrativo svolge attività istruttorie, preparatorie e propositive in  campo amministrativo, svolge attività di ricerca, studio ed elaborazione di dati in  funzione della gestione delle pr atiche relative agli affari generali e la definizione degli  obiettivi.",
-   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici.",
-   "requisiti": "Oltre ai requisiti generali di cui sopra, i candidati devono essere in possesso dei seguenti requisiti specifici:\n1. essere in possesso di un diploma di scuola media superiore;\n2. Conoscenza dei sistemi applicativi informatici;\n3. Conoscenza della lingua inglese.",
-   "prove": "Preselezione \nNel caso in cui il numero delle domande sia superiore a 20, viene prevista fin da ora la facoltà di svolgere una preselezione. Tale prova preselettiva consisterà nella risoluzione, in un tempo predeterminato, di un test basato su quesiti (da un minimo di 10 ad un massimo di 30) a…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20istruttore.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aa4cd226c1e04459924575c96eaa567b",
-   "linkEnte": "https://www.comune.mesoraca.kr.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-mesoraca/"
-   ],
-   "key": "inpa:aa4cd226c1e04459924575c96eaa567b",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
-   "inpaId": "0716dec3194b4ac8a9f1e9299ded8225",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL’ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N. 1 (UNO) FUNZIONARIO TECNICO AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE (EQ) PRESSO IL SERVIZIO MANUTENTIVO DEL…",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "Funzionario tecnico - manutentivo",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-22",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "AVV I SO P U BBLI C O P E R LO S C O R R I ME N TO DI G R A D U A T O R I E D I C O N C O R SI P U BBL I C I D I A L T RI E NTI D EL C O M P A R TO F U N Z I O N I L O C A L I FINALI Z Z A TO A L L ’ A SS U N Z I O N E A T E MPO PIENO E D I N D E TE R M I N ATO D I N. 1 ( UNO) F U N ZI O N ARIO T E C N I C O AREA D E I FU N ZI O N A R I E D E L L ' E L E V A T A Q U A L I F ICA Z I O N E ( E Q ) PR E SSO I L SERVIZIO MANUTENTIVO DEL C O MUNE D I ROCCA DI NETO .",
-   "mansioni": "",
-   "titoliStudio": "in possesso del titolo di studio previsto per l'accesso al ruolo di Funzionario Tecnico;\nA tal fine dovranno  indicare l'Ente che ha approvato la graduatoria ed il provvedimento (numero e data) di approvazione  della stessa;  o il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo  che lo ha rilasciato con relativa sede);  o di non essere titolari di contratti di lavoro…",
-   "requisiti": "I requisiti di accesso debbono essere posseduti non solo alla data di scadenza del termine stabilito nel  presente avviso, ma anche all’atto della sottoscrizione del contratto di lavoro.",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/45eac839-60f9-437a-98c9-b7befd251bbc",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0716dec3194b4ac8a9f1e9299ded8225",
-   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
-   "key": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:1d42ac37e1e44cfab67304cb1a9742c7",
-   "inpaId": "1d42ac37e1e44cfab67304cb1a9742c7",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Museologia e storia del collezionismo a.a. 2026-2027",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Esperto Esterno disciplina di MUSEOLOGIA E STORIA DEL COLLEZIONISMO",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-27",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo determinato",
-   "descrizione": "Accademia di Belle Arti di Reggio Calabria – Bando docenza esterna a contratto per la disciplina di Museologia e storia del collezionismo a.a. 2026-2027",
-   "mansioni": "Relativamente alle modalità di espletamento dell’incarico, si precisa quanto segue:  a) le attività di docenza, che comprendono lezioni, laboratori, esami e tesi, devono essere concordate  con la Direzione;  b) la presenza puntuale alle lezioni e ai laboratori programmati dai docenti potrà essere oggetto di  verifica.",
-   "titoliStudio": "Accademia Belle Arti",
-   "requisiti": "Possono presentare domanda studiosi o esperti, italiani e stranieri di specifica qualificazione, comprovata dal possesso di titoli artistici, scientifici e/o professionali attinenti alla disciplina oggetto dell’insegnamento.",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20docenza%20esterna%20a%20contratto%20per%20la%20disciplina%20di%20Museologia%20e%20storia%20del%20collezionismo%20a.a.%202026-2027.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d42ac37e1e44cfab67304cb1a9742c7",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-docente-reggio-calabria-2026-14"
-   ],
-   "key": "inpa:1d42ac37e1e44cfab67304cb1a9742c7",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:3b7e41a118fc482280879ac74f5f7391",
-   "inpaId": "3b7e41a118fc482280879ac74f5f7391",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Organizzazione e produzione arte mediale a.a. 2026-2027",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Esperto Esterno disciplina di ORGANIZZAZIONE E PRODUZIONE DELL’ARTE MEDIALE",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-27",
-   "pubblicazione": "2026-12-11",
-   "contratto": "",
-   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di ORGANIZZAZIONE E PRODUZIONE DELL’ARTE MEDIALE",
-   "mansioni": "Relativamente alle modalità di espletamento dell’incarico, si precisa quanto segue:  a) le attività di docenza, che comprendono lezioni, laboratori, esami e tesi, devono essere concordate  con la Direzione;  b) la presenza puntuale alle lezioni e ai laboratori programmati dai docenti potrà essere oggetto di  verifica.",
-   "titoliStudio": "Laurea (Diploma) di Primo Livello di Accademia di Belle Arti statali o Legalmente\nLaurea (Diploma) conseguito secondo l’ordinamento previgente la Legge 508/99 o Laurea  (Diploma) di Secondo Livello di Accademia di Belle Arti statali o Legalmente Riconosciute punti 5  (in tal ultimo caso non sarà assegnato alcun punteggio al titolo di cui al punto 1);\nPer ogni Laurea triennale rilasciata da Università punti 2;",
-   "requisiti": "Requisiti generali di ammissione\ndi non aver riportato condanne penali o le eventuali condanne riportate, indicando gli estremi  delle relative sentenze e gli eventuali procedimenti penali pendenti;\ndi essere iscritto nelle liste elettorali, precisando il Comune, indicando eventualmente i motivi  delle non iscrizione o della cancellazione dalle medesime;\nIstruzioni per caricare gli allegati in fase di compilazione della domanda sul portale InPA:  a) Sezione “Requisiti specifici”:\nspuntare i requisiti specifici obbligatori (CV, programma didattico, dichiarazione servizio docenza, per  i cittadini non italiani e non comunitari: documenti…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/90e91b6a-9bc9-48c4-b4f6-d5c7c8b46e1d",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3b7e41a118fc482280879ac74f5f7391",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "key": "inpa:3b7e41a118fc482280879ac74f5f7391",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:29892b0bd728441e83ff1d6c0c7aeeb7",
-   "inpaId": "29892b0bd728441e83ff1d6c0c7aeeb7",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Rendering 3D a.a. 2026-2027",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "Esperto Esterno disciplina di RENDERING 3D",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-27",
-   "pubblicazione": "2026-12-11",
-   "contratto": "",
-   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di RENDERING 3D",
-   "mansioni": "Relativamente alle modalità di espletamento dell’incarico, si precisa quanto segue:  a) le attività di docenza, che comprendono lezioni, laboratori, esami e tesi, devono essere concordate  con la Direzione;  b) la presenza puntuale alle lezioni e ai laboratori programmati dai docenti potrà essere oggetto di  verifica.",
-   "titoliStudio": "Laurea (Diploma) di Primo Livello di Accademia di Belle Arti statali o Legalmente\nLaurea (Diploma) conseguito secondo l’ordinamento previgente la Legge 508/99 o Laurea  (Diploma) di Secondo Livello di Accademia di Belle Arti statali o Legalmente Riconosciute punti 5  (in tal ultimo caso non sarà assegnato alcun punteggio al titolo di cui al punto 1);\nPer ogni Laurea triennale rilasciata da Università punti 2;",
-   "requisiti": "Requisiti generali di ammissione\nIn particolare, per l'ammissione al concorso è richiesto il possesso dei seguenti requisiti:\n4 di 10  a) cittadinanza italiana o cittadinanza di uno Stato membro dell’Unione Europea o di Paesi terzi di cui  all'art. 38 del D.lgs. 165/01 così come modificato dall'art. 7 della L. 97/13;  b) età non inferiore agli anni 18;  c) idoneità fisica all'impiego;  d) godimento dei diritti politici;  e) assenza di situazioni di incompatibilità previste dalla normativa vigente e di non avere in atto alcuna  controversia con l’Accademia di Belle Arti di Reggio Calabria.\ndi non aver riportato condanne penali o le eventuali…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/9af97209-aa62-473f-bf1b-13dd3b305a81",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=29892b0bd728441e83ff1d6c0c7aeeb7",
-   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
-   "key": "inpa:29892b0bd728441e83ff1d6c0c7aeeb7",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Reggio Calabria",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:993d1cdae9c2449da8a797c1164fe734",
-   "inpaId": "993d1cdae9c2449da8a797c1164fe734",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Comune di Oppido Mamertina - Avviso di indizione di una procedura di stabilizzazione, ai sensi dell’art. 3, comma 5 del decreto-legge n. 44/2023, convertito in legge n. 74/2023, per la copertura di n. 1 posto con profilo professionale di “Istruttore amministrativo-contabile”, Area degli…",
-   "ente": "Comune di Oppido Mamertina",
-   "profilo": "Istruttore amministrativo-contabile",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Oppido Mamertina indice una procedura di stabilizzazione, ai sensi dell'art. 3, comma 5, del D.L. 22 aprile 2023, n. 44, convertito con modificazioni dalla L. 21 giugno 2023, n. 74, per la copertura di n. 1 posto di Istruttore amministrativo-contabile, Area degli Istruttori, a tempo indeterminato e parziale (30 ore settimanali).",
-   "mansioni": "Non possono far parte della Commissione, anche con compiti di segreteria, coloro che si trovano  nelle condizioni di cui all’art. 35 -bis del D.Lgs. 165/2001, né coloro che siano componenti  dell'organo di direzione politica dell'amministrazione, che ricopran o cariche politiche e che siano  rappresentanti sindacali o designati dalle confederazioni ed organizzazioni sindacali o dalle  associazioni professionali.\nIl…",
-   "titoliStudio": "c) Titolo di studio\na. diploma di istruzione secondaria di secondo grado.\nil possesso di un diploma di istruzione secondaria di secondo grado, con indicazione dell'anno  di conseguimento e dell'istituto scolastico presso cui è stato conseguito;",
-   "requisiti": "Possono partecipare alla procedura coloro che, alla data di scadenza del termine per la presentazione  delle domande, possiedono tutti i seguenti requisiti:\na) Requisiti specifici di servizio\nb) Requisiti generali\nb. godimento dei diritti civili e politici;\nI requisiti di servizio prestato ai fini dell'accesso alla procedura di stabilizzazione disciplinata dal  presente regolamento debbono essere conseguiti esclusivamente presso il Comune di Oppido",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e6d1a0e6-80b5-4309-9b7f-bf9200e709bd",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=993d1cdae9c2449da8a797c1164fe734",
-   "linkEnte": "http://oppidomamertina.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=5552&anno=2026&idsezione=70&permalink",
-   "key": "inpa:993d1cdae9c2449da8a797c1164fe734",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:d0d90fc6c7854b3295a94f293e30cbb2",
-   "inpaId": "d0d90fc6c7854b3295a94f293e30cbb2",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli, esperienze professionali e colloquio, per l’eventuale conferimento di Incarico Professionale a Partita IVA – PROFILO AMMINISTRATIVO per il supporto all’Ufficio di Piano nell’attuazione della…",
-   "ente": "Comune di Rosarno",
-   "profilo": "FUNZIONARIO AMMINISTRATIVO",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo determinato",
-   "descrizione": "È indetto un avviso pubblico per la costituzione di una Long List di esperti, mediante procedura\ncomparativa per titoli, esperienze professionali e colloquio, per l’eventuale conferimento di un\nincarico professionale esterno relativo al profilo di AMMINISTRATIVO, a supporto amministrativooperativo\ndell’attivazione e dell’attuazione dei servizi e degli interventi rivolti ai beneficiari QSFP e\nprevisti nei PaIS dell’Ambito Territoriale Sociale n. 2 di Rosarno, per l’attuazione degli interventi\nfinanziati a valere sulla Quota Servizi del Fondo Povertà – annualità 2026 (QSFP 2026).",
-   "mansioni": "Attività da svolgere\nRestano escluse le attività di assistenza tecnica e  le attività amministrativo-contabili generali dell’Ente.\nLe esperienze dovranno essere chiaramente riportate nel curriculum vitae, con indicazione delle date  di inizio e fine, del committente/datore di lavoro, delle mansioni e delle attività svolte.",
-   "titoliStudio": "− Laurea magistrale (LM) o laurea specialistica (LS) del previgente ordinamento, appartenente a una delle seguenti classi:\no LM-56 – Scienze dell’economia;\no LM-77 – Scienze economico-aziendali;\nGiurisprudenza \nScienze Economico Aziendali \nScienze politiche",
-   "requisiti": "− Laurea magistrale (LM) o laurea specialistica (LS) del previgente ordinamento, appartenente a una delle seguenti classi:\no LMG/01 – Giurisprudenza;\no LM-56 – Scienze dell’economia;\no LM-77 – Scienze economico-aziendali;\no LM-62 – Scienze della politica;\no LM-63 – Scienze delle pubbliche amministrazioni;\n− esperienza documentata di almeno 6 mesi, maturata presso Ambiti Territoriali Sociali, Comuni, Enti pubblici, in attività amministrative, contabili, di gestione documentale, monitoraggio o rendicontazione;\n− adeguato livello di conoscenze e competenze informatiche, rilevabile dal…",
-   "prove": "Il colloquio con la Commissione d’esame sarà volto a verificare l’attitudine del candidato a sviluppare in piena autonomia le attività oggetto dell’incarico, valutandone altresì la motivazione, le capacità relazionali e la conoscenza sui seguenti argomenti:\n− ordinamento degli Enti Locali, con…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Preview_Avviso_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d0d90fc6c7854b3295a94f293e30cbb2",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-rosarno-concorso-amministrativo-reggio-calabria-2026"
-   ],
-   "key": "inpa:d0d90fc6c7854b3295a94f293e30cbb2",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:98cf3e58bfce47c591cd080e071b32d5",
-   "inpaId": "98cf3e58bfce47c591cd080e071b32d5",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205",
-   "ente": "Ministero dell'Istruzione - Direzione generale per il personale scolastico",
-   "profilo": "Docente",
-   "sedi": [
-    "Liguria",
-    "Molise",
-    "Marche",
-    "Sardegna",
-    "Abruzzo",
-    "Friuli Venezia Giulia",
-    "Toscana",
-    "Umbria",
-    "Basilicata",
-    "Sicilia",
-    "Piemonte",
-    "Puglia",
-    "Lombardia",
-    "Emilia Romagna",
-    "Veneto",
-    "Campania",
-    "Lazio"
-   ],
-   "nazionale": false,
-   "posti": 6200,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-11",
-   "contratto": "",
-   "descrizione": "Concorso ordinario scuola secondaria primo e secondo grado 2026",
-   "mansioni": "",
-   "titoliStudio": "Sono ammessi a partecipare alle procedure di cui al presente decreto per i posti di  insegnante tecnico-pratico i candidati in possesso, alla data di scadenza del termine  per la presentazione della domanda, dell ’abilitazione all’insegnamento per la  specifica classe di concorso o dei requisiti previsti dalla normativa vigente in  materia di classi di concorso, ovvero di analogo titolo conseguito all ’estero e …",
-   "requisiti": "Ministro dell ’Istruzione la disciplina della Commissione Nazionale  incaricata di redigere i quadri di riferimento per la valutazione della prova  scritta, dei programmi delle prove, dei requisiti dei componenti delle  commissioni cui spetta la valutazione della prova scritta e della prova  orale, dei titoli valutabili e del relativo punteggio;\n“Requisiti per la valutazione e il riconoscimento della validità delle  certificazioni delle competenze linguistico -comunicative in lingua  straniera del personale scolastico”;\nMinistro dell ’università e della ricerca 20 novembre 2023, relativo  all’integrazione dei requisiti di accesso alle…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/cb46a19f-da12-4acb-9524-e982516d2a83",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=98cf3e58bfce47c591cd080e071b32d5",
-   "linkEnte": "https://www.mim.gov.it/",
-   "key": "inpa:98cf3e58bfce47c591cd080e071b32d5",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [
-    "Ministero dell'Istruzione e del Merito"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:c43734f011ce47729eb98ae03b76525c",
-   "inpaId": "c43734f011ce47729eb98ae03b76525c",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Mobilità Funzionario Amministrativo",
-   "ente": "Comune di Tiriolo",
-   "profilo": "Funzionario Amministrativo",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-10",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, part time, mobilità",
-   "descrizione": "AVVISO DI MOBILITA’ ESTERNA AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001 E SS.MM.II. PER LA COPERTURA DI N. 1 POSTO NEL PROFILO DI “FUNZIONARIO AMMINISTRATIVO” - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE - A TEMPO INDETERMINATO E PARZIALE AL 50%",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/92c24fbe-aad3-4c99-86f2-9ca7689aaf9f",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c43734f011ce47729eb98ae03b76525c",
-   "linkEnte": "https://www.comune.tiriolo.cz.it/",
-   "key": "inpa:c43734f011ce47729eb98ae03b76525c",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
-   "inpaId": "4b025e074b2e45ec8d8c4289aaa4190f",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Avviso Pubblico di stabilizzazione, ai sensi dell’art. 3 comma 5 del D.L. 44/2023, convertito in Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso, per…",
-   "ente": "Comune di Gerace",
-   "profilo": "FUNZIONARIO ESPERTO IN COJNTABILITA'",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-11",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Avviso Pubblico di stabilizzazione, ai sensi dell’art. 3 comma 5 del D.L. 44/2023, convertito in Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso, per la copertura, a tempo parziale ( 18 ore settimanali) e indeterminato, di n. 1 posto nel profilo professionale di “ Funzionario esperto in contabilità pubblica e rendicontazione fondi europei” - Area dei funzionari e dell’elevata qualificazione, da assegnare al Settore 2 Finanziario - Tributi.",
-   "mansioni": "I dati forniti verranno utilizzati per la gestione del procedimento di reclutamento di personale  nell’ambito dell’esecuzione dei compiti di interesse pubblico del Comune di Gerace o comunque  connessi all’esercizio dei propri pubblici poteri.",
-   "titoliStudio": "Responsabile della struttura presso la quale presta servizio, da allegare alla domanda, a pena di  esclusione, nella apposita sezione “Allegati” del portale “InPA”;  e) possesso del seguente titolo di studio:\na) diploma di laurea (DL) conseguito secondo gli ordinamenti didattici previgenti al D.M.\n Giurisprudenza;  o titoli equipollenti ai sensi delle vigenti disposizioni di legge;  ovvero:  b) laurea…",
-   "requisiti": "Legge n. 74 del 21/06/2023, riservata al personale titolare di contratto di lavoro subordinato a  tempo determinato con il Comune di Gerace e in possesso dei requisiti previsti nel presente avviso,  per la copertura, a tempo parziale ( 18 ore settimanali) e indeterminato, di n. 1 posto nel profilo  professionale di “ Funzionario esperto in contabilità pubblica e rendicontazione fondi europei”\nSono ammessi a partecipare alla presente selezione i dipendenti in servizio con rapporto di lavoro a  tempo determinato presso il Comune di Gerace, in possesso dei requisiti di seguito indicati, a pena di  esclusione:\n1.1 – Requisiti generali:  a)…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/eec97086-accc-4789-bd13-0a03cefa7e5a",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4b025e074b2e45ec8d8c4289aaa4190f",
-   "linkEnte": "",
-   "key": "inpa:4b025e074b2e45ec8d8c4289aaa4190f",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:6bb023febd8045f4862270d679a8c51d",
-   "inpaId": "6bb023febd8045f4862270d679a8c51d",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AVVISO FL_19-2026 PER IL CONFERIMENTO DI UN INCARICO ESTERNO AI SENSI DELL’ART. 7, COMMA 6 DEL D.L.vo N. 165/2001 NELL’AMBITO DEL PROGETTO \"INNOVATIVE TECNOLOGIE PER LO SVILUPPO AVANZATO DELLA FILIERA FORESTA LEGNO NEL SUD ITALIA - IN.TE.SA.FOR.LEGNO\" (OB/FU 1.08.99.80.00.A CUP J95D23000070003)",
-   "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
-   "profilo": "collaboratore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-11",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo determinato",
-   "descrizione": "Il CREA-FL nell’ambito del progetto “INNOVATIVE TECNOLOGIE PER LO SVILUPPO AVANZATO DELLA FILIERA FORESTA LEGNO NEL SUD ITALIA - IN.TE.SA.FOR.LEGNO” ha la necessità di svolgere attività di monitoraggio e attività di laboratorio oltre che di elaborazione e gestione dei dati di laboratorio e di monitoraggio con uso di software dedicati. In questo contesto intende avvalersi della collaborazione di n. 1 esperto",
-   "mansioni": "Il CREA-FL nell’ambito del progetto “INNOVATIVE TECNOLOGIE PER LO SVILUPPO AVANZATO DELLA FILIERA FORESTA LEGNO NEL SUD ITALIA - IN.TE.SA.FOR.LEGNO” ha la necessità di svolgere attività di monitoraggio e attività di laboratorio oltre che di elaborazione e gestione dei dati di laboratorio e di monitoraggio con uso di software dedicati.",
-   "titoliStudio": "Laurea magistrale in:\nLM-69 Scienze e tecnologie agrarie;\nLM-73 Scienze e tecnologie forestali ed ambientali o titoli equipollenti.\nScienze Biologiche \nScienze tecnologie agrarie",
-   "requisiti": "Requisiti richiesti a pena di esclusione\n• Laurea magistrale in:\n- LM-6 Biologia;\n- LM-69 Scienze e tecnologie agrarie;\n- LM-73 Scienze e tecnologie forestali ed ambientali o titoli equipollenti.\n• Elevata esperienza professionale comprovata da ulteriori titoli di formazione post-laurea quali dottorato di ricerca, master professionali di I e Il livello o corsi certificati sugli argomenti oggetto dell’incarico e/o da pubblicazioni, progetti o attività didattica in:\n- progettazione e realizzazione di indagini relativamente alla caratterizzazione genetica di specie agrarie e forestali con…",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/2_Avviso_esterno_WP5.6_MUZZALUPO_FL_19-2026_v1..pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bb023febd8045f4862270d679a8c51d",
-   "linkEnte": "https://www.crea.gov.it  ",
-   "altriLink": [
-    "https://www.concorsipubblici.com/consiglio-la-ricerca-agricoltura-e-lanalisi-delleconomia-agraria-concorso-collaboratore-cosenza-0"
-   ],
-   "key": "inpa:6bb023febd8045f4862270d679a8c51d",
-   "primaVista": "2026-11-17",
-   "entiMonitorati": [],
-   "categoria": "altro"
-  },
-  {
-   "id": "inpa:800b63421c144beb8c4cebbd417af5ca",
-   "inpaId": "800b63421c144beb8c4cebbd417af5ca",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AVVISO FL_20-2026 PER IL CONFERIMENTO DI UN INCARICO ESTERNO AI SENSI DELL’ART. 7, COMMA 6 DEL D.L.vo N. 165/2001 NELL’AMBITO DEL PROGETTO \"INNOVATIVE TECNOLOGIE PER LO SVILUPPO AVANZATO DELLA FILIERA FORESTA LEGNO NEL SUD ITALIA - IN.TE.SA.FOR.LEGNO\" (OB/FU 1.08.99.80.00.A CUP J95D23000070003)",
-   "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
-   "profilo": "collaboratore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-11",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo determinato",
-   "descrizione": "Il CREA-FL nell’ambito del progetto “INNOVATIVE TECNOLOGIE PER LO SVILUPPO AVANZATO DELLA FILIERA FORESTA LEGNO NEL SUD ITALIA - IN.TE.SA.FOR.LEGNO” ha la necessità di avere un supporto per svolgere attività di monitoraggio biologico (lepidotteri notturni), di edificazione aree di saggio in bosco, rilevamento variabili dendrometriche e relative attività di elaborazione e gestione dei dati raccolti con uso di software dedicati e di attività di Geoprocessing. In questo contesto intende avvalersi della collaborazione di n. 1 esperto",
-   "mansioni": "Il CREA-FL nell’ambito del progetto “INNOVATIVE TECNOLOGIE PER LO SVILUPPO AVANZATO DELLA FILIERA FORESTA LEGNO NEL SUD ITALIA - IN.TE.SA.FOR.LEGNO” ha la necessità di avere un supporto per svolgere attività di monitoraggio biologico (lepidotteri notturni), di edificazione aree di saggio in bosco, rilevamento variabili dendrometriche e relative attività di elaborazione e gestione dei dati raccolti con uso di…",
-   "titoliStudio": "Laurea magistrale in:\nLM-69 Scienze e tecnologie agrarie;\nLM-73 Scienze e tecnologie forestali ed ambientali o titoli equipollenti.\nBiologia molecolare \nScienze tecnologie agrarie",
-   "requisiti": "Requisiti richiesti a pena di esclusione\n• Laurea magistrale in:\n- LM-6 Biologia;\n- LM-69 Scienze e tecnologie agrarie;\n- LM-73 Scienze e tecnologie forestali ed ambientali o titoli equipollenti.\n• Elevata esperienza professionale comprovata da ulteriori titoli di formazione post-laurea quali dottorato di ricerca, master professionali di I e Il livello o corsi certificati sugli argomenti oggetto dell’incarico e/o da pubblicazioni, progetti o attività didattica\n• Expertises nell’uso di software statistici (R, SPSS, Jamovi, ecc) e del GIS",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/2_Avviso_esterno_WP1.2.3.4_TURCO_FL_20-2026_v1_.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=800b63421c144beb8c4cebbd417af5ca",
-   "linkEnte": "https://www.crea.gov.it  ",
-   "altriLink": [
-    "https://www.concorsipubblici.com/consiglio-la-ricerca-agricoltura-e-lanalisi-delleconomia-agraria-concorso-collaboratore-cosenza"
-   ],
-   "key": "inpa:800b63421c144beb8c4cebbd417af5ca",
-   "primaVista": "2026-11-17",
-   "entiMonitorati": [],
-   "categoria": "altro"
-  },
   {
    "id": "inpa:113bef5718da4633b27c2c0060f32f37",
    "inpaId": "113bef5718da4633b27c2c0060f32f37",
@@ -1691,6 +1207,38 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:2593563cab584620ab8eed4355a50208",
+   "inpaId": "2593563cab584620ab8eed4355a50208",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "SCELTA COMUNE VINCITORI - Concorso pubblico su base territoriale, per esami, per il reclutamento di n. 36 funzionari con competenze economiche e contabili (cod. ECO-02, ECO-03, ECO-11)",
+   "ente": "Comune di Portigliola",
+   "profilo": "Funzionario con competenze economiche e contabili - Codice ECO-02",
+   "sedi": [
+    "Campania",
+    "Sicilia"
+   ],
+   "nazionale": false,
+   "posti": 6,
+   "scadenza": "2026-12-16",
+   "pubblicazione": "2026-12-11",
+   "contratto": "",
+   "descrizione": "SCELTA COMUNE VINCITORI - Concorso pubblico su base territoriale, per esami, per il reclutamento di n. 36 funzionari con competenze economiche e contabili (cod. ECO-02, ECO-03, ECO-11)",
+   "mansioni": "Nell’ambito della procedura concorsuale di cui al presente bando la Commissione  interministeriale RIPAM, da ora in avanti Commissione RIPAM, svolge i compiti di cui  all’articolo 35, comma 5, del decreto legislativo 30 marzo 2001, n. 165, fatte salve le competenze  della commissione esaminatrice.",
+   "titoliStudio": "Laurea Magistrale (LM) in:\nStudi  europei (LM-90) o titoli equiparati secondo la normativa vigente;\nScienze economiche per l’ambiente e la  cultura (LM-76);",
+   "requisiti": "“Reclutamento per l’innovazione e lo sviluppo nei piccoli comuni ” e i piccoli Comuni non  ammessi a seguito della verifica del possesso dei requisiti indicati nel citato avviso;\nRequisiti per l’ammissione\nPer l’ammissione al concorso sono richiesti i seguenti requisiti che devono essere posseduti  sia alla data di scadenza del termine stabilito per la presentazione delle domande che all’atto  della sottoscrizione del contratto di lavoro:\nPer i candidati non cittadini italiani e non titolari dello status di rifugiato o di protezione  sussidiaria, il godimento dei diritti civili e politici di cui al comma 1, lettera c), è riferito al Paese …",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/01e7ab33-0e27-40d1-9054-0e7ffc507be4",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2593563cab584620ab8eed4355a50208",
+   "linkEnte": "",
+   "key": "inpa:2593563cab584620ab8eed4355a50208",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:6e63c66ec3a24a23b724ca82d842dbb6",
    "inpaId": "6e63c66ec3a24a23b724ca82d842dbb6",
    "fonti": [
@@ -2411,6 +1959,74 @@
    "categoria": "istruzione"
   },
   {
+   "id": "inpa:bcfb21ec6e224851ba73ddbaf768f2d3",
+   "inpaId": "bcfb21ec6e224851ba73ddbaf768f2d3",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVIO DELLA PROCEDURA DI STABILIZZAZIONE, AI SENSI DELL'ART. 3, COMMA 5, DEL DECRETO-LEGGE 22 APRILE 2023, N. 44, CONVERTITO CON MODIFICAZIONI DALLA LEGGE 21 GIUGNO 2023, N. 74, PER L'ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI) DI N. 2 UNITÀ DI PERSONALE NON DIRIGENZIALE –…",
+   "ente": "Comune di Filadelfia",
+   "profilo": "esecutore/cuoco",
+   "sedi": [
+    "Calabria"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2026-12-21",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "https://www.comune.filadelfia.vv.it/",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "LEGGE",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bcfb21ec6e224851ba73ddbaf768f2d3",
+   "linkEnte": "https://www.comune.filadelfia.vv.it/",
+   "key": "inpa:bcfb21ec6e224851ba73ddbaf768f2d3",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:aa4cd226c1e04459924575c96eaa567b",
+   "inpaId": "aa4cd226c1e04459924575c96eaa567b",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI UN POSTO, A TEMPO PIENO E INDETERMINATO, DI N.1 UNITA’ AREA DEGLI ISTRUTTORI - CCNL FUNZIONI LOCALI - DA DESTINARE AL SERVIZIO AFFARI GENERALI",
+   "ente": "Comune di Mesoraca",
+   "profilo": "istruttore amministrativo",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-21",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Il Comune di Mesoraca (Crotone) bandisce un concorso pubblico, per soli esami, per l'assunzione a tempo pieno e indeterminato di 1 istruttore amministrativo, area degli istruttori, da assegnare al Servizio Affari Generali.\nServono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici. Sono previste una prova scritta e una prova orale, con un'eventuale preselezione a quiz. Il bando è subordinato all'esito negativo della procedura di mobilità dell'art. 34 bis e viene revocato se il posto è coperto in quel modo.",
+   "mansioni": "PRINCIPALI COMPITI E MANSIONI\nL'istruttore amministrativo svolge attività istruttorie, preparatorie e propositive in  campo amministrativo, svolge attività di ricerca, studio ed elaborazione di dati in  funzione della gestione delle pr atiche relative agli affari generali e la definizione degli  obiettivi.",
+   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici.",
+   "requisiti": "Oltre ai requisiti generali di cui sopra, i candidati devono essere in possesso dei seguenti requisiti specifici:\n1. essere in possesso di un diploma di scuola media superiore;\n2. Conoscenza dei sistemi applicativi informatici;\n3. Conoscenza della lingua inglese.",
+   "prove": "Preselezione \nNel caso in cui il numero delle domande sia superiore a 20, viene prevista fin da ora la facoltà di svolgere una preselezione. Tale prova preselettiva consisterà nella risoluzione, in un tempo predeterminato, di un test basato su quesiti (da un minimo di 10 ad un massimo di 30) a…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20istruttore.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aa4cd226c1e04459924575c96eaa567b",
+   "linkEnte": "https://www.comune.mesoraca.kr.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-mesoraca/"
+   ],
+   "key": "inpa:aa4cd226c1e04459924575c96eaa567b",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:036853c3ae4749a094921f3b6919284b",
    "inpaId": "036853c3ae4749a094921f3b6919284b",
    "fonti": [
@@ -2444,6 +2060,37 @@
    "primaVista": "2026-11-19",
    "entiMonitorati": [],
    "categoria": "altro"
+  },
+  {
+   "id": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
+   "inpaId": "0716dec3194b4ac8a9f1e9299ded8225",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL’ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N. 1 (UNO) FUNZIONARIO TECNICO AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE (EQ) PRESSO IL SERVIZIO MANUTENTIVO DEL…",
+   "ente": "Comune di Rocca di Neto",
+   "profilo": "Funzionario tecnico - manutentivo",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-22",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "AVV I SO P U BBLI C O P E R LO S C O R R I ME N TO DI G R A D U A T O R I E D I C O N C O R SI P U BBL I C I D I A L T RI E NTI D EL C O M P A R TO F U N Z I O N I L O C A L I FINALI Z Z A TO A L L ’ A SS U N Z I O N E A T E MPO PIENO E D I N D E TE R M I N ATO D I N. 1 ( UNO) F U N ZI O N ARIO T E C N I C O AREA D E I FU N ZI O N A R I E D E L L ' E L E V A T A Q U A L I F ICA Z I O N E ( E Q ) PR E SSO I L SERVIZIO MANUTENTIVO DEL C O MUNE D I ROCCA DI NETO .",
+   "mansioni": "",
+   "titoliStudio": "in possesso del titolo di studio previsto per l'accesso al ruolo di Funzionario Tecnico;\nA tal fine dovranno  indicare l'Ente che ha approvato la graduatoria ed il provvedimento (numero e data) di approvazione  della stessa;  o il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo  che lo ha rilasciato con relativa sede);  o di non essere titolari di contratti di lavoro…",
+   "requisiti": "I requisiti di accesso debbono essere posseduti non solo alla data di scadenza del termine stabilito nel  presente avviso, ma anche all’atto della sottoscrizione del contratto di lavoro.",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/45eac839-60f9-437a-98c9-b7befd251bbc",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0716dec3194b4ac8a9f1e9299ded8225",
+   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
+   "key": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:bc0d9e2806884b66938b5532fe767e83",
@@ -2925,6 +2572,178 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:1d42ac37e1e44cfab67304cb1a9742c7",
+   "inpaId": "1d42ac37e1e44cfab67304cb1a9742c7",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Museologia e storia del collezionismo a.a. 2026-2027",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Esperto Esterno disciplina di MUSEOLOGIA E STORIA DEL COLLEZIONISMO",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-27",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo determinato",
+   "descrizione": "Accademia di Belle Arti di Reggio Calabria – Bando docenza esterna a contratto per la disciplina di Museologia e storia del collezionismo a.a. 2026-2027",
+   "mansioni": "Relativamente alle modalità di espletamento dell’incarico, si precisa quanto segue:  a) le attività di docenza, che comprendono lezioni, laboratori, esami e tesi, devono essere concordate  con la Direzione;  b) la presenza puntuale alle lezioni e ai laboratori programmati dai docenti potrà essere oggetto di  verifica.",
+   "titoliStudio": "Accademia Belle Arti",
+   "requisiti": "Possono presentare domanda studiosi o esperti, italiani e stranieri di specifica qualificazione, comprovata dal possesso di titoli artistici, scientifici e/o professionali attinenti alla disciplina oggetto dell’insegnamento.",
+   "prove": "Per titoli.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20docenza%20esterna%20a%20contratto%20per%20la%20disciplina%20di%20Museologia%20e%20storia%20del%20collezionismo%20a.a.%202026-2027.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1d42ac37e1e44cfab67304cb1a9742c7",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-docente-reggio-calabria-2026-14"
+   ],
+   "key": "inpa:1d42ac37e1e44cfab67304cb1a9742c7",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:3b7e41a118fc482280879ac74f5f7391",
+   "inpaId": "3b7e41a118fc482280879ac74f5f7391",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Organizzazione e produzione arte mediale a.a. 2026-2027",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Esperto Esterno disciplina di ORGANIZZAZIONE E PRODUZIONE DELL’ARTE MEDIALE",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-27",
+   "pubblicazione": "2026-12-11",
+   "contratto": "",
+   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di ORGANIZZAZIONE E PRODUZIONE DELL’ARTE MEDIALE",
+   "mansioni": "Relativamente alle modalità di espletamento dell’incarico, si precisa quanto segue:  a) le attività di docenza, che comprendono lezioni, laboratori, esami e tesi, devono essere concordate  con la Direzione;  b) la presenza puntuale alle lezioni e ai laboratori programmati dai docenti potrà essere oggetto di  verifica.",
+   "titoliStudio": "Laurea (Diploma) di Primo Livello di Accademia di Belle Arti statali o Legalmente\nLaurea (Diploma) conseguito secondo l’ordinamento previgente la Legge 508/99 o Laurea  (Diploma) di Secondo Livello di Accademia di Belle Arti statali o Legalmente Riconosciute punti 5  (in tal ultimo caso non sarà assegnato alcun punteggio al titolo di cui al punto 1);\nPer ogni Laurea triennale rilasciata da Università punti 2;",
+   "requisiti": "Requisiti generali di ammissione\ndi non aver riportato condanne penali o le eventuali condanne riportate, indicando gli estremi  delle relative sentenze e gli eventuali procedimenti penali pendenti;\ndi essere iscritto nelle liste elettorali, precisando il Comune, indicando eventualmente i motivi  delle non iscrizione o della cancellazione dalle medesime;\nIstruzioni per caricare gli allegati in fase di compilazione della domanda sul portale InPA:  a) Sezione “Requisiti specifici”:\nspuntare i requisiti specifici obbligatori (CV, programma didattico, dichiarazione servizio docenza, per  i cittadini non italiani e non comunitari: documenti…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/90e91b6a-9bc9-48c4-b4f6-d5c7c8b46e1d",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3b7e41a118fc482280879ac74f5f7391",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "key": "inpa:3b7e41a118fc482280879ac74f5f7391",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:29892b0bd728441e83ff1d6c0c7aeeb7",
+   "inpaId": "29892b0bd728441e83ff1d6c0c7aeeb7",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Rendering 3D a.a. 2026-2027",
+   "ente": "Accademia di Belle Arti Reggio Calabria",
+   "profilo": "Esperto Esterno disciplina di RENDERING 3D",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-27",
+   "pubblicazione": "2026-12-11",
+   "contratto": "",
+   "descrizione": "Bando di selezione per il conferimento di un contratto di diritto privato per l’insegnamento della disciplina di RENDERING 3D",
+   "mansioni": "Relativamente alle modalità di espletamento dell’incarico, si precisa quanto segue:  a) le attività di docenza, che comprendono lezioni, laboratori, esami e tesi, devono essere concordate  con la Direzione;  b) la presenza puntuale alle lezioni e ai laboratori programmati dai docenti potrà essere oggetto di  verifica.",
+   "titoliStudio": "Laurea (Diploma) di Primo Livello di Accademia di Belle Arti statali o Legalmente\nLaurea (Diploma) conseguito secondo l’ordinamento previgente la Legge 508/99 o Laurea  (Diploma) di Secondo Livello di Accademia di Belle Arti statali o Legalmente Riconosciute punti 5  (in tal ultimo caso non sarà assegnato alcun punteggio al titolo di cui al punto 1);\nPer ogni Laurea triennale rilasciata da Università punti 2;",
+   "requisiti": "Requisiti generali di ammissione\nIn particolare, per l'ammissione al concorso è richiesto il possesso dei seguenti requisiti:\n4 di 10  a) cittadinanza italiana o cittadinanza di uno Stato membro dell’Unione Europea o di Paesi terzi di cui  all'art. 38 del D.lgs. 165/01 così come modificato dall'art. 7 della L. 97/13;  b) età non inferiore agli anni 18;  c) idoneità fisica all'impiego;  d) godimento dei diritti politici;  e) assenza di situazioni di incompatibilità previste dalla normativa vigente e di non avere in atto alcuna  controversia con l’Accademia di Belle Arti di Reggio Calabria.\ndi non aver riportato condanne penali o le eventuali…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/9af97209-aa62-473f-bf1b-13dd3b305a81",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=29892b0bd728441e83ff1d6c0c7aeeb7",
+   "linkEnte": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_calabria/_accademia_di_belle_arti_di_reggio_calabria/050_ban_con/",
+   "key": "inpa:29892b0bd728441e83ff1d6c0c7aeeb7",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Reggio Calabria",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:993d1cdae9c2449da8a797c1164fe734",
+   "inpaId": "993d1cdae9c2449da8a797c1164fe734",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Comune di Oppido Mamertina - Avviso di indizione di una procedura di stabilizzazione, ai sensi dell’art. 3, comma 5 del decreto-legge n. 44/2023, convertito in legge n. 74/2023, per la copertura di n. 1 posto con profilo professionale di “Istruttore amministrativo-contabile”, Area degli…",
+   "ente": "Comune di Oppido Mamertina",
+   "profilo": "Istruttore amministrativo-contabile",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-28",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Il Comune di Oppido Mamertina indice una procedura di stabilizzazione, ai sensi dell'art. 3, comma 5, del D.L. 22 aprile 2023, n. 44, convertito con modificazioni dalla L. 21 giugno 2023, n. 74, per la copertura di n. 1 posto di Istruttore amministrativo-contabile, Area degli Istruttori, a tempo indeterminato e parziale (30 ore settimanali).",
+   "mansioni": "Non possono far parte della Commissione, anche con compiti di segreteria, coloro che si trovano  nelle condizioni di cui all’art. 35 -bis del D.Lgs. 165/2001, né coloro che siano componenti  dell'organo di direzione politica dell'amministrazione, che ricopran o cariche politiche e che siano  rappresentanti sindacali o designati dalle confederazioni ed organizzazioni sindacali o dalle  associazioni professionali.\nIl…",
+   "titoliStudio": "c) Titolo di studio\na. diploma di istruzione secondaria di secondo grado.\nil possesso di un diploma di istruzione secondaria di secondo grado, con indicazione dell'anno  di conseguimento e dell'istituto scolastico presso cui è stato conseguito;",
+   "requisiti": "Possono partecipare alla procedura coloro che, alla data di scadenza del termine per la presentazione  delle domande, possiedono tutti i seguenti requisiti:\na) Requisiti specifici di servizio\nb) Requisiti generali\nb. godimento dei diritti civili e politici;\nI requisiti di servizio prestato ai fini dell'accesso alla procedura di stabilizzazione disciplinata dal  presente regolamento debbono essere conseguiti esclusivamente presso il Comune di Oppido",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e6d1a0e6-80b5-4309-9b7f-bf9200e709bd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=993d1cdae9c2449da8a797c1164fe734",
+   "linkEnte": "http://oppidomamertina.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=5552&anno=2026&idsezione=70&permalink",
+   "key": "inpa:993d1cdae9c2449da8a797c1164fe734",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:d0d90fc6c7854b3295a94f293e30cbb2",
+   "inpaId": "d0d90fc6c7854b3295a94f293e30cbb2",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli, esperienze professionali e colloquio, per l’eventuale conferimento di Incarico Professionale a Partita IVA – PROFILO AMMINISTRATIVO per il supporto all’Ufficio di Piano nell’attuazione della…",
+   "ente": "Comune di Rosarno",
+   "profilo": "FUNZIONARIO AMMINISTRATIVO",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-28",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo determinato",
+   "descrizione": "È indetto un avviso pubblico per la costituzione di una Long List di esperti, mediante procedura\ncomparativa per titoli, esperienze professionali e colloquio, per l’eventuale conferimento di un\nincarico professionale esterno relativo al profilo di AMMINISTRATIVO, a supporto amministrativooperativo\ndell’attivazione e dell’attuazione dei servizi e degli interventi rivolti ai beneficiari QSFP e\nprevisti nei PaIS dell’Ambito Territoriale Sociale n. 2 di Rosarno, per l’attuazione degli interventi\nfinanziati a valere sulla Quota Servizi del Fondo Povertà – annualità 2026 (QSFP 2026).",
+   "mansioni": "Attività da svolgere\nRestano escluse le attività di assistenza tecnica e  le attività amministrativo-contabili generali dell’Ente.\nLe esperienze dovranno essere chiaramente riportate nel curriculum vitae, con indicazione delle date  di inizio e fine, del committente/datore di lavoro, delle mansioni e delle attività svolte.",
+   "titoliStudio": "− Laurea magistrale (LM) o laurea specialistica (LS) del previgente ordinamento, appartenente a una delle seguenti classi:\no LM-56 – Scienze dell’economia;\no LM-77 – Scienze economico-aziendali;\nGiurisprudenza \nScienze Economico Aziendali \nScienze politiche",
+   "requisiti": "− Laurea magistrale (LM) o laurea specialistica (LS) del previgente ordinamento, appartenente a una delle seguenti classi:\no LMG/01 – Giurisprudenza;\no LM-56 – Scienze dell’economia;\no LM-77 – Scienze economico-aziendali;\no LM-62 – Scienze della politica;\no LM-63 – Scienze delle pubbliche amministrazioni;\n− esperienza documentata di almeno 6 mesi, maturata presso Ambiti Territoriali Sociali, Comuni, Enti pubblici, in attività amministrative, contabili, di gestione documentale, monitoraggio o rendicontazione;\n− adeguato livello di conoscenze e competenze informatiche, rilevabile dal…",
+   "prove": "Il colloquio con la Commissione d’esame sarà volto a verificare l’attitudine del candidato a sviluppare in piena autonomia le attività oggetto dell’incarico, valutandone altresì la motivazione, le capacità relazionali e la conoscenza sui seguenti argomenti:\n− ordinamento degli Enti Locali, con…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Preview_Avviso_signed.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d0d90fc6c7854b3295a94f293e30cbb2",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-rosarno-concorso-amministrativo-reggio-calabria-2026"
+   ],
+   "key": "inpa:d0d90fc6c7854b3295a94f293e30cbb2",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:211cde6a663b4dfbab88b9ed5f694240",
    "inpaId": "211cde6a663b4dfbab88b9ed5f694240",
    "fonti": [
@@ -3172,6 +2991,55 @@
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
+  },
+  {
+   "id": "inpa:98cf3e58bfce47c591cd080e071b32d5",
+   "inpaId": "98cf3e58bfce47c591cd080e071b32d5",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205",
+   "ente": "Ministero dell'Istruzione - Direzione generale per il personale scolastico",
+   "profilo": "Docente",
+   "sedi": [
+    "Liguria",
+    "Molise",
+    "Marche",
+    "Sardegna",
+    "Abruzzo",
+    "Friuli Venezia Giulia",
+    "Toscana",
+    "Umbria",
+    "Basilicata",
+    "Sicilia",
+    "Piemonte",
+    "Puglia",
+    "Lombardia",
+    "Emilia Romagna",
+    "Veneto",
+    "Campania",
+    "Lazio"
+   ],
+   "nazionale": false,
+   "posti": 6200,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-11",
+   "contratto": "",
+   "descrizione": "Concorso ordinario scuola secondaria primo e secondo grado 2026",
+   "mansioni": "",
+   "titoliStudio": "Sono ammessi a partecipare alle procedure di cui al presente decreto per i posti di  insegnante tecnico-pratico i candidati in possesso, alla data di scadenza del termine  per la presentazione della domanda, dell ’abilitazione all’insegnamento per la  specifica classe di concorso o dei requisiti previsti dalla normativa vigente in  materia di classi di concorso, ovvero di analogo titolo conseguito all ’estero e …",
+   "requisiti": "Ministro dell ’Istruzione la disciplina della Commissione Nazionale  incaricata di redigere i quadri di riferimento per la valutazione della prova  scritta, dei programmi delle prove, dei requisiti dei componenti delle  commissioni cui spetta la valutazione della prova scritta e della prova  orale, dei titoli valutabili e del relativo punteggio;\n“Requisiti per la valutazione e il riconoscimento della validità delle  certificazioni delle competenze linguistico -comunicative in lingua  straniera del personale scolastico”;\nMinistro dell ’università e della ricerca 20 novembre 2023, relativo  all’integrazione dei requisiti di accesso alle…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/cb46a19f-da12-4acb-9524-e982516d2a83",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=98cf3e58bfce47c591cd080e071b32d5",
+   "linkEnte": "https://www.mim.gov.it/",
+   "key": "inpa:98cf3e58bfce47c591cd080e071b32d5",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [
+    "Ministero dell'Istruzione e del Merito"
+   ],
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:9f3cd9ae269a412cabce95564da248c3",
@@ -3441,7 +3309,6 @@
    "id": "inpa:388cf25d4b854fc6bc87e3e5f8c9893f",
    "inpaId": "388cf25d4b854fc6bc87e3e5f8c9893f",
    "fonti": [
-    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "Concorso pubblico, per esami e titoli , per l'assunzione di n. 1 unità a tempo indeterminato e pieno di personale del profilo di Funzionario amministrativo - gestionale di cui al CCNL Istruzione e Ricerca - comparto AFAM del 18/01/2024",
@@ -3455,23 +3322,20 @@
    "scadenza": "2026-12-30",
    "pubblicazione": "2026-10-31",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Concorso pubblico, per esami e titoli , per l’assunzione di n. 1 unità a tempo indeterminato e pieno di personale del profilo di Funzionario amministrativo – gestionale di cui al CCNL Istruzione e Ricerca – comparto AFAM del 18/01/2024",
+   "descrizione": "Concorso per esami e titoli per il reclutamento di n. 1 unità di Funzionario amministrativo - gestionale del comparto AFAM a tempo pieno e indeterminato.",
    "mansioni": "Per come previsto nell’Allegato I - “Declaratoria delle aree del sistema di classificazione del personale  tecnico e amministrativo dell’AFAM” del CCNL del comparto AFAM sottoscritto il 18 gennaio 2024, sono  indicate le relative specifiche professionali:\nLa prova scritta di carattere tecnico e la prova comportamentale scritta si svolgerà in modalità digitale,  utilizzando la strumentazione messa a disposizione…",
-   "titoliStudio": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77) - Economia e commercio\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze economico-aziendali (84/S – LM-77)\nEconomia…",
-   "requisiti": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\n- Economia aziendale\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77) - Economia e commercio\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze economico-aziendali (84/S – LM-77)",
-   "prove": "La prova volta a testare il profilo comportamentale verifica una, più, o tutte le seguenti Aree/competenze trasversali:\nArea: Capire il contesto pubblico, competenza trasversale: soluzione di problemi;\nArea: Interagire nel contesto Pubblico, competenza trasversale: collaborazione, orientamento al…",
+   "titoliStudio": "Titolo di studio: Laurea almeno Triennale ovvero diploma di laurea conseguito secondo il previgente  ordinamento (ante D.M. 509/1999), in una delle seguenti discipline:\nLaurea equiparata, specialistica o magistrale: Scienze economico-aziendali (84/S – LM/77)\nLaurea equiparata, specialistica o magistrale: Scienze dell’economia (64/S – LM-56) – Scienze  economico-aziendali (84/S – LM-77)",
+   "requisiti": "I candidati devono essere in possesso dei seguenti requisiti di carattere generale, sia alla data di scadenza prevista  per la presentazione delle domande che al momento della stipula del contratto:\n1) Età non inferiore ad anni 18 e non superiore al limite previsto dalla vigente normativa per il  collocamento a riposo;\n2) Cittadinanza italiana ovvero cittadinanza di uno degli Stati membri dell’Unione Europea o equiparati ai  sensi dell’art. 38 del D. Lgs. 31.03.2001 n. 165 e dell’art. 23 del D. Lgs. 06.02.2007 n. 30;\n3) Godimento dei diritti civili e politici.\n4) Idoneità fisica all’impiego;",
+   "prove": "Per titoli e esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20di%20concorso%20per%20il%20reclutamento%20di%20funzionario%20amministrativo-gestionale%202026-1.pdf",
+   "linkBando": "https://portale.inpa.gov.it/api/media/3cd9921c-7076-423d-be87-be5cac2961d8",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=388cf25d4b854fc6bc87e3e5f8c9893f",
    "linkEnte": "https://www.conservatoriocosenza.it/amministrazione-trasparente/concorsi/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-funzionario-amministrativo"
-   ],
    "key": "inpa:388cf25d4b854fc6bc87e3e5f8c9893f",
    "primaVista": "2026-11-13",
    "entiMonitorati": [
-    "AFAM – Altri Conservatori e Accademie in Calabria",
-    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza"
+    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "istruzione"
   },
@@ -3896,6 +3760,37 @@
    "primaVista": "2026-12-10",
    "entiMonitorati": [],
    "categoria": "altro"
+  },
+  {
+   "id": "inpa:c43734f011ce47729eb98ae03b76525c",
+   "inpaId": "c43734f011ce47729eb98ae03b76525c",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Mobilità Funzionario Amministrativo",
+   "ente": "Comune di Tiriolo",
+   "profilo": "Funzionario Amministrativo",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-10",
+   "pubblicazione": "2026-12-11",
+   "contratto": "tempo indeterminato, part time, mobilità",
+   "descrizione": "AVVISO DI MOBILITA’ ESTERNA AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001 E SS.MM.II. PER LA COPERTURA DI N. 1 POSTO NEL PROFILO DI “FUNZIONARIO AMMINISTRATIVO” - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE - A TEMPO INDETERMINATO E PARZIALE AL 50%",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/92c24fbe-aad3-4c99-86f2-9ca7689aaf9f",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c43734f011ce47729eb98ae03b76525c",
+   "linkEnte": "https://www.comune.tiriolo.cz.it/",
+   "key": "inpa:c43734f011ce47729eb98ae03b76525c",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:57411ee993a54405a13a7ac451447256",
