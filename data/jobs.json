@@ -1,891 +1,190 @@
 {
- "aggiornato": "2026-12-14T22:59+00:00",
+ "aggiornato": "2026-12-16T01:23+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 86
+   "bandi": 82
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 62
+   "bandi": 48
   },
   "Concorsando": {
    "ok": true,
    "bandi": 17
   }
  },
- "totale": 101,
- "nuoviOggi": 10,
+ "totale": 91,
+ "nuoviOggi": 5,
  "bandi": [
   {
-   "id": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
-   "inpaId": "2a30371ee6ac4947ab1e18dd970f2902",
+   "id": "inpa:7e7816eea7de4cbe9771b26cf336962a",
+   "inpaId": "7e7816eea7de4cbe9771b26cf336962a",
    "fonti": [
     "inPA"
    ],
-   "titolo": "Procedura di stabilizzazione (ai sensi dell’art. 3, comma 5, del D.L. 44/2023) a tempo indeterminato e parziale a 18 ore lavorative settimanali di n. 1 unità lavorativa Area “Operatori esperti” Profilo “Idraulico”",
-   "ente": "Comune di Casali del Manco",
-   "profilo": "Idraulico",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-12-14",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 44/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato e parziale con il Comune di Casali del Manco, per l’assunzione a tempo indeterminato e parziale a 18 ore lavorative settimanali di n. 1 unità lavorativa appartenente all’area degli “Operatori esperti” con profilo professionale di “Idraulico”.",
-   "mansioni": " che il vincitore della selezione, una volta assunto, sarà tenuto a svolgere le mansioni proprie  del profilo professionale attribuito e dell’Area degli “Operatori esperti” (come specificate  nell’allegato A al CCNL 16 novembre 2022), nonché le eventuali mansioni definite sulla  base dei regolamenti dell’Ente, fatto salvo quanto previsto dall’art. 52 del D.Lgs. n.\n165/2001 in materia di attribuzione di mansioni…",
-   "titoliStudio": "",
-   "requisiti": "Indizione procedura di stabilizzazione, ai sensi  personale titolare di contratto di lavoro subordinato a di Casali del Manco e in possesso dei requisiti\nAVVISO  rocedura di stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 44/2023, riservata al  personale titolare di contratto di lavoro subordinato a tempo determinato e parziale e in possesso dei requisiti previsti nel presente avviso, per l\nnon continuativi, negli ultimi otto anni, presso l'amministrazione che procede all'assunzione, che sia  stato assunto a tempo determinato a seguito di procedure concorsuali conformi ai principi di cui  all'articolo 35 del decreto legislativo 30…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/47e2c496-dafc-4e67-86c6-7090726ef055",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2a30371ee6ac4947ab1e18dd970f2902",
-   "linkEnte": "",
-   "key": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:9e39af84f37c46cf945c9391217dd3a9",
-   "inpaId": "9e39af84f37c46cf945c9391217dd3a9",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "USR Calabria - Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune e di sostegno, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205 - D.D.G. n. 2939 del 09 ottobre 2025 – Pubblicazione integrale…",
-   "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per la Calabria",
-   "profilo": "Docente",
-   "sedi": [
-    "Calabria"
-   ],
-   "nazionale": false,
-   "posti": 64,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-12-14",
-   "contratto": "",
-   "descrizione": "Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune e di sostegno, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205 - D.D.G. n. 2939 del 09 ottobre 2025 – Pubblicazione integrale graduatoria di merito ed idonei 30% per la classe di concorso ADSS - Sostegno II grado per la regione Calabria",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "L’Amministrazione si riserva di effettuare idonei controlli sul possesso dei requisiti di ammissione alla  presente procedura concorsuale e, in caso di carenza degli stessi, di disporre la decadenza dai benefici  eventualmente conseguiti nonch é di operare successive rettifiche anche in base a eventuali  sopravvenienze, anche giudiziali.",
-   "prove": "Per corso e concorso",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/14e3fe51-a646-4ee2-a94d-84cfdcf98a6c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e39af84f37c46cf945c9391217dd3a9",
-   "linkEnte": "",
-   "key": "inpa:9e39af84f37c46cf945c9391217dd3a9",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Ministero dell'Istruzione e del Merito",
-    "Ufficio Scolastico Regionale Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:7d782298457641349f16e5a3c8b231ab",
-   "inpaId": "7d782298457641349f16e5a3c8b231ab",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "SELEZIONE PUBBLICA RISERVATA AL PERSONALE INTERNO PER CONFERIMENTO INCARICO EX ARTICOLO 110, COMMA 1, TUEL PER IL CONFERIMENTO DI N. 1 INCARICO A TEMPO PIENO E DETERMINATO DI DIRIGENTE TECNICO",
-   "ente": "Provincia di Cosenza",
-   "profilo": "Dirigente",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-27",
-   "pubblicazione": "2026-12-14",
-   "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "La Provincia di Cosenza indice una selezione pubblica comparativa riservata al personale interno, ai sensi dell'articolo 110, Comma 1, del decreto legislativo 18 agosto 2000, n.267, finalizzata al conferimento di un incarico a tempo pieno e determinato di Dirigente Tecnico nell'Area della Dirigenza delle Funzioni Locali.",
-   "mansioni": "Tecnica dell'Ente e che la stessa si svolgerà secon do le modalità e i criteri indicati nell'avviso  approvato con il presente provvedimento.",
-   "titoliStudio": "",
-   "requisiti": "l'avviso pubblico allegato alla presente determinaz ione disciplina i requisiti di  partecipazione, le modalità di presentazione delle candidature, i criteri di valutazione dei curricula e  le modalità di individuazione del soggetto cui conferire l'incarico;\nDI DARE ATTO che la procedura selettiva è finalizzata all'indiv iduazione di una  professionalità in possesso dei requisiti e delle c ompetenze richieste per la direzione dell'Area",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/9dc7e564-925c-4060-9655-8f7410cca0fd",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d782298457641349f16e5a3c8b231ab",
-   "linkEnte": "https://www.provincia.cs.it/portale/",
-   "key": "inpa:7d782298457641349f16e5a3c8b231ab",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:512f266fbd464dd5837c83fa418d970c",
-   "inpaId": "512f266fbd464dd5837c83fa418d970c",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER L’ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER LA NOMINA DELL’ORGANISMO INDIPENDENTE DI VALUTAZIONE (O.I.V.), IN FORMA MONOCRATICA, PRESSO IL COMUNE DI BRUZZANO ZEFFIRIO",
-   "ente": "Comune di Bruzzano Zeffirio",
-   "profilo": "OIV MONOCRATICO",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-12-14",
-   "contratto": "",
-   "descrizione": "L'incarico ha durata triennale, con decorrenza dalla data indicata del provvedimento di nomina del conferimento dell'incarico.",
-   "mansioni": "I dati acquisiti attraverso il Portale sono trattati secondo l’informativa di cui all’articolo 11 e secondo  l’informativa privacy del Portale inPA; la partecipazione alla procedura non è subordinata alla prestazione di un  consenso al trattamento, essendo il trattamento necessario per l’esecuzione di compiti di interesse pubblico e  per l’adempimento di obblighi di legge.\nLa base giuridica del trattamento è…",
-   "titoliStudio": "",
-   "requisiti": "14-bis in materia di Organismo indipendente di valutazione, Elenco nazionale, durata e requisiti dei  componenti;\nRequisiti per la partecipazione\nessere iscritto da almeno sei mesi nell'Elenco nazionale dei componenti degli OIV, con iscrizione efficace e  non sospesa, ed essere collocato nella fascia professionale 1- 2 o 3 ai sensi dell'art. 7, comma 6, lett. b), del D.M.\npossedere e mantenere i requisiti generali e di integrità di cui all’art. 2, comma 1, lettere a) e c), del D.M. 6  agosto 2020 e successive modificazioni, nonché i requisiti di competenza ed esperienza che hanno determinato  l’iscrizione e il collocamento nella fascia…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/3a5a4651-45fe-4c5e-b7e9-70e258c7f28c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=512f266fbd464dd5837c83fa418d970c",
-   "linkEnte": "",
-   "key": "inpa:512f266fbd464dd5837c83fa418d970c",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:a6413ab59b094f02b1530441e6b9055e",
-   "inpaId": "a6413ab59b094f02b1530441e6b9055e",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ - profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile,…",
-   "ente": "Comune di Briatico",
-   "profilo": "Funzionario Amministrativo - Area Funzionari ed Elevate Qualificazioni",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-14",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Concorso pubblico, per titoli ed esami, con valorizzazione esperienza professionale maturata presso l'Ente che emana il bando.",
-   "mansioni": "le norme previste dal Regolamento sull’Ordinamento degli Uffici e dei Servizi del Comune di Briatico,  per quanto attiene le funzioni e i compiti gestionali;",
-   "titoliStudio": "L’Amministrazione si riserva la facoltà di esperire  appositi accertamenti al momento dell’assunzione in servizio;  h) titolo di studio come di seguito specificato:  diploma di laurea vecchio ordinamento (DL) in: Giurisprudenza, Scienze politiche, Scienze dell’Amministrazione,\nEconomia e Commercio ; oppure Laurea specialistica (LS – DM 509/99) o Laurea magistrale (LM – DM 270/04)  equiparata ad uno dei diplomi di…",
-   "requisiti": "Concorso pubblico, per titoli ed esami, per n. 1 Funzionario Amministrativo, a tempo pieno ed indeterminato, con valorizzazione dell'esperienza professionale maturata presso l'Ente che emana il bando, ai sensi dell'art. 35, comma 3-bis, lett. b) del decreto legislativo n. 165/2001.",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2b4fe99d-2eeb-4702-87aa-11b77d62e61a",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
-   "linkEnte": "",
-   "key": "inpa:a6413ab59b094f02b1530441e6b9055e",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-3",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
-   "ente": "Università «Magna Graecia» di Catanzaro",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-11",
-   "pubblicazione": "",
-   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 06/MEDS-07 - Malattie dell'apparato cardiovascolare e malattie dell'apparato respiratorio. (GU n.95 del 11-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-3",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "Indicazione dell’attività didattica, di didattica integrativa e di servizio agli studenti: Il/la  candidato/a sarà chiamato/a a svolgere attività didattica, didattica integrativa e di servizio agli studenti  negli insegnamenti e nei moduli propri del settore scientifico - disciplinare MEDS-07/B - Malattie  dell’apparato cardiovascolare , nell’ambito dei corsi di studio e delle scuole di specializzazione  attivati…",
-   "titoliStudio": "diploma di specializzazione medica in Malattie dell’apparato cardiovascolare\nDottorato di ricerca",
-   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• titolo di Dottore di Ricerca o titolo equivalente coerente con il S.S.D. MEDS-07/B - Malattie dell’apparato cardiovascolare \n• diploma di specializzazione medica in Malattie dell’apparato cardiovascolare \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato…",
-   "prove": "Discussione pubblica.",
-   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1764-2026 dalle ore 00:00 del 11.12.2026 alle ore 23:59 del 11.01.2027.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-2.pdf",
-   "key": "t:universita magna graecia di catanzaro|2027-01-11|",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Università Magna Graecia di Catanzaro"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "cp:universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-0",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
-   "ente": "Università di Catanzaro «Magna Græcia»",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-11",
-   "pubblicazione": "",
-   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 03/CHEM-03 - Chimica generale e inorganica. (GU n.95 del 11-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-0",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "Indicazione dell’attività didattica, di didattica integrativa e di servizio agli studenti : il/la  candidato/a sarà chiamato/a a svolgere le attività didattiche, didattiche integrative e di servizio agli  studenti relative all’ S.S.D. MEDS -11/A Psichiatria presso i Corsi di Laurea Magi strale e a Ciclo  unico, i Corsi di Laurea Triennale e Magistrale afferenti alla Scuola di Medicina e Chirurgia, presso…",
-   "titoliStudio": "titolo di Dottore di Ricerca coerente con il S.S.D. MEDS-11/A o titolo di Diploma di Specializzazione Medica coerente con il S.S.D. MEDS-11/A\nDottorato di ricerca",
-   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• titolo di Dottore di Ricerca coerente con il S.S.D. MEDS-11/A o titolo di Diploma di Specializzazione Medica coerente con il S.S.D. MEDS-11/A \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, NON stipulato nell’ambito di un progetto integralmente finanziato con risorse a…",
-   "prove": "Discussione pubblica.",
-   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1765-2026/domande dalle ore 00:00 del 11.12.2026 alle ore 23:59 del 11.01.2027.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-27.pdf",
-   "altriLink": [
-    "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027",
-    "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-1"
-   ],
-   "key": "t:universita di catanzaro magna grcia|2027-01-11|",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:04654b17f50a420da13e8f37186f517e",
-   "inpaId": "04654b17f50a420da13e8f37186f517e",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia Esercito 2027",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 170,
-   "scadenza": "2027-01-12",
-   "pubblicazione": "2026-12-14",
-   "contratto": "",
-   "descrizione": "Concorso, per esami, per l’ammissione di 170 (centosettanta) Allievi al primo anno del 209° corso dell’Accademia Militare.",
-   "mansioni": "Sul portale del reclutamento (da ora portale i nPA), raggiungibile all ’indirizzo www.inpa.gov.it,  saranno pubblicati il presente bando di con corso, i termini per la presentazione delle domande, il  reindirizzamento al portale dei concorsi on -line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel p ortale i nPA, inoltre, potranno anche essere inserite ulteriori  informazioni…",
-   "titoliStudio": "I pre detti vin citori non potranno far valere gli esami universitari  sostenuti prima dell’ammissione ai corsi d’Accademia ai fini del co nseguimento dell a  laurea/laurea magistrale prevista al termine del ciclo formativo.\n6 -  c. aver conseguito o essere in grado di conseguire al termine dell’anno scolastico 2026-2027 un  diploma di ist ruzione s econdaria di secondo grado, previsto per l’ammissione ai corsi …",
-   "requisiti": "I vincitori del concorso di cui al precedente comma 1 s aranno am messi quali A llievi alla  frequenza dei corsi con riserva di accertamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmente pre vista  dalla normativa vigente .\nRequisiti di partecipazione\nAl concorso possono partecipare i giovani in possesso dei seguenti requisiti:  a. essere cittadini italiani;  b. avere compiuto il dici assettesimo anno di età e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di presentazione delle domande.\n6 -  c.…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/b42e8e03-982e-4bf0-b504-fb1255939080",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=04654b17f50a420da13e8f37186f517e",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:04654b17f50a420da13e8f37186f517e",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:9fae75b23d07472e96ee7058d94ef895",
-   "inpaId": "9fae75b23d07472e96ee7058d94ef895",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Ministero dell'Interno - Dipartimento dei Vigili del fuoco del soccorso pubblico e della difesa civile - Concorso pubblico, per esami, a 15 posti nella qualifica di ispettore antincendi del Corpo nazionale dei vigili del fuoco.",
-   "ente": "Ministero dell'Interno - Dipartimento dei Vigili del Fuoco - DCAFFGEN Area I - Concorsi d'accesso",
-   "profilo": "Ispettore antincendi del Corpo Nazionale dei Vigili del fuoco",
-   "sedi": [
-    "Emilia Romagna",
-    "Liguria",
-    "Veneto",
-    "Lombardia",
-    "Lazio",
-    "Marche",
-    "Molise",
-    "Puglia",
-    "Piemonte",
-    "Basilicata",
-    "Sicilia",
-    "Campania",
-    "Umbria",
-    "Abruzzo",
-    "Toscana",
-    "Sardegna",
-    "Friuli Venezia Giulia"
-   ],
-   "nazionale": false,
-   "posti": 15,
-   "scadenza": "2027-01-13",
-   "pubblicazione": "2026-12-14",
-   "contratto": "",
-   "descrizione": "Concorso pubblico, per esami, a 15 posti nella qualifica di ispettore antincendi del Corpo nazionale dei vigili del fuoco.\nLa domanda di partecipazione al concorso deve essere compilata utilizzando la procedura informatica disponibile all’indirizzo https://concorsionline.vigilfuoco.it , seguendo le istruzioni ivi specificate, dal 15 dicembre 2026 e fino al 13 gennaio 2027.",
-   "mansioni": "",
-   "titoliStudio": "f) abilitazione professionale attinente ai titoli di studio di cui alla lettera e);  g) possesso delle qualità morali e di condotta di cui agli articoli 26 della legge 1° febbraio\nd) il possesso del titolo di studio previsto dall’articolo 2, lettera e), del presente bando per  l’ammissione al concorso, precisando la denominazione della classe di laurea,  l’Università e la data di conseguimento.\nNel caso in cui il…",
-   "requisiti": "“Regolamento recante requisiti d’idoneità fisica, psichica e attitudinale per l'ammissione ai concorsi  pubblici e alle procedure selettive di accesso ai ruoli del personale del Corpo nazionale dei vigili del  fuoco”;\na) un sesto dei posti messi a concorso, per tutto il personale che espleta funzioni operative in  possesso dei requisiti di cui all'articolo 2, ad esclusione dei limiti di età;\nb) il 10 per cento dei posti messi a concorso, per il personale volontario del Corpo nazionale  che, alla data di scadenza del termine stabilito nel bando di concorso per la presentazione  della domanda di partecipazione, sia iscritto negli appositi…",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/5f77a065-be4e-4d9d-8fd9-1daf0abec226",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9fae75b23d07472e96ee7058d94ef895",
-   "linkEnte": "https://www.vigilfuoco.it/",
-   "key": "inpa:9fae75b23d07472e96ee7058d94ef895",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Vigili del Fuoco"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
-   "inpaId": "8551128368ce49e1bc8ac702fa166a74",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA AI SENSI DELL’ART. 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165 PER LA COPERTURA, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DI UN (1) POSTO DI DIRIGENTE DI SECONDA FASCIA - AREA FUNZIONI CENTRALI - DA INQUADRARE NEI RUOLI DEL DIPARTIMENTO PER LA GIUSTIZIA…",
-   "ente": "Ministero della Giustizia - Dipartimento per la Giustizia Minorile e di Comunita'",
-   "profilo": "Dirigente di seconda fascia - Area funzioni centrali da inquadrare nei ruoli del DGMC",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 1,
-   "scadenza": "2027-01-31",
-   "pubblicazione": "2026-12-14",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO DI MOBILITÀ VOLONTARIA AI SENSI DELL’ART. 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165 PER LA COPERTURA, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DI UN (1) POSTO DI DIRIGENTE DI SECONDA FASCIA - AREA FUNZIONI CENTRALI - DA INQUADRARE NEI RUOLI DEL DIPARTIMENTO PER LA GIUSTIZIA MINORILE E DI COMUNITÀ",
-   "mansioni": "",
-   "titoliStudio": "Titoli di studio: diploma di laurea vecchio ordinamento o laurea specialistica o laurea  magistrale (LS o LM) nuovo ordinamento;",
-   "requisiti": "Per l’ammissione alla procedura è richiesto, alla data di scadenza del termine per la  presentazione della domanda, il possesso dei seguenti requisiti:\nI dirigenti interessati possono presentare domanda unicamente tramite la suddetta  piattaforma, previa iscrizione online obbligatoria al portale stesso, auten ticandosi con  strumenti di identità digitale (SPID, CNS, CIE, …) e compilando il format di candidatura.\n2000, n. 445, consapevoli delle sanzioni penali previste ai sensi dell’art. 76 del  medesimo D.P.R. nelle ipotesi di falsità in atti e dichiarazioni me ndaci, il possesso dei  requisiti di cui all’art. 2 e delle competenze di cui…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/58ca48b4-45cb-434c-a3b3-09136d14607e",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8551128368ce49e1bc8ac702fa166a74",
-   "linkEnte": "www.giustizia.it",
-   "key": "inpa:8551128368ce49e1bc8ac702fa166a74",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Ministero della Giustizia"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "cp:azienda-ospedaliera-di-cosenza-concorso-addetto-stampa-cosenza-2026",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Azienda Ospedaliera di Cosenza, 1 addetto stampa",
+   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI INCARICHI DI LAVORO AUTONOMO RIVOLTI A MEDICI SPECIALIZZANDI DA DESTINARE ALL’UOC PRONTO SOCCORSO E MEDICINA D’URGENZA DELL’AZIENDA OSPEDALIERA DI COSENZA.",
    "ente": "Azienda Ospedaliera di Cosenza",
-   "profilo": "addetto stampa",
+   "profilo": "Medico",
    "sedi": [
     "Cosenza"
    ],
    "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "",
-   "descrizione": "avviso pubblico per titoli e colloquio, per la formazione di una graduatoria di idonei per il conferimento di n. 1 incarico di lavoro a tempo pieno e determinato, per la durata di n. 1 anno, eventualmente prorogabile, nel profilo dirigenziale con specifiche competenze in materia di comunicazione istituzionale, informazione e ufficio stampa dell’azienda ospedaliera di cosenza.",
-   "link": "https://www.concorsipubblici.com/azienda-ospedaliera-di-cosenza-concorso-addetto-stampa-cosenza-2026",
-   "inpaId": "152bec64eeb1471c8fd453b0791e45a0",
-   "contratto": "tempo determinato",
-   "mansioni": "150 e ss.mm.ii., per quanto attiene alle attività di  informazione e comunicazione delle pubbliche amministrazioni.\nattività di informazione e rapporti con gli organi di stampa;\nattività di supporto agli affari generali, raccordo tra strutture aziendali e coordinamento delle  iniziative istituzionali trasversali.",
-   "titoliStudio": "Diploma di laurea in:\nI candidati che hanno conseguito il titolo di studio all’estero dovranno allegare idonea documentazione attestante il riconoscimento del proprio titolo di studio con quello italiano richiesto ai fini dell’ammissione, in conformità della vigente normativa nazionale e comunitaria ed indicare gli estremi del Decreto Ministeriale di riconoscimento\nGiurisprudenza \nEconomia e Commercio \nScienze…",
-   "requisiti": "Possono partecipare al presente avviso i candidati in possesso dei seguenti requisiti.\nA) REQUISITI GENERALI\n1. essere in possesso della cittadinanza italiana, o cittadinanza di uno dei paese membri dell’Unione Europea, o cittadinanza equiparata ai sensi della vigente normativa;\n2. godimento dei diritti civili e politici. Non possono accedere agli impieghi coloro che sono stati esclusi dall’elettorato politico;\n3. non essere stato destituito o dispensato dall’impiego presso una pubblica amministrazione per persistente insufficiente rendimento o dichiarato decaduto per aver conseguito la…",
-   "prove": "Il colloquio verterà sulle materie inerenti alla disciplina prevista dal presente bando nonché sui compiti connessi alla funzione da conferire e sarà diretto ad accertare, con riferimento alla professionalità oggetto del presente Avviso, le specifiche conoscenze e competenze possedute dal…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20COMUNICAZIONE_signed.pdf",
-   "key": "inpa:152bec64eeb1471c8fd453b0791e45a0",
-   "primaVista": "2026-11-30",
+   "posti": 20,
+   "scadenza": "2026-12-22",
+   "pubblicazione": "2026-12-15",
+   "contratto": "",
+   "descrizione": "ATTIVITÀ E MODALITÀ DI SVOLGIMENTO\nL’attività oggetto dell’incarico sarà svolta:\n• \n- per un massimo di 8 ore settimanali;\n• \n- in turni organizzati dalla Direzione Medica di Presidio, in raccordo con la Direzione della Struttura\ninteressata;\n• \n- nel rispetto della normativa vigente e della compatibilità con il percorso di formazione specialistica.\nL’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.\nTRATTAMENTO ECONOMICO\nPer l’attività svolta è corrisposto un compenso orario pari a euro 40,00 (quaranta/00) lordi,…",
+   "mansioni": "L’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.",
+   "titoliStudio": "Laurea in Medicina e Chirurgia.\nSe conseguito all’estero, il titolo di studio deve essere riconosciuto\nequiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;",
+   "requisiti": "Possono partecipare alla procedura i candidati in possesso dei seguenti requisiti:\n• \n- Laurea in Medicina e Chirurgia. Se conseguito all’estero, il titolo di studio deve essere riconosciuto\nequiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;\n• \n- Abilitazione all’esercizio della professione di Medico Chirurgo;\n• \n- iscrizione all’Albo dell’Ordine Professionale dei Medici Chirurghi, da possedere al momento\ndell’inizio attività. L’iscrizione al corrispondente Albo professionale di uno dei paesi dell’Unione Europea consente la partecipazione all’avviso,…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/b2590bef-1320-449d-beb3-aa4ebe2bfcc7",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7e7816eea7de4cbe9771b26cf336962a",
+   "linkEnte": "",
+   "key": "inpa:7e7816eea7de4cbe9771b26cf336962a",
+   "primaVista": "2026-12-16",
    "entiMonitorati": [
     "Azienda Ospedaliera di Cosenza"
    ],
    "categoria": "sanita"
   },
   {
-   "id": "cp:consiglio-nazionale-delle-ricerche-istituto-la-tecnologia-delle-membrane-borsa-di-studio-borsa-di-6",
+   "id": "inpa:28506692fb824f88820f547c7e55f32e",
+   "inpaId": "28506692fb824f88820f547c7e55f32e",
    "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Istituto per la tecnologia delle membrane «Enrico Drioli» del CNR, una borsa di ricerca annuale",
-   "ente": "Consiglio Nazionale delle Ricerche - Istituto per la Tecnologia delle Membrane",
-   "profilo": "Borsa di studio",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "",
-   "descrizione": "Conferimento di una borsa di ricerca annuale \n(GU n.91 del 24-11-2026)",
-   "link": "https://www.concorsipubblici.com/consiglio-nazionale-delle-ricerche-istituto-la-tecnologia-delle-membrane-borsa-di-studio-borsa-di-6",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "(+39) 0498275644 | Fax (+39) 049 8275239 e-mail: giacomo.saielli@cnr.it  e) attività di lavoro autonomo, anche parasubordinato, fatta salva l’ipotesi di cui al comma seguente.\nI borsisti possono svolgere attività di lavoro autonomo non esercitato abitualmente, previa comunicazione scritta ai Responsabili scientifici (d’ora in poi Tutor) e a condizione che non comporti conflitto di interessi con la specifica…",
-   "titoliStudio": "aver conseguito la Laurea Specialistica/Magistrale in DM 5/05/2004: 62/S Chimica o 27/S Ingegneria Chimica o 61/S Scienza e Ingegneria dei Materiali o 14/S Chimica e Tecnologie Farmaceutiche.\nDM 9/07/2009: LM-54 Chimica o LM-22 Ingegneria Chimica o LM-53 Scienza e Ingegneria dei Materiali o LM-13 Chimica e Tecnologie Farmaceutiche.\nChimica \nIngegneria chimica",
-   "requisiti": "aver conseguito la Laurea Specialistica/Magistrale in DM 5/05/2004: 62/S Chimica o 27/S Ingegneria Chimica o 61/S Scienza e Ingegneria dei Materiali o 14/S Chimica e Tecnologie Farmaceutiche. DM 9/07/2009: LM-54 Chimica o LM-22 Ingegneria Chimica o LM-53 Scienza e Ingegneria dei Materiali o LM-13 Chimica e Tecnologie Farmaceutiche.",
-   "prove": "La Commissione disporrà complessivamente di 30 punti di cui: 10 punti per i titoli e 20 punti per l’esame colloquio",
-   "candidatura": "https://selezionionline.cnr.it",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20borsa%20di%20ricerca%20BS.ITM_.007.2026.CS_signed.pdf",
-   "key": "t:consiglio nazionale delle ricerche istit|2026-12-14|",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "CNR"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "cp:accademia-di-belle-arti-reggio-calabria-concorso-addetto-stampa-giornalista-reggio-calabria-2026",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Accademia di Belle Arti Reggio Calabria, 1 addetto ufficio stampa",
-   "ente": "Accademia di Belle Arti Reggio Calabria",
-   "profilo": "addetto stampa , giornalista",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "",
-   "descrizione": "Accademia di Belle Arti di Reggio Calabria – Bando per conferimento incarico di collaborazione ufficio stampa e comunicazione 2026-2028 (seconda pubblicazione)",
-   "link": "https://www.concorsipubblici.com/accademia-di-belle-arti-reggio-calabria-concorso-addetto-stampa-giornalista-reggio-calabria-2026",
-   "inpaId": "1c1657c7c59e485fadbfa9bcf0663eaf",
-   "contratto": "tempo determinato",
-   "mansioni": "È indetta una procedura selettiva pubblica, per soli titoli, per il conferimento di un incarico di lavoro autonomo di natura professionale, ai sensi dell’art. 2222 cod. civ., per lo svolgimento di attività di Collaborazione per ufficio stampa e comunicazione delle attività istituzionali.",
-   "titoliStudio": "a) diploma di laurea magistrale o vecchio ordinamento in discipline umanistiche (per es.\nb) iscrizione all’Ordine Nazionale dei giornalisti pubblicisti o professionisti;\nLauree umanistiche \nScienze della comunicazione",
-   "requisiti": "Per l’ammissione alla procedura è richiesto il possesso dei seguenti requisiti:\na) diploma di laurea magistrale o vecchio ordinamento in discipline umanistiche (per es. Lettere, Filosofia, Storia, Scienze Politiche, Scienze della Comunicazione);\nb) iscrizione all’Ordine Nazionale dei giornalisti pubblicisti o professionisti;\nc) caratteristiche curriculari comprovanti una significativa esperienza di redazione giornalistica coerente con l’oggetto della prestazione.\nPer la partecipazione alla selezione sono richiesti, altresì, pena l’esclusione, i seguenti requisiti:\n• cittadinanza italiana,…",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "",
-   "key": "inpa:1c1657c7c59e485fadbfa9bcf0663eaf",
-   "primaVista": "2026-12-05",
-   "entiMonitorati": [
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "cp:comune-di-sersale-concorso-funzionario-tecnico-catanzaro-2026",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Comune di Sersale, 1 funzionario tecnico",
-   "ente": "Comune di Sersale",
-   "profilo": "funzionario tecnico",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "",
-   "descrizione": "Selezione ex art. 110 TUEL – n. 1 Funzionario Tecnico, 18 ore, Area VII Riserva Valli Cupe",
-   "link": "https://www.concorsipubblici.com/comune-di-sersale-concorso-funzionario-tecnico-catanzaro-2026",
-   "inpaId": "c9dfa407895c4926b8a9577bddd40e31",
-   "contratto": "tempo determinato",
-   "mansioni": "",
-   "titoliStudio": "Titolo di studio: Laurea Magistrale (LM) appartenente a una delle seguenti classi: LM-3, LM-4, LM-23, LM-24, LM-26, LM-35, LM-48, ovvero Laurea Specialistica (LS) o Diploma di Laurea (DL) del vecchio ordinamento equipollenti per legge, ovvero equiparati alle suddette classi dalla tabella allegata al decreto interministeriale del 9 luglio 2009.\nb) abilitazione all'esercizio della professione e iscrizione…",
-   "requisiti": "1. Titolo di studio: Laurea Magistrale (LM) appartenente a una delle seguenti classi: LM-3, LM-4, LM-23, LM-24, LM-26, LM-35, LM-48, ovvero Laurea Specialistica (LS) o Diploma di Laurea (DL) del vecchio ordinamento equipollenti per legge, ovvero equiparati alle suddette classi dalla tabella allegata al decreto interministeriale del 9 luglio 2009. In caso di equipollenza, il candidato deve dichiarare espressamente la norma di legge che stabilisce l'equipollenza del titolo posseduto a una delle lauree sopra indicate. \n2. Requisiti di servizio:\na) comprovata esperienza professionale pluriennale…",
-   "prove": "Colloquio.",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso_art110_Funzionario_Tecnico_Area_VII_Valli_Cupe..pdf",
-   "key": "inpa:c9dfa407895c4926b8a9577bddd40e31",
-   "primaVista": "2026-12-04",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "cp:conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-docente-cosenza-2026-3",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Conservatorio di Musica ‘Stanislao Giacomantonio’ di Cosenza, 1 docente",
-   "ente": "Conservatorio di musica «Stanislao Giacomantonio» di Cosenza",
-   "profilo": "docente",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-14",
-   "pubblicazione": "",
-   "descrizione": "Il Conservatorio di Musica Stanislao Giacomantonio di Cosenza indice un concorso pubblico, per esami e titoli, per il reclutamento a tempo indeterminato e pieno di 1 accompagnatore al pianoforte per il canto e per lo strumento (Area dei Funzionari, art. 164 CCNL Istruzione e Ricerca, sezione AFAM).\nServe un diploma accademico di secondo livello, o un diploma equivalente, in discipline pianistiche (pianoforte, maestro collaboratore, clavicembalo, organo, jazz). Le prove sono una prova pratica, con esecuzione della parte pianistica di brani estratti a sorte, e la lettura a prima vista di un…",
-   "link": "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-docente-cosenza-2026-3",
-   "inpaId": "25de84d747884932b7c78cb867038ca9",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "mansioni": "La figura professionale richiesta è risorsa fondamentale per il perseguimento degli obiettivi  istituzionali e opera svolgendo attività di supporto alla didattica.\noperatività nell’ambito degli indirizzi e delle indicazioni fornite dai docenti in relazione al  supporto all’attività didattica, di ricerca e/o di produzion e artistica, sulla base  dell’assegnazione effettuata dal Direttore su indicazione delle…",
-   "titoliStudio": "Diploma accademico di secondo livello in Clavicembalo e tastiere storiche DM 14/18\nDiploma di II livello in Discipline musicali: indirizzo interpretativo-compositivo (Clavicembalo) DM 1/04\nDiploma accademico di secondo livello in Pianoforte storico (Fortepiano) DM 14/18\nDiploma di conservatorio",
-   "requisiti": "Per la partecipazione alla selezione è richiesto, come requisito specifico, pena l’esclusione, il possesso di almeno uno dei seguenti titoli:\nDiploma accademico di secondo livello in Clavicembalo e tastiere storiche DM 14/18\nDiploma di II livello in Discipline musicali: indirizzo interpretativo-compositivo (Clavicembalo) DM 1/04\nDiploma accademico di secondo livello in Pianoforte storico (Fortepiano) DM 14/18\nDiploma accademico di secondo livello in Maestro collaboratore DM 14/18\nDiploma di II livello in Discipline musicali: (Pianoforte) indirizzo Maestro collaboratore e sostituto DM…",
-   "prove": "Per l’assegnazione del punteggio, la Commissione dispone di complessivamente 90 punti, così suddivisi:\n- Prova pratica di cui alla successiva lettera A: massimo 45 punti\n- Prova di cui alla successiva lettera B: massimo 45 punti\nLa Prova A consisterà in:\na) Esecuzione della parte pianistica (senza…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20TI%20ACCOMPAGNATORI%20PIANOFORTE%20A.A.2026.2027_signed-prot..pdf",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-accompagnatore-al-pianoforte-presso-il-conservatorio-stanislao-giacomantonio-di-cosenza/"
-   ],
-   "key": "inpa:25de84d747884932b7c78cb867038ca9",
-   "primaVista": "2026-11-15",
-   "entiMonitorati": [
-    "AFAM – Altri Conservatori e Accademie in Calabria",
-    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "inpaId": "0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "fonti": [
-    "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "Selezione comparativa per l’assunzione, ex articolo 90 del D.Lgs. n. 267/2000 smi, a tempo determinato e parziale (24h settimanali), di n.1 Istruttore amministrativo addetto al supporto agli organi di governo – Area degli Istruttori CCNL Comparto Funzioni Locali",
-   "ente": "Comune di Castrovillari",
-   "profilo": "Istruttore amministrativo",
+   "titolo": "Concorso pubblico per soli esami per la copertura di n. 1 posto di Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale (18 ore settimanali, pari al 50%), da assegnare ai servizi amministrativi.",
+   "ente": "Comune di Platania",
+   "profilo": "ISTRUTTORE AMMINISTRATIVO",
    "sedi": [
-    "Cosenza"
+    "Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-12-05",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Selezione comparativa per l’assunzione, ex articolo 90 del D.Lgs. n. 267/2000 smi, a tempo determinato e parziale (24h settimanali), di n.1 Istruttore amministrativo addetto al supporto agli organi di governo – Area degli Istruttori CCNL Comparto Funzioni Locali",
-   "mansioni": "",
-   "titoliStudio": "Diploma di scuola secondaria di secondo grado (maturità) di durata quinquennale.\nPer qualsiasi diploma",
-   "requisiti": "Diploma di scuola secondaria di secondo grado (maturità) di durata quinquennale.",
-   "prove": "Il Sindaco si riserva la facoltà di sottoporre i candidati ad un colloquio volto a valutare l'esperienza e le qualità professionali possedute. In tal caso verrà inviata tempestiva comunicazione ai soggetti che abbiano presentato valida istanza di partecipazione, con indicazione della data fissata…",
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale (18 ore settimanali, pari al 50%)",
+   "mansioni": "Dovrà, infine, programmare le attività da svolgere coerentemente con gli obiettivi di breve  e medio periodo.\nLe prove d’esame si svolgeranno secondo il seguente calendario:\nBase giuridica: adempimento di obblighi legali ed esecuzione di compiti di interesse pubblico ai sensi  dell’art. 6, par.",
+   "titoliStudio": "I candidati in possesso del titolo di studio conseguito all’estero sono ammessi con riserva ai sensi dell’art.",
+   "requisiti": "REQUISITI PER L’AMMISSIONE\nPer l’ammissione alla selezione è richiesto il possesso dei seguenti requisiti:  a) cittadinanza italiana o possesso dei requisiti previsti dall’art. 38, commi 1, 2 e 3 -bis, del D.Lgs. n.\n165/2001;  b) età non inferiore agli anni 18;\nTutti i requisiti di ammissione devono essere posseduti alla data di scadenza del termine per la presentazione  delle domande e al momento della sottoscrizione del contratto individuale di lavoro, fatta salva la disciplina  sul riconoscimento dei titoli esteri.\nIl difetto dei requisiti comporta l’esclusione o la decadenza dai benefici  conseguiti, ferme restando le eventuali…",
+   "prove": "Per esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "linkEnte": "www.comune.castrovillari.cs.it",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-castrovillari-concorso-istruttore-amministrativo-cosenza-2026"
-   ],
-   "key": "inpa:0fdf7f3fa86c4a74b8ef8473ff579cee",
-   "primaVista": "2026-12-05",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "inpaId": "5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE PUBBLICA COMPARATIVA PER IL CONFERIMEN-TO DI UN INCARICO A TEMPO DETERMINATO E PART-TIME 50% EX ART. 110, COM-MA 1 DEL D. LGS. 267/2000, PER UN POSTO DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE - SERVIZIO URBANISTICA",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "Funzionario tecnico - urbanistica",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-12-01",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "E’ indetta una selezione pubblica, mediante comparazione dei curricula e colloquio, finalizzata al conferimento di un incarico di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000 e ss.mm.ii., per la copertura del posto vacante di Funzionario tecnico – area dei funzionari e dell'elevata qualificazione , ex categoria D1, presso il Servizio Urbanistica del Comune di Rocca di Neto, con contratto di lavoro a tempo determinato e full-time (18 ore settimanali).",
-   "mansioni": "",
-   "titoliStudio": "b) Abilitazione all’esercizio della professione di Ingegnere o Architetto e iscrizione almeno quinquennale al relativo ordine di appartenenza (l’iscrizione all’ordine non è richiesta nel caso in cui il partecipante abbia dovuto, per ragioni di ufficio, procedere alla cancellazione, stanti previsioni regolamentari e legislative che ne statuiscono la incompatibilità per via della professione esercitata);\narchitettura…",
-   "requisiti": "a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M. 03.11.1999, n.509 e successive modificazioni ed integrazioni, ovvero il possesso delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/99 ovvero delle corrispondenti Lauree Magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, sulla base della tabella di equiparazione contenuta nel nuovo Decreto interministeriale 9 luglio…",
-   "prove": "Il colloquio verterà sulle seguenti materie: urbanistica, edilizia piubblica, pianificazione territoriale, lavori pubblici, appalti e contratti pubblici, ambiente e paesaggio, ordinamento enti locali, legge sul procedimento amministrativo, competenze ed esperienze maturate, problem solving.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso%20di%20selezione%20pubblica%20incarico%20ex%20art.%20110%20Tecnico.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026"
-   ],
-   "key": "inpa:5a3c47b3725a48cd9e0f2bf1e4f3488c",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
-   "inpaId": "88e25f2f82ad4ff4b60da8511a30b90a",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI…",
-   "ente": "Comune di Praia a Mare",
-   "profilo": "funzionario psicologo",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-30",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI CHE ABBIANO I REQUISITI PREVISTI DALL’ARTICOLO 3, COMMA 5° DEL DECRETO LEGGE N. 44/2023, CONVERTITO IN LEGGE N. 74/2023.",
-   "mansioni": "Pertanto, la figura professionale assunta dovrà svolgere  attività attinente all’ambito del “Sostegno all’inclusione sociale e lotta alla Povertà”.",
-   "titoliStudio": "Tale disposizione non si applica  laddove sia stata già conseguita la riabilitazione alla data di scadenza del concorso;  f) essere in possesso del seguente titolo di studio:\nDiploma di laurea (DL) previgente al DM 509/99 V.O. in psicologia;\nLaurea Magistrale in Psicologia – LM-51;",
-   "requisiti": "AVVISO PUBBLICO DI RICOGNIZIONE E ACQUISIZIONE DELLE DOMANDE DI STABILIZZAZIONE DEL PERSONALE DELL’UFFICIO DI PIANO DELL’AMBITO TERRITORIALE SOCIALE PRAIA/SCALEA, FINALIZZATO ALLA COPERTURA DI N. 1 POSTO FUNZIONARIO - PROFILO “ PSICOLOGO” - A TEMPO PIENO E INDETERMINATO DA SELEZIONARSI TRA QUELLI CHE ABBIANO I REQUISITI PREVISTI DALL’ARTICOLO 3, COMMA 5° DEL DECRETO LEGGE N. 44/2023, CONVERTITO IN LEGGE N. 74/2023.",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/bfbc73a9-397e-4470-9677-fa344372a08b",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88e25f2f82ad4ff4b60da8511a30b90a",
+   "linkBando": "https://portale.inpa.gov.it/api/media/fb8957d1-a307-488e-b257-a40c9709213d",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28506692fb824f88820f547c7e55f32e",
    "linkEnte": "",
-   "key": "inpa:88e25f2f82ad4ff4b60da8511a30b90a",
-   "primaVista": "2026-11-30",
+   "key": "inpa:28506692fb824f88820f547c7e55f32e",
+   "primaVista": "2026-12-16",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:44db8f62413647f58343278827bb4530",
-   "inpaId": "44db8f62413647f58343278827bb4530",
+   "id": "inpa:8cff29cfada541718657ee9450d20ea5",
+   "inpaId": "8cff29cfada541718657ee9450d20ea5",
    "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "COMUNE DI CATANZARO - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 FUNZIONARIO SPECIALISTA IN ATTIVITA' AMMINISTRATIVE E CONTABILI - AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI DEL NUOVO ORDINAMENTO DEL CCNL DI COMPARTO DELLE FUNZIONI LOCALI.",
-   "ente": "Comune di Catanzaro",
-   "profilo": "Funzionario specialista in attività Amministrative e Contabili",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 funzionario specialista in attività amministrative e contabili (Area dei Funzionari e delle Elevate Qualificazioni, CCNL Funzioni Locali).\nServe una laurea nelle classi previste dal bando. Sono previste una prova scritta di 30 quesiti a risposta multipla e una prova orale. La tassa di concorso è di 10 euro.",
-   "mansioni": "Nello specifico, le mansioni esigibili comprendono, a titolo esemplificativo ma non esaustivo, le  seguenti macro-attività:\nIstruttoria e Redazione Atti: Attività di istruzione, predisposizione, redazione e formalizzazione di  atti amministrativi, deliberazioni, determinazioni dirigenziali, contratti, convenzioni e  provvedimenti finali complessi riferiti al settore di assegnazione.\nAnalisi e Ricerca di Settore:…",
-   "titoliStudio": "Giurisprudenza \nScienze statistiche \ningegneria gestionale \nScienze politiche \nScienze Economico Aziendali",
-   "requisiti": "Possesso del Diploma di Laurea appartenente ad una delle seguenti classi: L-14 Scienze dei servizi giuridici, L-16 Scienze dell’amministrazione e dell’organizzazione, L-18 Scienze dell’economia e della gestione aziendale, L-33 Scienze economiche, L-36 Scienze politiche e delle relazioni internazionali, L-41 Statistica ovvero Laurea Magistrale appartenente ad una delle seguenti classi: LMG/01 Giurisprudenza, LM-16 Finanza, LM-31 Ingegneria gestionale, LM-56 Scienze dell’economia, LM-63 Scienze delle pubbliche amministrazioni, LM- 77 Scienze economico-aziendali, LM-82 Scienze statistiche,…",
-   "prove": "Il concorso si svolge mediante espletamento di una prova scritta e di una prova orale, finalizzate ad accertare il possesso delle competenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso, così come esplicitato nell’art. 1 del presente bando.\nProva scritta\nLa…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20funzionario_Amministrativo_contabile_2026.firmato_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=44db8f62413647f58343278827bb4530",
-   "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-amministrativo-contabile-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-specialista-in-attivita-amministrative-e-contabili-presso-il-comune-di-catanzaro/"
-   ],
-   "key": "inpa:44db8f62413647f58343278827bb4530",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:91615dda4456498fb1ba17619829a7f4",
-   "inpaId": "91615dda4456498fb1ba17619829a7f4",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CATANZARO - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 FUNZIONARIO SPECIALISTA IN ATTIVITA' TECNICHE - AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI DEL NUOVO ORDINAMENTO DEL CCNL DI COMPARTO DELLE FUNZIONI LOCALI.",
-   "ente": "Comune di Catanzaro",
-   "profilo": "FUNZIONARIO SPECIALISTA IN ATTIVITA' TECNICHE",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 funzionario specialista in attività tecniche (Area dei Funzionari e delle Elevate Qualificazioni, CCNL Funzioni Locali).\nServe una laurea nelle classi previste dal bando. Sono previste una prova scritta di 30 quesiti a risposta multipla, su appalti, edilizia, urbanistica, ambiente e sicurezza, e una prova orale. La tassa di concorso è di 10 euro.",
-   "mansioni": "Nello specifico, le mansioni esigibili comprendono, a titolo esemplificativo ma non esaustivo, le  seguenti macro-attività:\nProgettazione e Direzione Lavori: Attività di studio, programmazione, progettazione ( Quadro\nPianificazione Territoriale e Urbanistica: Attività di istruttoria, analisi, redazione e gestione degli  strumenti urbanistici generali ed esecutivi, dei piani di settore (es. mobilità, traffico,…",
-   "titoliStudio": "Ingegneria civile \nIngegneria ambientale \nIngegneria edile \narchitettura \ningegneria delle Telecomunicazioni \nIngegneria elettrica \nIngegneria meccanica \nIngegneria energetica \nIngegneria elettronica",
-   "requisiti": "Possesso del Diploma di Laurea appartenente ad una delle seguenti classi: L-7 Ingegneria civile e ambientale, L-9 Ingegneria industriale, L-17 Scienze dell’architettura, L-21 Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale, L-23 Scienze e tecniche dell’edilizia ovvero Laurea Magistrale appartenente ad una delle seguenti classi: LM-3 Architettura del paesaggio, LM-4 Architettura e ingegneria edile-architettura, LM-23 Ingegneria civile, LM-24 Ingegneria dei sistemi edilizi, LM-25 Ingegneria dell’automazione, LM-26 Ingegneria della sicurezza, LM- 27 Ingegneria…",
-   "prove": "Il concorso si svolge mediante espletamento di una prova scritta e di una prova orale, finalizzate ad accertare il possesso delle competenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso, così come esplicitato nell’art. 1 del presente bando.\nProva scritta\nLa…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20Funzionario%20specialista%20attivit%C3%A0%20tecniche%202026_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91615dda4456498fb1ba17619829a7f4",
-   "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-tecnico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-specialista-in-attivita-tecniche-presso-il-comune-di-catanzaro/"
-   ],
-   "key": "inpa:91615dda4456498fb1ba17619829a7f4",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:90c5e5344f0c411889893f7b51ad251e",
-   "inpaId": "90c5e5344f0c411889893f7b51ad251e",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CATANZARO - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 FUNZIONARIO SPECIALISTA INFORMATICO - AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI DEL NUOVO ORDINAMENTO DEL CCNL DI COMPARTO DELLE FUNZIONI LOCALI.",
-   "ente": "Comune di Catanzaro",
-   "profilo": "FUNZIONARIO SPECIALISTA INFORMATICO",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 funzionario specialista informatico (Area dei Funzionari e delle Elevate Qualificazioni, CCNL Funzioni Locali).\nServe una laurea nelle classi previste dal bando, oppure un diploma di laurea con master o specializzazione post-laurea in informatica. Sono previste una prova scritta di 30 quesiti a risposta multipla e una prova orale con colloquio attitudinale. La tassa di concorso è di 10 euro.",
-   "mansioni": "Nello specifico, le mansioni esigibili comprendono, a titolo esemplificativo ma non esaustivo, le  seguenti macro-attività\nIstruttoria e Redazione Atti: attività di studio, predisposizione e formalizzazione di  provvedimenti amministrativi complessi (deliberazioni di Giunta e Consiglio, determinazioni  dirigenziali, contratti d'appalto IT, convenzioni e capitolati tecnici di gara).\nLa prova si svolgerà in modalità…",
-   "titoliStudio": "Serve una laurea nelle classi previste dal bando, oppure un diploma di laurea con master o specializzazione post-laurea in informatica.",
-   "requisiti": "Possesso della Laurea appartenente ad una delle seguenti classi: L-8 Ingegneria dell’informazione, L-31 Scienze e tecnologie informatiche ovvero Laurea Magistrale appartenente ad una delle seguenti classi: LM-18 Informatica, LM-25 Ingegneria dell’automazione, LM-29 Ingegneria elettronica, LM-31 Ingegneria gestionale, LM-32 Ingegneria informatica, LM-66 Sicurezza Informatica, LM-91 Tecniche e metodi per la società dell'informazione ovvero Laurea Specialistica ovvero Diploma di Laurea Vecchio ordinamento universitario equiparati ad una delle classi di laurea con provvedimento del MIUR ovvero…",
-   "prove": "Il concorso si svolge mediante espletamento di una prova scritta e di una prova orale, finalizzate ad accertare il possesso delle competenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso, così come esplicitato nell’art. 1 del presente bando.\nProva scritta:\nLa…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20Funzionario_Specialista_Informatico_signed_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=90c5e5344f0c411889893f7b51ad251e",
-   "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-funzionario-informatico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-specialista-informatico-presso-il-comune-di-catanzaro/"
-   ],
-   "key": "inpa:90c5e5344f0c411889893f7b51ad251e",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:0271f927c6f94ec7b0dede3f48517d15",
-   "inpaId": "0271f927c6f94ec7b0dede3f48517d15",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CATANZARO - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 ISTRUTTORE AGENTE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI DEL NUOVO ORDINAMENTO DEL CCNL DI COMPARTO DELLE FUNZIONI LOCALI.",
-   "ente": "Comune di Catanzaro",
-   "profilo": "poliziotto municipale , agente polizia locale , agente di polizia municipale",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per esami, per l'assunzione a tempo indeterminato e pieno di 1 istruttore agente di polizia locale (Area degli Istruttori, CCNL Funzioni Locali).\nServono il diploma di scuola secondaria di secondo grado, le patenti B e A2, il limite di età di 45 anni e l'idoneità al conferimento della qualità di agente di pubblica sicurezza. Sono previste una prova di efficienza fisica e una prova scritta di 33 quesiti a risposta multipla. La tassa di concorso è di 10 euro.",
-   "mansioni": "L’“Istruttore Agente di Polizia Locale” avrà responsabilità professionale nell'ambito delle proprie  funzioni e svolgerà - in via esemplificativa - le seguenti attività:\nCapacità di conduzione delle indagini, redazione di atti giudiziari (notizie di reato, verbali di  sequestro, perquisizioni) e gestione delle attività di controllo del territorio in sinergia con le\nAutonomia operativa e gestione decisionale:…",
-   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado, le patenti B e A2, il limite di età di 45 anni e l'idoneità al conferimento della qualità di agente di pubblica sicurezza.",
-   "requisiti": "Diploma di istruzione secondaria superiore di secondo grado (diploma di maturità di durata quinquennale o quadriennale con anno integrativo).\nPossesso delle patenti di guida di categoria “B” e di categoria “A2” senza limitazioni.",
-   "prove": "Il concorso si svolgerà mediante l’espletamento di una prova di efficienza fisica e di una prova scritta finalizzata ad accertare il possesso delle conoscenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso nonché della conoscenza della lingua inglese e delle…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO_ISTR_AG_PL_2026.FIRMATO_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0271f927c6f94ec7b0dede3f48517d15",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-poliziotto-municipale-agente-polizia-locale-agente-di-polizia",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-agente-di-polizia-locale-presso-il-comune-di-catanzaro/"
-   ],
-   "key": "inpa:0271f927c6f94ec7b0dede3f48517d15",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:774819e027b04076b7e46d9bc2244ad1",
-   "inpaId": "774819e027b04076b7e46d9bc2244ad1",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CATANZARO - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 ISTRUTTORE TECNICO - AREA DEGLI ISTRUTTORI DEL NUOVO ORDINAMENTO DEL CCNL DI COMPARTO DELLE FUNZIONI LOCALI.",
-   "ente": "Comune di Catanzaro",
-   "profilo": "ISTRUTTORE TECNICO",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 1 istruttore tecnico (Area degli Istruttori, CCNL Funzioni Locali).\nServe il diploma di scuola secondaria di secondo grado ad indirizzo tecnico (costruzioni, ambiente e territorio, manutenzione, meccanica, elettronica ed elettrotecnica, chimica e simili). Il concorso prevede una sola prova scritta, svolta al computer, con 33 quesiti a risposta multipla. La tassa di concorso è di 10 euro.",
-   "mansioni": "L’“Istruttore Tecnico” avrà responsabilità professionale nell'ambito delle proprie funzioni e  svolgerà le seguenti attività:\nRaccolta, rilievo ed elaborazione dati: Attività di rilievo topografico, misurazione, studio,  aggiornamento della cartografia comunale, dei sistemi informativi geografici (GIS) e del  catasto, finalizzate alla pianificazione urbanistica e alla gestione del territorio.\nLa prova si svolgerà…",
-   "titoliStudio": "Possesso del Diploma di maturità scuola secondaria di secondo grado ad indirizzo costruzioni, ambiente e territorio o ad indirizzo manutenzione e assistenza tecnica o produzioni industriali o meccanica, meccatronica energia o trasporti e logistica o elettronica ed elettrotecnica o chimica, materiali e biotecnologie o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente…",
-   "requisiti": "Possesso del Diploma di maturità scuola secondaria di secondo grado ad indirizzo costruzioni, ambiente e territorio o ad indirizzo manutenzione e assistenza tecnica o produzioni industriali o meccanica, meccatronica energia o trasporti e logistica o elettronica ed elettrotecnica o chimica, materiali e biotecnologie o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente riconosciuto dal MIUR.",
-   "prove": "Il concorso si svolge mediante espletamento di una sola prova scritta finalizzata ad accertare il possesso delle competenze tecniche e delle soft skill richieste per rivestire il ruolo del posto a concorso così come esplicitato nell’art. 1 del presente bando.\nLa prova scritta consisterà nella…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20istruttore_Tecnico_2026%20signed_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=774819e027b04076b7e46d9bc2244ad1",
-   "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-tecnico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-tecnico-presso-il-comune-di-catanzaro/"
-   ],
-   "key": "inpa:774819e027b04076b7e46d9bc2244ad1",
-   "primaVista": "2026-11-16",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:b75daa58ec864407aee0e80fd66dae02",
-   "inpaId": "b75daa58ec864407aee0e80fd66dae02",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CATANZARO - CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 2 ISTRUTTORI AMMINISTRATIV0 - CONTABILI - AREA DEGLI ISTRUTTORI DEL NUOVO ORDINAMENTO DEL CCNL DI COMPARTO DELLE FUNZIONI LOCALI.",
-   "ente": "Comune di Catanzaro",
-   "profilo": "ISTRUTTORE AMMINISTRATIVO - CONTABILE",
+   "titolo": "Indizione del concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore professionale, Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e parziale al 50% (18 ore settimanali).",
+   "ente": "Comune di Platania",
+   "profilo": "Educatore Professionale",
    "sedi": [
     "Catanzaro"
    ],
    "nazionale": false,
    "posti": 2,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "2026-11-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Catanzaro indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e pieno di 2 istruttori amministrativo-contabili (Area degli Istruttori, CCNL Funzioni Locali).\nServe il diploma di scuola secondaria di secondo grado. Il concorso prevede una sola prova scritta, svolta al computer, con 33 quesiti a risposta multipla: quesiti situazionali, materie tecniche, inglese e informatica. La tassa di concorso è di 10 euro.",
-   "mansioni": "Le mansioni esigibili, nel rispetto della declaratoria di cui all’allegato A) del CCNL del personale  del comparto Funzioni Locali sottoscritto in data 16/11/2022, riguarderanno lo svolgimento di  attività istruttorie nel campo amministrativo, contabile, economico -finanziario e tributario,  caratterizzate da approfondite conoscenze delle procedure interne e da un grado di  autonomia nell'esecuzione delle…",
-   "titoliStudio": "Diploma di maturità scuola secondaria di secondo grado ad indirizzo classico o linguistico o scientifico o scienze umane o amministrazione finanza e marketing o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente riconosciuto dal MIUR.\nistituto tecnico commerciale \nLiceo classico \nLiceo linguistico \nLiceo scientifico",
-   "requisiti": "Diploma di maturità scuola secondaria di secondo grado ad indirizzo classico o linguistico o scientifico o scienze umane o amministrazione finanza e marketing o altro diploma di maturità equipollente rilasciato da un istituto statale o legalmente riconosciuto dal MIUR.",
-   "prove": "La prova scritta consisterà nella soluzione di n. 33 quesiti a risposta multipla entro un tempo massimo di 50 minuti di:\n• 7 (sette) quesiti situazionali\n• 20 (venti) quesiti a risposta multipla vertenti sulle materie di seguito indicate:\n✓ Ordinamento istituzionale, finanziario e contabile degli…",
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Profilo Educatore professionale, Area dei Funzionari e dell’Elevata Qualificazione",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/BANDO%20istruttore_Amministrativo_contabile_2026.firmato_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b75daa58ec864407aee0e80fd66dae02",
-   "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-amministrativo-contabile-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/2-posti-di-istruttore-amministrativo-contabile-presso-il-comune-di-catanzaro/"
+   "linkBando": "https://portale.inpa.gov.it/api/media/8fc4d80c-34bc-4b72-9b66-1b450ab6462a",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8cff29cfada541718657ee9450d20ea5",
+   "linkEnte": "",
+   "key": "inpa:8cff29cfada541718657ee9450d20ea5",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:a933a8db82124baa93bb32b05b9060de",
+   "inpaId": "a933a8db82124baa93bb32b05b9060de",
+   "fonti": [
+    "inPA"
    ],
-   "key": "inpa:b75daa58ec864407aee0e80fd66dae02",
-   "primaVista": "2026-11-16",
+   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 INCARICO DI SUPPORTO LOGISTICO E TERRITORIALE CON COMPETENZE NATURALISTICHE E CONOSCENZA DEL TERRITORIO DELLA CITTÀ METROPOLITANA DI REGGIO CALABRIA",
+   "ente": "Accademia di Belle Arti di Catanzaro",
+   "profilo": "Professionista esterno",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-15",
+   "contratto": "",
+   "descrizione": "l’Accademia di Belle Arti di Catanzaro intende procedere all’individuazione di n. 1 professionista esterno al quale conferire un incarico temporaneo di collaborazione professionale, mediante procedura comparativa per titoli ed esperienze professionali, per curriculum.",
+   "mansioni": "L'incarico consiste nello svolgimento di attività di supporto logistico e territoriale a favore dell'équipe impegnata nella realizzazione delle attività progettuali.\n· agevolare gli spostamenti dell'équipe di progetto nelle aree interessate dalle attività di sopralluogo, ripresa e documentazione;\n· agevolare, ove possibile, i contatti con soggetti, operatori, associazioni, realtà locali e interlocutori del…",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e22bcc62-0c49-4395-abc1-ae9420f89f3d",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a933a8db82124baa93bb32b05b9060de",
+   "linkEnte": "",
+   "key": "inpa:a933a8db82124baa93bb32b05b9060de",
+   "primaVista": "2026-12-16",
    "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
+    "Comuni capoluogo, Province e Città Metropolitana RC",
+    "AFAM – Accademia di Belle Arti di Catanzaro",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "calabria"
   },
   {
-   "id": "cp:comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026-0",
+   "id": "inpa:2fe796b07cfd490b927a59e87d949183",
+   "inpaId": "2fe796b07cfd490b927a59e87d949183",
    "fonti": [
-    "ConcorsiPubblici"
+    "inPA"
    ],
-   "titolo": "Comune di Rocca di Neto, 1 funzionario tecnico",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "funzionario tecnico",
+   "titolo": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
+   "ente": "Agenzia Nazionale per L'Amministrazione e La Destinazione Dei Beni Sequestrati e Confiscati alla Criminalita' Organizzata",
+   "profilo": "Assistente - Famiglia professionale “amministrativo – legale – gestionale\"",
    "sedi": [
-    "Crotone"
+    "Palermo",
+    "Lombardia",
+    "Campania",
+    "Lazio",
+    "Roma",
+    "Reggio Calabria",
+    "Napoli",
+    "Milano",
+    "Sicilia"
    ],
    "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-15",
-   "pubblicazione": "",
-   "descrizione": "avviso pubblico di selezione pubblica comparativa per il conferimen-to di un incarico a tempo determinato e full- time ex art. 110, comma 1 del d. lgs. 267/2000, per un posto di funzionario tecnico – area dei fun-zionari e dell’elevata qualificazione – servizio manutentivo",
-   "link": "https://www.concorsipubblici.com/comune-di-rocca-di-neto-concorso-funzionario-tecnico-crotone-2026-0",
-   "inpaId": "88413e80e14848859292ecf2054a6522",
-   "contratto": "tempo determinato",
-   "mansioni": "Igiene urbana: gestione dei servizi e delle attività di competenza comunale in materia  di igiene urbana.  d) Gli aspiranti inoltre devono essere in possesso di:",
-   "titoliStudio": "b) Abilitazione all’esercizio della professione di Ingegnere o Architetto e iscrizione almeno quinquennale al relativo ordine di appartenenza (l’iscrizione all’ordine non è richiesta nel caso in cui il partecipante abbia dovuto, per ragioni di ufficio, procedere alla cancellazione, stanti previsioni regolamentari e legislative che ne statuiscono la incompatibilità per via della professione esercitata);\narchitettura…",
-   "requisiti": "a) Possesso del diploma di laurea in Architettura o in Ingegneria Civile o in Ingegneria Edile o in Ingegneria per l’Ambiente e il Territorio, conseguiti ai sensi dell’ordinamento universitario previgente al D.M. 03.11.1999, n.509 e successive modificazioni ed integrazioni, ovvero il possesso delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/99 ovvero delle corrispondenti Lauree Magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, sulla base della tabella di equiparazione contenuta nel nuovo Decreto interministeriale 9 luglio…",
-   "prove": "Il colloquio verterà sulle seguenti materie: patrimonio pubblico e sua gestione e valorizzazione,opere pubbliche e manutenzioni, igiene urbano, appalti e contratti pubblici, ordinamento enti locali, legge sul procedimento amministrativo, competenze ed esperienze maturate, problem solving.",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Avviso%20di%20selezione%20pubblica%20incarico%20ex%20art.%20110%20Tecnico%20%281%29.pdf",
-   "key": "inpa:88413e80e14848859292ecf2054a6522",
-   "primaVista": "2026-12-02",
+   "posti": 7,
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
+   "mansioni": "",
+   "titoliStudio": "Trattandosi di professionalità per le quali è  richiesto un titolo di studio superiore alla scuola dell’obbligo, alla copertura dei posti  si provvede mediante concorso pubblico, ai sensi dell’articolo 35, comma 1, lettera a),  del decreto legislativo 30 marzo 2001, n. 165, nel rispetto delle disposizioni della legge\n313, ne danno notizia al momento della candidatura;  h) possesso del titolo di studio richiesto ,…",
+   "requisiti": "1, 3 e 18, comma 2, della legge n. 68/1999, mediante l'indizione di un concorso pubblico  unico, per esami, articolato in distinte graduatorie per profilo professionale, provincia di  destinazione e categoria di riserva, integralmente riservato ai soggetti in po ssesso dei  requisiti di cui alla medesima legge;\nIl concorso è finalizzato alla copertura delle quote d'obbligo di cui agli articoli 3 e 18,  comma 2, della legge 12 marzo 1999, n. 68, ed è pertanto integralmente riservato ai  soggetti in possesso dei relativi requisiti.\nIl candidato che sia contemporaneamente in possesso dei requisiti previsti per le  categorie di cui all’articolo…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/c3cf0ae3-ccf6-455b-8997-5d5ead3b36f5",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2fe796b07cfd490b927a59e87d949183",
+   "linkEnte": "https://www.benisequestraticonfiscati.it/",
+   "key": "inpa:2fe796b07cfd490b927a59e87d949183",
+   "primaVista": "2026-12-16",
    "entiMonitorati": [],
-   "categoria": "comuni"
+   "categoria": "altro"
   },
   {
    "id": "inpa:2593563cab584620ab8eed4355a50208",
@@ -1811,6 +1110,37 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
+   "inpaId": "2a30371ee6ac4947ab1e18dd970f2902",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Procedura di stabilizzazione (ai sensi dell’art. 3, comma 5, del D.L. 44/2023) a tempo indeterminato e parziale a 18 ore lavorative settimanali di n. 1 unità lavorativa Area “Operatori esperti” Profilo “Idraulico”",
+   "ente": "Comune di Casali del Manco",
+   "profilo": "Idraulico",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-24",
+   "pubblicazione": "2026-12-14",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 44/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato e parziale con il Comune di Casali del Manco, per l’assunzione a tempo indeterminato e parziale a 18 ore lavorative settimanali di n. 1 unità lavorativa appartenente all’area degli “Operatori esperti” con profilo professionale di “Idraulico”.",
+   "mansioni": " che il vincitore della selezione, una volta assunto, sarà tenuto a svolgere le mansioni proprie  del profilo professionale attribuito e dell’Area degli “Operatori esperti” (come specificate  nell’allegato A al CCNL 16 novembre 2022), nonché le eventuali mansioni definite sulla  base dei regolamenti dell’Ente, fatto salvo quanto previsto dall’art. 52 del D.Lgs. n.\n165/2001 in materia di attribuzione di mansioni…",
+   "titoliStudio": "",
+   "requisiti": "Indizione procedura di stabilizzazione, ai sensi  personale titolare di contratto di lavoro subordinato a di Casali del Manco e in possesso dei requisiti\nAVVISO  rocedura di stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 44/2023, riservata al  personale titolare di contratto di lavoro subordinato a tempo determinato e parziale e in possesso dei requisiti previsti nel presente avviso, per l\nnon continuativi, negli ultimi otto anni, presso l'amministrazione che procede all'assunzione, che sia  stato assunto a tempo determinato a seguito di procedure concorsuali conformi ai principi di cui  all'articolo 35 del decreto legislativo 30…",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/47e2c496-dafc-4e67-86c6-7090726ef055",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2a30371ee6ac4947ab1e18dd970f2902",
+   "linkEnte": "",
+   "key": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:e94a7bd6da614a19ae286ac976b2a9e6",
    "inpaId": "e94a7bd6da614a19ae286ac976b2a9e6",
    "fonti": [
@@ -2152,6 +1482,41 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:9e39af84f37c46cf945c9391217dd3a9",
+   "inpaId": "9e39af84f37c46cf945c9391217dd3a9",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "USR Calabria - Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune e di sostegno, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205 - D.D.G. n. 2939 del 09 ottobre 2025 – Pubblicazione integrale…",
+   "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per la Calabria",
+   "profilo": "Docente",
+   "sedi": [
+    "Calabria"
+   ],
+   "nazionale": false,
+   "posti": 64,
+   "scadenza": "2026-12-25",
+   "pubblicazione": "2026-12-14",
+   "contratto": "",
+   "descrizione": "Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune e di sostegno, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205 - D.D.G. n. 2939 del 09 ottobre 2025 – Pubblicazione integrale graduatoria di merito ed idonei 30% per la classe di concorso ADSS - Sostegno II grado per la regione Calabria",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "L’Amministrazione si riserva di effettuare idonei controlli sul possesso dei requisiti di ammissione alla  presente procedura concorsuale e, in caso di carenza degli stessi, di disporre la decadenza dai benefici  eventualmente conseguiti nonch é di operare successive rettifiche anche in base a eventuali  sopravvenienze, anche giudiziali.",
+   "prove": "Per corso e concorso",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/14e3fe51-a646-4ee2-a94d-84cfdcf98a6c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e39af84f37c46cf945c9391217dd3a9",
+   "linkEnte": "",
+   "key": "inpa:9e39af84f37c46cf945c9391217dd3a9",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [
+    "Regione Calabria – Bandi e avvisi",
+    "Ministero dell'Istruzione e del Merito",
+    "Ufficio Scolastico Regionale Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
    "id": "inpa:33a24167c39f427fa81502d663d274be",
    "inpaId": "33a24167c39f427fa81502d663d274be",
    "fonti": [
@@ -2251,6 +1616,39 @@
    "primaVista": "2026-11-26",
    "entiMonitorati": [],
    "categoria": "comuni"
+  },
+  {
+   "id": "inpa:7d782298457641349f16e5a3c8b231ab",
+   "inpaId": "7d782298457641349f16e5a3c8b231ab",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "SELEZIONE PUBBLICA RISERVATA AL PERSONALE INTERNO PER CONFERIMENTO INCARICO EX ARTICOLO 110, COMMA 1, TUEL PER IL CONFERIMENTO DI N. 1 INCARICO A TEMPO PIENO E DETERMINATO DI DIRIGENTE TECNICO",
+   "ente": "Provincia di Cosenza",
+   "profilo": "Dirigente",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-27",
+   "pubblicazione": "2026-12-14",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "La Provincia di Cosenza indice una selezione pubblica comparativa riservata al personale interno, ai sensi dell'articolo 110, Comma 1, del decreto legislativo 18 agosto 2000, n.267, finalizzata al conferimento di un incarico a tempo pieno e determinato di Dirigente Tecnico nell'Area della Dirigenza delle Funzioni Locali.",
+   "mansioni": "Tecnica dell'Ente e che la stessa si svolgerà secon do le modalità e i criteri indicati nell'avviso  approvato con il presente provvedimento.",
+   "titoliStudio": "",
+   "requisiti": "l'avviso pubblico allegato alla presente determinaz ione disciplina i requisiti di  partecipazione, le modalità di presentazione delle candidature, i criteri di valutazione dei curricula e  le modalità di individuazione del soggetto cui conferire l'incarico;\nDI DARE ATTO che la procedura selettiva è finalizzata all'indiv iduazione di una  professionalità in possesso dei requisiti e delle c ompetenze richieste per la direzione dell'Area",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/9dc7e564-925c-4060-9655-8f7410cca0fd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d782298457641349f16e5a3c8b231ab",
+   "linkEnte": "https://www.provincia.cs.it/portale/",
+   "key": "inpa:7d782298457641349f16e5a3c8b231ab",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
   },
   {
    "id": "inpa:1d42ac37e1e44cfab67304cb1a9742c7",
@@ -2357,6 +1755,37 @@
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:512f266fbd464dd5837c83fa418d970c",
+   "inpaId": "512f266fbd464dd5837c83fa418d970c",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO PER L’ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER LA NOMINA DELL’ORGANISMO INDIPENDENTE DI VALUTAZIONE (O.I.V.), IN FORMA MONOCRATICA, PRESSO IL COMUNE DI BRUZZANO ZEFFIRIO",
+   "ente": "Comune di Bruzzano Zeffirio",
+   "profilo": "OIV MONOCRATICO",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-28",
+   "pubblicazione": "2026-12-14",
+   "contratto": "",
+   "descrizione": "L'incarico ha durata triennale, con decorrenza dalla data indicata del provvedimento di nomina del conferimento dell'incarico.",
+   "mansioni": "I dati acquisiti attraverso il Portale sono trattati secondo l’informativa di cui all’articolo 11 e secondo  l’informativa privacy del Portale inPA; la partecipazione alla procedura non è subordinata alla prestazione di un  consenso al trattamento, essendo il trattamento necessario per l’esecuzione di compiti di interesse pubblico e  per l’adempimento di obblighi di legge.\nLa base giuridica del trattamento è…",
+   "titoliStudio": "",
+   "requisiti": "14-bis in materia di Organismo indipendente di valutazione, Elenco nazionale, durata e requisiti dei  componenti;\nRequisiti per la partecipazione\nessere iscritto da almeno sei mesi nell'Elenco nazionale dei componenti degli OIV, con iscrizione efficace e  non sospesa, ed essere collocato nella fascia professionale 1- 2 o 3 ai sensi dell'art. 7, comma 6, lett. b), del D.M.\npossedere e mantenere i requisiti generali e di integrità di cui all’art. 2, comma 1, lettere a) e c), del D.M. 6  agosto 2020 e successive modificazioni, nonché i requisiti di competenza ed esperienza che hanno determinato  l’iscrizione e il collocamento nella fascia…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/3a5a4651-45fe-4c5e-b7e9-70e258c7f28c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=512f266fbd464dd5837c83fa418d970c",
+   "linkEnte": "",
+   "key": "inpa:512f266fbd464dd5837c83fa418d970c",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:993d1cdae9c2449da8a797c1164fe734",
@@ -2567,6 +1996,41 @@
    "primaVista": "2026-11-25",
    "entiMonitorati": [],
    "categoria": "altro"
+  },
+  {
+   "id": "inpa:a6413ab59b094f02b1530441e6b9055e",
+   "inpaId": "a6413ab59b094f02b1530441e6b9055e",
+   "fonti": [
+    "Concorsando",
+    "inPA"
+   ],
+   "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ - profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile,…",
+   "ente": "Comune di Briatico",
+   "profilo": "Funzionario Amministrativo - Area Funzionari ed Elevate Qualificazioni",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-12-14",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nServe una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione. È prevista una sola prova scritta, con temi o quesiti a risposta sintetica.",
+   "mansioni": "le norme previste dal Regolamento sull’Ordinamento degli Uffici e dei Servizi del Comune di Briatico,  per quanto attiene le funzioni e i compiti gestionali;",
+   "titoliStudio": "Serve una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione.",
+   "requisiti": "Concorso pubblico, per titoli ed esami, per n. 1 Funzionario Amministrativo, a tempo pieno ed indeterminato, con valorizzazione dell'esperienza professionale maturata presso l'Ente che emana il bando, ai sensi dell'art. 35, comma 3-bis, lett. b) del decreto legislativo n. 165/2001.",
+   "prove": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nÈ prevista una sola prova scritta, con…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2b4fe99d-2eeb-4702-87aa-11b77d62e61a",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-amministrativo-presso-il-comune-di-briatico/"
+   ],
+   "key": "inpa:a6413ab59b094f02b1530441e6b9055e",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
@@ -3472,6 +2936,187 @@
    "primaVista": "2026-12-11",
    "entiMonitorati": [],
    "categoria": "comuni"
+  },
+  {
+   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-3",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
+   "ente": "Università «Magna Graecia» di Catanzaro",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-11",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 06/MEDS-07 - Malattie dell'apparato cardiovascolare e malattie dell'apparato respiratorio. (GU n.95 del 11-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-3",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "Indicazione dell’attività didattica, di didattica integrativa e di servizio agli studenti: Il/la  candidato/a sarà chiamato/a a svolgere attività didattica, didattica integrativa e di servizio agli studenti  negli insegnamenti e nei moduli propri del settore scientifico - disciplinare MEDS-07/B - Malattie  dell’apparato cardiovascolare , nell’ambito dei corsi di studio e delle scuole di specializzazione  attivati…",
+   "titoliStudio": "diploma di specializzazione medica in Malattie dell’apparato cardiovascolare\nDottorato di ricerca",
+   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• titolo di Dottore di Ricerca o titolo equivalente coerente con il S.S.D. MEDS-07/B - Malattie dell’apparato cardiovascolare \n• diploma di specializzazione medica in Malattie dell’apparato cardiovascolare \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato…",
+   "prove": "Discussione pubblica.",
+   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1764-2026 dalle ore 00:00 del 11.12.2026 alle ore 23:59 del 11.01.2027.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-2.pdf",
+   "key": "t:universita magna graecia di catanzaro|2027-01-11|",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [
+    "Università Magna Graecia di Catanzaro"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "cp:universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-0",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
+   "ente": "Università di Catanzaro «Magna Græcia»",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-11",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 03/CHEM-03 - Chimica generale e inorganica. (GU n.95 del 11-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-0",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "Indicazione dell’attività didattica, di didattica integrativa e di servizio agli studenti : il/la  candidato/a sarà chiamato/a a svolgere le attività didattiche, didattiche integrative e di servizio agli  studenti relative all’ S.S.D. MEDS -11/A Psichiatria presso i Corsi di Laurea Magi strale e a Ciclo  unico, i Corsi di Laurea Triennale e Magistrale afferenti alla Scuola di Medicina e Chirurgia, presso…",
+   "titoliStudio": "titolo di Dottore di Ricerca coerente con il S.S.D. MEDS-11/A o titolo di Diploma di Specializzazione Medica coerente con il S.S.D. MEDS-11/A\nDottorato di ricerca",
+   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• titolo di Dottore di Ricerca coerente con il S.S.D. MEDS-11/A o titolo di Diploma di Specializzazione Medica coerente con il S.S.D. MEDS-11/A \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, NON stipulato nell’ambito di un progetto integralmente finanziato con risorse a…",
+   "prove": "Discussione pubblica.",
+   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1765-2026/domande dalle ore 00:00 del 11.12.2026 alle ore 23:59 del 11.01.2027.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando-open-27.pdf",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027",
+    "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-1"
+   ],
+   "key": "t:universita di catanzaro magna grcia|2027-01-11|",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:04654b17f50a420da13e8f37186f517e",
+   "inpaId": "04654b17f50a420da13e8f37186f517e",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia Esercito 2027",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 170,
+   "scadenza": "2027-01-12",
+   "pubblicazione": "2026-12-14",
+   "contratto": "",
+   "descrizione": "Concorso, per esami, per l’ammissione di 170 (centosettanta) Allievi al primo anno del 209° corso dell’Accademia Militare.",
+   "mansioni": "Sul portale del reclutamento (da ora portale i nPA), raggiungibile all ’indirizzo www.inpa.gov.it,  saranno pubblicati il presente bando di con corso, i termini per la presentazione delle domande, il  reindirizzamento al portale dei concorsi on -line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel p ortale i nPA, inoltre, potranno anche essere inserite ulteriori  informazioni…",
+   "titoliStudio": "I pre detti vin citori non potranno far valere gli esami universitari  sostenuti prima dell’ammissione ai corsi d’Accademia ai fini del co nseguimento dell a  laurea/laurea magistrale prevista al termine del ciclo formativo.\n6 -  c. aver conseguito o essere in grado di conseguire al termine dell’anno scolastico 2026-2027 un  diploma di ist ruzione s econdaria di secondo grado, previsto per l’ammissione ai corsi …",
+   "requisiti": "I vincitori del concorso di cui al precedente comma 1 s aranno am messi quali A llievi alla  frequenza dei corsi con riserva di accertamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmente pre vista  dalla normativa vigente .\nRequisiti di partecipazione\nAl concorso possono partecipare i giovani in possesso dei seguenti requisiti:  a. essere cittadini italiani;  b. avere compiuto il dici assettesimo anno di età e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di presentazione delle domande.\n6 -  c.…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/b42e8e03-982e-4bf0-b504-fb1255939080",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=04654b17f50a420da13e8f37186f517e",
+   "linkEnte": "https://concorsi.difesa.it",
+   "key": "inpa:04654b17f50a420da13e8f37186f517e",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [
+    "Esercito Italiano"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:9fae75b23d07472e96ee7058d94ef895",
+   "inpaId": "9fae75b23d07472e96ee7058d94ef895",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Ministero dell'Interno - Dipartimento dei Vigili del fuoco del soccorso pubblico e della difesa civile - Concorso pubblico, per esami, a 15 posti nella qualifica di ispettore antincendi del Corpo nazionale dei vigili del fuoco.",
+   "ente": "Ministero dell'Interno - Dipartimento dei Vigili del Fuoco - DCAFFGEN Area I - Concorsi d'accesso",
+   "profilo": "Ispettore antincendi del Corpo Nazionale dei Vigili del fuoco",
+   "sedi": [
+    "Emilia Romagna",
+    "Liguria",
+    "Veneto",
+    "Lombardia",
+    "Lazio",
+    "Marche",
+    "Molise",
+    "Puglia",
+    "Piemonte",
+    "Basilicata",
+    "Sicilia",
+    "Campania",
+    "Umbria",
+    "Abruzzo",
+    "Toscana",
+    "Sardegna",
+    "Friuli Venezia Giulia"
+   ],
+   "nazionale": false,
+   "posti": 15,
+   "scadenza": "2027-01-13",
+   "pubblicazione": "2026-12-14",
+   "contratto": "",
+   "descrizione": "Concorso pubblico, per esami, a 15 posti nella qualifica di ispettore antincendi del Corpo nazionale dei vigili del fuoco.\nLa domanda di partecipazione al concorso deve essere compilata utilizzando la procedura informatica disponibile all’indirizzo https://concorsionline.vigilfuoco.it , seguendo le istruzioni ivi specificate, dal 15 dicembre 2026 e fino al 13 gennaio 2027.",
+   "mansioni": "",
+   "titoliStudio": "f) abilitazione professionale attinente ai titoli di studio di cui alla lettera e);  g) possesso delle qualità morali e di condotta di cui agli articoli 26 della legge 1° febbraio\nd) il possesso del titolo di studio previsto dall’articolo 2, lettera e), del presente bando per  l’ammissione al concorso, precisando la denominazione della classe di laurea,  l’Università e la data di conseguimento.\nNel caso in cui il…",
+   "requisiti": "“Regolamento recante requisiti d’idoneità fisica, psichica e attitudinale per l'ammissione ai concorsi  pubblici e alle procedure selettive di accesso ai ruoli del personale del Corpo nazionale dei vigili del  fuoco”;\na) un sesto dei posti messi a concorso, per tutto il personale che espleta funzioni operative in  possesso dei requisiti di cui all'articolo 2, ad esclusione dei limiti di età;\nb) il 10 per cento dei posti messi a concorso, per il personale volontario del Corpo nazionale  che, alla data di scadenza del termine stabilito nel bando di concorso per la presentazione  della domanda di partecipazione, sia iscritto negli appositi…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/5f77a065-be4e-4d9d-8fd9-1daf0abec226",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9fae75b23d07472e96ee7058d94ef895",
+   "linkEnte": "https://www.vigilfuoco.it/",
+   "key": "inpa:9fae75b23d07472e96ee7058d94ef895",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [
+    "Vigili del Fuoco"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
+   "inpaId": "8551128368ce49e1bc8ac702fa166a74",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA AI SENSI DELL’ART. 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165 PER LA COPERTURA, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DI UN (1) POSTO DI DIRIGENTE DI SECONDA FASCIA - AREA FUNZIONI CENTRALI - DA INQUADRARE NEI RUOLI DEL DIPARTIMENTO PER LA GIUSTIZIA…",
+   "ente": "Ministero della Giustizia - Dipartimento per la Giustizia Minorile e di Comunita'",
+   "profilo": "Dirigente di seconda fascia - Area funzioni centrali da inquadrare nei ruoli del DGMC",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 1,
+   "scadenza": "2027-01-31",
+   "pubblicazione": "2026-12-14",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "AVVISO DI MOBILITÀ VOLONTARIA AI SENSI DELL’ART. 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165 PER LA COPERTURA, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DI UN (1) POSTO DI DIRIGENTE DI SECONDA FASCIA - AREA FUNZIONI CENTRALI - DA INQUADRARE NEI RUOLI DEL DIPARTIMENTO PER LA GIUSTIZIA MINORILE E DI COMUNITÀ",
+   "mansioni": "",
+   "titoliStudio": "Titoli di studio: diploma di laurea vecchio ordinamento o laurea specialistica o laurea  magistrale (LS o LM) nuovo ordinamento;",
+   "requisiti": "Per l’ammissione alla procedura è richiesto, alla data di scadenza del termine per la  presentazione della domanda, il possesso dei seguenti requisiti:\nI dirigenti interessati possono presentare domanda unicamente tramite la suddetta  piattaforma, previa iscrizione online obbligatoria al portale stesso, auten ticandosi con  strumenti di identità digitale (SPID, CNS, CIE, …) e compilando il format di candidatura.\n2000, n. 445, consapevoli delle sanzioni penali previste ai sensi dell’art. 76 del  medesimo D.P.R. nelle ipotesi di falsità in atti e dichiarazioni me ndaci, il possesso dei  requisiti di cui all’art. 2 e delle competenze di cui…",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/58ca48b4-45cb-434c-a3b3-09136d14607e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8551128368ce49e1bc8ac702fa166a74",
+   "linkEnte": "www.giustizia.it",
+   "key": "inpa:8551128368ce49e1bc8ac702fa166a74",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [
+    "Ministero della Giustizia"
+   ],
+   "categoria": "aziende"
   },
   {
    "id": "inpa:57411ee993a54405a13a7ac451447256",
