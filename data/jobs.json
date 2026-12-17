@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-16T16:09+00:00",
+ "aggiornato": "2026-12-17T11:47+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 85
+   "bandi": 87
   },
   "ConcorsiPubblici": {
    "ok": true,
@@ -11,514 +11,139 @@
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 11
+   "bandi": 13
   }
  },
  "totale": 96,
- "nuoviOggi": 12,
+ "nuoviOggi": 4,
  "bandi": [
   {
-   "id": "inpa:7e7816eea7de4cbe9771b26cf336962a",
-   "inpaId": "7e7816eea7de4cbe9771b26cf336962a",
+   "id": "inpa:a83d08d1ad514e2d9dc81c0516866300",
+   "inpaId": "a83d08d1ad514e2d9dc81c0516866300",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI INCARICHI DI LAVORO AUTONOMO RIVOLTI A MEDICI SPECIALIZZANDI DA DESTINARE ALL’UOC PRONTO SOCCORSO E MEDICINA D’URGENZA DELL’AZIENDA OSPEDALIERA DI COSENZA.",
-   "ente": "Azienda Ospedaliera di Cosenza",
-   "profilo": "Medico",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024",
+   "ente": "Comune di Benestare",
+   "profilo": "ISTRUTTORE AMMINISTRATIVO CONTABILE",
    "sedi": [
-    "Cosenza"
+    "Reggio Calabria"
    ],
    "nazionale": false,
-   "posti": 20,
-   "scadenza": "2026-12-22",
-   "pubblicazione": "2026-12-15",
-   "contratto": "",
-   "descrizione": "ATTIVITÀ E MODALITÀ DI SVOLGIMENTO\nL’attività oggetto dell’incarico sarà svolta:\n• \n- per un massimo di 8 ore settimanali;\n• \n- in turni organizzati dalla Direzione Medica di Presidio, in raccordo con la Direzione della Struttura\ninteressata;\n• \n- nel rispetto della normativa vigente e della compatibilità con il percorso di formazione specialistica.\nL’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.\nTRATTAMENTO ECONOMICO\nPer l’attività svolta è corrisposto un compenso orario pari a euro 40,00 (quaranta/00) lordi,…",
-   "mansioni": "L’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.",
-   "titoliStudio": "Laurea in Medicina e Chirurgia.\nSe conseguito all’estero, il titolo di studio deve essere riconosciuto\nequiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;",
-   "requisiti": "Possono partecipare alla procedura i candidati in possesso dei seguenti requisiti:\n• \n- Laurea in Medicina e Chirurgia. Se conseguito all’estero, il titolo di studio deve essere riconosciuto\nequiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;\n• \n- Abilitazione all’esercizio della professione di Medico Chirurgo;\n• \n- iscrizione all’Albo dell’Ordine Professionale dei Medici Chirurghi, da possedere al momento\ndell’inizio attività. L’iscrizione al corrispondente Albo professionale di uno dei paesi dell’Unione Europea consente la partecipazione all’avviso,…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/b2590bef-1320-449d-beb3-aa4ebe2bfcc7",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7e7816eea7de4cbe9771b26cf336962a",
-   "linkEnte": "",
-   "key": "inpa:7e7816eea7de4cbe9771b26cf336962a",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [
-    "Azienda Ospedaliera di Cosenza"
-   ],
-   "categoria": "sanita"
+   "posti": 1,
+   "scadenza": "2026-12-27",
+   "pubblicazione": "2026-12-17",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024 DA DESTINARE ALL'AREA AMMINISTRATIVA FINANZIARIA - UFFICIO TRIBUTI",
+   "mansioni": "CCNL 2022-2024 – da adibire ad attività/mansioni previste nella categoria di  appartenenza, in ottemperanza al vigente piano dei fabbisogni del personale;\n2022-2024 – da adibire ad attività/mansioni previste nella categoria di appartenenza",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e74e99d5-60a2-4f24-9207-079f935513c8",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a83d08d1ad514e2d9dc81c0516866300",
+   "linkEnte": "https://www.comune.benestare.rc.it/",
+   "key": "inpa:a83d08d1ad514e2d9dc81c0516866300",
+   "primaVista": "2026-12-17",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
-   "id": "inpa:28506692fb824f88820f547c7e55f32e",
-   "inpaId": "28506692fb824f88820f547c7e55f32e",
+   "id": "inpa:e79b2f24d4b24118b97a4b199cd9385c",
+   "inpaId": "e79b2f24d4b24118b97a4b199cd9385c",
    "fonti": [
-    "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "Concorso pubblico PROCEDURA ANNULLATA",
-   "ente": "Comune di Platania",
-   "profilo": "ISTRUTTORE AMMINISTRATIVO",
+   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA PER IL PASSAGGIO TRA AMMINISTRAZIONI DIVERSE, AI SENSI DELL’ART. 30 DEL D.LGS.VO N.165/2001 E S.M.I. PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTO CON PROFILO PROFESSIONALE DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI – EX CAT. C -",
+   "ente": "Comune di Tropea",
+   "profilo": "Istruttore tecnico- Area degli Istruttori",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-17",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "La selezione è riservata ai dipendenti a tempo indeterminato di altre Pubbliche Amministrazioni, inquadrati nella medesima area e con profilo professionale di Istruttore Tecnico, in possesso del diploma di Geometra/CAT o di titolo di studio assorbente.\nLa procedura prevede la valutazione del curriculum professionale (massimo 20 punti) e un colloquio sulle principali materie tecniche, amministrative, urbanistiche ed edilizie, nonché sulla normativa relativa agli enti locali e ai contratti pubblici (massimo 30 punti). Il punteggio minimo per superare il colloquio è di 21/30.",
+   "mansioni": "Mansioni svolte dal richiedente nella stessa categoria ed in profilo professionale uguale o  equivalente, in settori/servizi analoghi per competenza a quello nel quale è situato il posto da  ricoprire (n. massimo di anni da valutare 6): punti 0,1 per ogni mese o frazione di mese superiore  a giorni 15;",
+   "titoliStudio": "La selezione è riservata ai dipendenti a tempo indeterminato di altre Pubbliche Amministrazioni, inquadrati nella medesima area e con profilo professionale di Istruttore Tecnico, in possesso del diploma di Geometra/CAT o di titolo di studio assorbente.",
+   "requisiti": "Requisiti di ammissione alla selezione.\nAlla presente procedura di mobilità possono partecipare tutti coloro che, alla data di scadenza del  presente avviso, sono in possesso dei seguenti requisiti:\nnon aver riportato sanzioni disciplinari negli ultimi due anni precedenti la data di scadenza  del presente avviso e non avere in corso procedimenti disciplinari;\nnon aver riportato condanne penali e non avere procedimenti penali in corso che impediscano  la prosecuzione del rapporto di impiego con la Pubblica Amministrazione;\nLa mancanza di uno dei requisiti richiesti comporterà l'automatica esclusione dalla selezione.",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/96c3ba9b-e1d1-4075-82e3-039cadd6ac0e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e79b2f24d4b24118b97a4b199cd9385c",
+   "linkEnte": "http://servizi.comune.tropea.vv.it/ServiziOnLine/AlboPretorio/AlboPretorio?anno=2026&numero=2499",
+   "key": "inpa:e79b2f24d4b24118b97a4b199cd9385c",
+   "primaVista": "2026-12-17",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:bb0bc24f9acf412d87f12f31408536e0",
+   "inpaId": "bb0bc24f9acf412d87f12f31408536e0",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA EX ART. 110, COMMA 1, DEL D.LGS. N. 267/2000",
+   "ente": "Comune di San Pietro Apostolo",
+   "profilo": "Funzionario Amministrativo – Area dei Funzionari e dell'Elevata Qualificazione (ex Cat. D)",
    "sedi": [
     "Catanzaro"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Concorso pubblico per soli esami per la copertura di n. 1 posto di Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale (18 ore settimanali, pari al 50%), da assegnare ai servizi amministrativi.\navviso di annullamento in autotutela e nuova indizione della procedura concorsuale",
-   "mansioni": "",
-   "titoliStudio": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.\nPer qualsiasi diploma",
-   "requisiti": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.",
-   "prove": "Il programma d’esame verterà sui seguenti argomenti:\n– Nozioni di diritto costituzionale e di diritto amministrativo, con riferimento al ruolo e alle funzioni degli enti locali;\n– Elementi di ordinamento degli enti locali (D.Lgs. n. 267/2000);\n– Elementi di diritto amministrativo, con particolare…",
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-16",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Selezione pubblica comparativa per il conferimento di un incarico a tempo determinato e parziale (18 ore settimanali – 50%) di n. 1 Funzionario Amministrativo – Area dei Funzionari e dell'Elevata Qualificazione (ex Cat. D), con funzioni di Responsabile dell'Area Amministrativa, ai sensi dell'art. 110, comma 1, del D.Lgs. n. 267/2000 (TUEL), con scadenza al 30/06/2027 e comunque non oltre il mandato elettivo del Sindaco in carica.",
+   "mansioni": "All'atto della candidatura l'interessat o compila il proprio curriculum vitae sul Portale inPA con valore di  dichiarazione sostitutiva ai sensi degli artt. 46 e 47 del D.P.R. n. 445/2000, descrivendo dettagliatamente i  titoli di studio, le esperienze lavorative/professionali svolte (con indicazione esatta di periodi, enti/datori di  lavoro, qualifiche e mansioni) e le eventuali competenze specialistiche.",
+   "titoliStudio": "Titolo di studio: Diploma di Laurea (DL) del vecchio ordinamento, oppure Laurea Specialistica  (LS) o Laurea Magistrale (LM), oppure Laurea Triennale (L) ad indirizzo Giuridico, Economico o",
+   "requisiti": "Possono partecipare alla selezione coloro che, alla data di scadenza del termine per la presentazione delle  domande, possiedano i seguenti requisiti generali e specifici:\nRequisiti generali:\netà non inferiore agli anni 18 e non superiore al limite previsto per il collocamento a riposo d'ufficio;\ngodimento dei diritti civili e politici e iscrizione nelle liste elettorali;\nidoneità fisica all'impiego e alle mansioni proprie del profilo;",
+   "prove": "Per colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/comunicazione%20annullamento%20procedura%20istruttore.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28506692fb824f88820f547c7e55f32e",
+   "linkBando": "https://portale.inpa.gov.it/api/media/92ac6307-df5c-46b7-9870-194312d812a4",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bb0bc24f9acf412d87f12f31408536e0",
    "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026"
-   ],
-   "key": "inpa:28506692fb824f88820f547c7e55f32e",
-   "primaVista": "2026-12-16",
+   "key": "inpa:bb0bc24f9acf412d87f12f31408536e0",
+   "primaVista": "2026-12-17",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:8cff29cfada541718657ee9450d20ea5",
-   "inpaId": "8cff29cfada541718657ee9450d20ea5",
+   "id": "inpa:4404cdb00e2643969c3f4c6d743a477e",
+   "inpaId": "4404cdb00e2643969c3f4c6d743a477e",
    "fonti": [
-    "ConcorsiPubblici",
+    "Concorsando",
     "inPA"
    ],
-   "titolo": "Indizione del concorso pubblico, ... PROCEDURA ANNULLATA",
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI per la copertura di n. 1 posto di Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale al 50% (18 ore settimanali), da assegnare ai Servizi amministrativi",
    "ente": "Comune di Platania",
-   "profilo": "Educatore Professionale",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Indizione del concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore professionale, Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e parziale al 50% (18 ore settimanali).",
-   "mansioni": "",
-   "titoliStudio": "Scienze dell’educazione \nScienze della formazione",
-   "requisiti": "con il medesimo atto è stato approvato il relativo bando, nel quale devono essere disciplinati in modo completo  e coerente i requisiti di partecipazione, le modalità di presentazione della domanda, le riserve, le preferenze, le  prove, il calendario, le misure di sostegno per i candidati con disabilità o DSA, il trattamento dei dati personali e  ogni altro elemento richiesto dalla disciplina vigente;",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/det_00226_16-12-2026%20inpa.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8cff29cfada541718657ee9450d20ea5",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-platania-concorso-educatore-professionale-catanzaro-2026"
-   ],
-   "key": "inpa:8cff29cfada541718657ee9450d20ea5",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:82d0889e2cbb46b7a3db4d7993447c48",
-   "inpaId": "82d0889e2cbb46b7a3db4d7993447c48",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "avviso di procedura comparativa per la progressione straordinaria tra aree per la copertura di n. 1 posto area dei Funzionari EQ (ex cat. D ) - Profilo Funzionario di Polizia Locale — mediante progressione verticale straordinaria.",
-   "ente": "Comune di Gizzeria",
-   "profilo": "Profilo Funzionario di Polizia Locale",
+   "profilo": "ISTRUTTORE AMMINISTRATIVO",
    "sedi": [
     "Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-12-16",
-   "contratto": "tempo indeterminato",
-   "descrizione": "Procedura comparativa per la progressione straordinaria tra le aree , ai sensi dell'art. 52, comma l-bis ultimo periodo del D.lgs n. 165/2001 e ss.mm.ii (come modificato dal D.L. 80/2021, convertito con legge 113/2021) e dell'art. 13 del CCNL Funzioni Locali del 16/11/2022 e dell’ Art. 12 del CCNL FL del 23.02.2026 riservata al personale in servizio presso il Comune di GIZZERIA, istruttore, per la copertura di n. 1 posto a tempo indeterminato, 36 ore settimanali, da inquadrare area dei Funzionari EQ (ex cat. D ) - Profilo Funzionario di Polizia Locale — mediante progressione verticale…",
-   "mansioni": "Alla domanda di partecipazi one dovranno essere allegati, copia di un documento di  riconoscimento in corso di validità e curriculu m vitae e professional e, che evidenzi la  posizione di lavoro e le mansioni svolte, le esperienze professionali acquisite ed i  percorsi formativi svolti.\n dettagliato curriculum formativo e professionale che evidenzi la posizione di lavoro  e le mansioni di Istruttore Amministrativo…",
-   "titoliStudio": " essere in possesso del titolo di studio per la partecipazione alla procedura di cui al  presente avviso indicati alla Tabella C di cui al CCNL del personale del comparto  funzioni locali — periodo 2019-2021, siglat o il 16 novembre 2022 e precisamente:  a) laurea ( triennale o magistrale) con almeno 5 anni di esperienza maturata ne//’area  degli Istruttori e/o nella corrispondent e categoria del precedente…",
-   "requisiti": "Per l'ammissione alla procedura è rich iesto il possesso dei seguenti requisiti  alla data di scadenza del termine stabilito nel presente avviso di selezione comparativa:\n essere in possesso del titolo di studio per la partecipazione alla procedura di cui al  presente avviso indicati alla Tabella C di cui al CCNL del personale del comparto  funzioni locali — periodo 2019-2021, siglat o il 16 novembre 2022 e precisamente:  a) laurea ( triennale o magistrale) con almeno 5 anni di esperienza maturata ne//’area  degli Istruttori e/o nella corrispondent e categoria del precedente sistema di  classificazione”\nOPPURE  b) diploma di scuola…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/0ba9f3c5-1685-47d8-9586-d9666cc5c27c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=82d0889e2cbb46b7a3db4d7993447c48",
-   "linkEnte": "",
-   "key": "inpa:82d0889e2cbb46b7a3db4d7993447c48",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:a933a8db82124baa93bb32b05b9060de",
-   "inpaId": "a933a8db82124baa93bb32b05b9060de",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 INCARICO DI SUPPORTO LOGISTICO E TERRITORIALE CON COMPETENZE NATURALISTICHE E CONOSCENZA DEL TERRITORIO DELLA CITTÀ METROPOLITANA DI REGGIO CALABRIA",
-   "ente": "Accademia di Belle Arti di Catanzaro",
-   "profilo": "Professionista esterno",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-15",
-   "contratto": "",
-   "descrizione": "l’Accademia di Belle Arti di Catanzaro intende procedere all’individuazione di n. 1 professionista esterno al quale conferire un incarico temporaneo di collaborazione professionale, mediante procedura comparativa per titoli ed esperienze professionali, per curriculum.",
-   "mansioni": "L'incarico consiste nello svolgimento di attività di supporto logistico e territoriale a favore dell'équipe impegnata nella realizzazione delle attività progettuali.\n· agevolare gli spostamenti dell'équipe di progetto nelle aree interessate dalle attività di sopralluogo, ripresa e documentazione;\n· agevolare, ove possibile, i contatti con soggetti, operatori, associazioni, realtà locali e interlocutori del…",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e22bcc62-0c49-4395-abc1-ae9420f89f3d",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a933a8db82124baa93bb32b05b9060de",
-   "linkEnte": "",
-   "key": "inpa:a933a8db82124baa93bb32b05b9060de",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC",
-    "AFAM – Accademia di Belle Arti di Catanzaro",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:44aba9041e544444a59d4a51a902466f",
-   "inpaId": "44aba9041e544444a59d4a51a902466f",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
-   "ente": "Comune di Oriolo",
-   "profilo": "collaboratore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
-   "mansioni": "",
-   "titoliStudio": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nPer qualsiasi laurea",
-   "requisiti": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nConoscenza dell'uso degli strumenti e delle applicazioni informatiche più diffuse di Windows, Office, Posta elettronica, Internet, ecc.",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20STAFF_001.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=44aba9041e544444a59d4a51a902466f",
-   "linkEnte": "https://www.comune.oriolo.cs.it/Default.aspx",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-oriolo-concorso-collaboratore-cosenza-2026"
-   ],
-   "key": "inpa:44aba9041e544444a59d4a51a902466f",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:659dd20510744eb1803d28c9829d5094",
-   "inpaId": "659dd20510744eb1803d28c9829d5094",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 CAMERAMAN NELL’AMBITO DEL PROGETTO CULTURE MED HUB #1",
-   "ente": "Accademia di Belle Arti di Catanzaro",
-   "profilo": "Professionista esterno",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-16",
-   "contratto": "",
-   "descrizione": "L’incarico consiste nello svolgimento di attività professionali di ripresa e documentazione audiovisiva, in qualità di cameraman (operatore di ripresa audiovisiva), a supporto dell’équipe artistica e di produzione nell’ambito del progetto “CULTURE MED HUB #1 – Mediterraneo, radici di resistenza” – CUP C69I26001730001.",
-   "mansioni": "",
-   "titoliStudio": "5) di essere in possesso del seguente titolo di studio _______________________________________________ rilasciato da ______________________________________________ in data ____________________________ (qualora il titolo di studio sia stato conseguito all’estero, si dovrà specificare che lo stesso è stato già riconosciuto equipollente al titolo italiano richiesto, l’autorità italiana che ha attestato tale…",
-   "requisiti": "I requisiti dovranno essere posseduti alla data di scadenza del termine per la presentazione delle candidature e mantenuti per tutta la durata dell’incarico.\nL’accertamento della mancanza di uno dei requisiti obbligatori comporterà l’esclusione dalla selezione ovvero, se successivo, la decadenza dall’incarico.\n4) di non aver riportato condanne penali e di non avere procedimenti penali pendenti;\n8) di avere adeguata conoscenza della lingua italiana (tale dichiarazione deve essere sottoscritta unicamente dai cittadini di uno degli Stati membri dell’Unione Europea);",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/7a7c6efd-ddc8-42d7-bd1c-f88ae63df525",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=659dd20510744eb1803d28c9829d5094",
-   "linkEnte": "",
-   "key": "inpa:659dd20510744eb1803d28c9829d5094",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Catanzaro",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:e02b798df64a47bc88aa9762658c98d7",
-   "inpaId": "e02b798df64a47bc88aa9762658c98d7",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI SELEZIONE COMPARATIVA INTERNA PER PROGRESSIONE VERTICALE TRA LE AREE IN DEROGA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO (36 ORE SETTIMANALI) NELL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – PROFILO PROFESSIONALE “FUNZIONARIO AMMINISTRATIVO-TRIBUTI”, DA…",
-   "ente": "Comune di San Pietro in Guarano",
-   "profilo": "Funzionario",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-16",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Procedura comparativa per la progressione verticale in deroga dall’Area degli Istruttori all’Area dei Funzionari e dell’Elevata Qualificazione, per n. 1 posto nel Settore Amministrativo – Tributi – Transizione Digitale, riservata al personale a tempo indeterminato del Comune di San Pietro in Guarano.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/31798995-d62e-4c2d-b28c-48dc309b705c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e02b798df64a47bc88aa9762658c98d7",
-   "linkEnte": "www.halleyweb.com/c078127/zf/index.php/bandi-di-concorso/index/dettaglio/bando/8",
-   "key": "inpa:e02b798df64a47bc88aa9762658c98d7",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:8eb080e2578e4f2b81c085e81c60dbfa",
-   "inpaId": "8eb080e2578e4f2b81c085e81c60dbfa",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 MUSICISTA COMPOSITORE",
-   "ente": "Accademia di Belle Arti di Catanzaro",
-   "profilo": "Professionista esterno",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-16",
-   "contratto": "",
-   "descrizione": "l’Accademia di Belle Arti di Catanzaro intende procedere all’individuazione di n. 1 professionista esterno al quale conferire un incarico temporaneo di collaborazione professionale, mediante procedura comparativa per titoli ed esperienze professionali, per curriculum.",
-   "mansioni": "· svolgere attività di ricerca e documentazione sulle musiche tradizionali calabresi e, più in generale, sulle tradizioni musicali dell’area mediterranea, con attenzione a repertori, strumenti, pratiche esecutive, voci e contesti culturali;",
-   "titoliStudio": "possesso di un titolo di studio di ambito musicale, preferibilmente diploma accademico di I o II livello conseguito presso un Conservatorio di musica o istituzione AFAM riconosciuta, in discipline coerenti con il profilo (tra cui Musica elettronica, Composizione, Composizione elettroacustica, Musica applicata, o discipline affini); saranno valutati, ove pertinenti, titoli equipollenti o ulteriori titoli di…",
-   "requisiti": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 MUSICISTA COMPOSITORE CHE OPERI SUL TERRITORIO CALABRESE, CHE ABBIA ESPERIENZA NELL'AMBITO DELLE MUSICHE ELETTRONICHE E MUSICHE TRADIZIONALI E CHE ABBIA CONSEGUITO TITOLI DI STUDIO DI SETTORE.\ngodimento dei diritti civili e politici;\nnon aver riportato condanne che comportino l’esclusione dagli incarichi presso la Pubblica Amministrazione, secondo la normativa vigente;\ncomprovata esperienza professionale nella composizione, produzione o elaborazione di musiche elettroniche, elettroacustiche o di ricerca…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/23958003-8423-46d5-9104-65d577c9d67c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8eb080e2578e4f2b81c085e81c60dbfa",
-   "linkEnte": "www.abacatanzaro.it ",
-   "key": "inpa:8eb080e2578e4f2b81c085e81c60dbfa",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [
-    "AFAM – Accademia di Belle Arti di Catanzaro",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:32a93dab44824740b18d9d0099a35e7d",
-   "inpaId": "32a93dab44824740b18d9d0099a35e7d",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 2 POSTI DI EDUCATORE PROFESSIONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – A TEMPO INDETERMINATO E PARZIALE AL 50% (18 ORE SETTIMANALI)",
-   "ente": "Comune di Platania",
-   "profilo": "Educatore Professionale",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2027-01-05",
+   "scadenza": "2027-01-15",
    "pubblicazione": "2026-12-16",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore \nprofessionale, Area dei Funzionari e dell’Elevata Qualificazione, con rapporto di lavoro a \ntempo indeterminato e parziale al 50%, pari a 18 ore settimanali, presso il Comune di \nPlatania, Servizio amministrativo – Settore servizi sociali.",
-   "mansioni": "attività di mediazione e integrazione sociale rivolte a persone migranti, richiedenti asilo  e titolari di protezione internazionale, nei limiti della professionalità posseduta;\nLa prova scritta si svolgerà il 20 gennaio 2027, alle ore 10:00, presso Edificio Scolastico F.\nLa prova orale si svolgerà il 25 gennaio 2027, alle ore 10:00, presso Edificio Scolastico F.",
-   "titoliStudio": "possesso del titolo di studio e dei requisiti professionali richiesti per il profilo, secondo  una delle modalità riconosciute dalla normativa vigente e specificate di seguito.\nTitolo di studio e requisito professionale\nIl candidato deve essere in possesso della laurea nella classe L -19 – Scienze dell’educazione  e della formazione, o della corrispondente classe del previgente ordinamento, ovvero di altro  titolo…",
-   "requisiti": "I requisiti devono essere posseduti alla data di scadenza del termine per la presentazione  della domanda e devono permanere, salvo le specifiche ipotesi di ammissione con riserva  previste dalla legge, fino alla stipulazione del contratto individuale di lavoro.\ncittadinanza italiana oppure possesso delle condizioni previste dall’art. 38 del decreto  legislativo n. 165/2001 per i cittadini degli Stati membri dell’Unione europea, per i  familiari di cittadini dell’Unione europea e per i cittadini di Paesi terzi ammes si dalla  legge;\netà non inferiore a 18 anni;\ngodimento dei diritti civili e politici;\nidoneità fisica allo svolgimento delle…",
-   "prove": "Per esami",
+   "descrizione": "Il Comune di Platania (CZ) bandisce un concorso pubblico, per soli esami, per 1 posto di istruttore amministrativo, Area degli Istruttori, a tempo indeterminato e parziale al 50% (18 ore settimanali), da assegnare ai Servizi amministrativi.\nServe il diploma di scuola secondaria di secondo grado. Le prove sono una prova scritta, che può consistere in quesiti a risposta sintetica e/o multipla, casi concreti o redazione di un atto amministrativo, e una prova orale, con accertamento di inglese e informatica. La prova scritta è fissata per il 3 febbraio 2027 e la prova orale per il 10 febbraio…",
+   "mansioni": "L’Istruttore amministrativo svolge attività di carattere amministrativo, contabile e organizzativo, con autonomia  operativa riferita alle attività assegnate e con responsabilità di risultato nell’ambito delle istruzioni ricevute.\nLe prove si svolgeranno secondo il seguente calendario:\nLa base giuridica del trattamento è costituita dall’adempimento di obblighi di legge e dall’esecuzione di compiti  di interesse…",
+   "titoliStudio": "Serve il diploma di scuola secondaria di secondo grado.",
+   "requisiti": "Possono partecipare al concorso coloro che, alla data di scadenza del termine per la presentazione della domanda  e al momento della sottoscrizione del contratto individuale di lavoro, siano in possesso dei seguenti requisiti:\ngodimento dei diritti civili e politici, secondo la disciplina applicabile;\nadeguata conoscenza della lingua italiana per i cittadini non italiani;\nidoneità fisica allo svolgimento delle mansioni proprie del profilo, fatta salva la tutela delle persone con  disabilità e la necessità di adottare accomodamenti ragionevoli;\nTutti i requisiti devono essere posseduti entro la scadenza della domanda e mantenuti sino alla…",
+   "prove": "Le prove sono una prova scritta, che può consistere in quesiti a risposta sintetica e/o multipla, casi concreti o redazione di un atto amministrativo, e una prova orale, con accertamento di inglese e informatica.\nLa prova scritta è fissata per il 3 febbraio 2027 e la prova orale per il 10 febbraio…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/d3030973-cf4c-4461-9a10-1918e8bc57ec",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=32a93dab44824740b18d9d0099a35e7d",
+   "linkBando": "https://portale.inpa.gov.it/api/media/1d0c5c81-8b4f-4d9d-880d-627ddcc16674",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4404cdb00e2643969c3f4c6d743a477e",
    "linkEnte": "",
-   "key": "inpa:32a93dab44824740b18d9d0099a35e7d",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:2fe796b07cfd490b927a59e87d949183",
-   "inpaId": "2fe796b07cfd490b927a59e87d949183",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
-   "ente": "Agenzia Nazionale per L'Amministrazione e La Destinazione Dei Beni Sequestrati e Confiscati alla Criminalita' Organizzata",
-   "profilo": "Assistente - Famiglia professionale “amministrativo – legale – gestionale\"",
-   "sedi": [
-    "Palermo",
-    "Lombardia",
-    "Campania",
-    "Lazio",
-    "Roma",
-    "Reggio Calabria",
-    "Napoli",
-    "Milano",
-    "Sicilia"
-   ],
-   "nazionale": false,
-   "posti": 7,
-   "scadenza": "2027-01-14",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
-   "mansioni": "",
-   "titoliStudio": "Trattandosi di professionalità per le quali è  richiesto un titolo di studio superiore alla scuola dell’obbligo, alla copertura dei posti  si provvede mediante concorso pubblico, ai sensi dell’articolo 35, comma 1, lettera a),  del decreto legislativo 30 marzo 2001, n. 165, nel rispetto delle disposizioni della legge\n313, ne danno notizia al momento della candidatura;  h) possesso del titolo di studio richiesto ,…",
-   "requisiti": "1, 3 e 18, comma 2, della legge n. 68/1999, mediante l'indizione di un concorso pubblico  unico, per esami, articolato in distinte graduatorie per profilo professionale, provincia di  destinazione e categoria di riserva, integralmente riservato ai soggetti in po ssesso dei  requisiti di cui alla medesima legge;\nIl concorso è finalizzato alla copertura delle quote d'obbligo di cui agli articoli 3 e 18,  comma 2, della legge 12 marzo 1999, n. 68, ed è pertanto integralmente riservato ai  soggetti in possesso dei relativi requisiti.\nIl candidato che sia contemporaneamente in possesso dei requisiti previsti per le  categorie di cui all’articolo…",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/c3cf0ae3-ccf6-455b-8997-5d5ead3b36f5",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2fe796b07cfd490b927a59e87d949183",
-   "linkEnte": "https://www.benisequestraticonfiscati.it/",
-   "key": "inpa:2fe796b07cfd490b927a59e87d949183",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "altro"
-  },
-  {
-   "id": "cp:universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-3",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Universita' degli studi Magna Græcia di Catanzaro, 1 ricercatore , GSD 06/MEDS-06 - Chirurgia generale",
-   "ente": "Università di Catanzaro «Magna Græcia»",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-14",
-   "pubblicazione": "",
-   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a\ntempo determinato, GSD 06/MEDS-06 - Chirurgia generale. \n(GU n.96 del 15-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-3",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "",
-   "titoliStudio": "Dottorato di ricerca",
-   "requisiti": "titolo di dottore di ricerca o titolo equivalente, conseguito in Italia o all'estero",
-   "prove": "Valutazione dei titoli, del curriculum, della produzione scientifica, conoscenza della lingua straniera",
-   "candidatura": "https://web.unicz.it/it/category/concorsi-personale-docente",
-   "linkBando": "",
    "altriLink": [
-    "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-2"
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-platania-2/"
    ],
-   "key": "t:universita di catanzaro magna grcia|2027-01-14|",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:0376e4aa99d44d748d7cebaf42e7f5a5",
-   "inpaId": "0376e4aa99d44d748d7cebaf42e7f5a5",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorsi docenza accademici",
-   "ente": "Conservatorio di Musica 'Stanislao Giacomantonio' di Cosenza",
-   "profilo": "Docenza Corsi accademici - COMA/03 Viola da gamba",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-16",
-   "pubblicazione": "2026-11-16",
-   "contratto": "",
-   "descrizione": "Concorsi accademici ad ore",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0376e4aa99d44d748d7cebaf42e7f5a5",
-   "linkEnte": "",
-   "key": "inpa:0376e4aa99d44d748d7cebaf42e7f5a5",
-   "primaVista": "2026-11-17",
-   "entiMonitorati": [
-    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "cp:comune-di-san-vito-sullo-ionio-concorso-funzionario-amministrativo-catanzaro-2026",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Comune di San Vito sullo Ionio, 1 funzionario amministrativo",
-   "ente": "Comune di San Vito Sullo Ionio",
-   "profilo": "funzionario amministrativo",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-16",
-   "pubblicazione": "",
-   "descrizione": "avviso di selezione per un incarico, ex art. 110 – comma 1 – d.lgs. 267/2000, a tempo determinato e part-time (18 ore settimanali), di un “funzionario amministrativo”, area dei funzionari e della elevata qualificazione presso l’ area amministrativa del comune di san vito sullo ionio – indizione",
-   "link": "https://www.concorsipubblici.com/comune-di-san-vito-sullo-ionio-concorso-funzionario-amministrativo-catanzaro-2026",
-   "inpaId": "f3e7867f4d0e4d758dfc88c2a013392b",
-   "contratto": "tempo determinato",
-   "mansioni": "",
-   "titoliStudio": "Diploma di laurea (DL) conseguito secondo il previgente ordinamento universitario in Giurisprudenza, Economia e commercio, Scienze politiche, Scienze dell'amministrazione o in titoli dichiarati equipollenti o equiparati secondo la normativa vigente;\nLaurea specialistica (LS) conseguita ai sensi del D.M. n. 509/1999, appartenente alle classi corrispondenti agli ambiti giuridico, economico, politico-amministrativo…",
-   "requisiti": "Possesso di uno dei seguenti titoli di studio: \n- Diploma di laurea (DL) conseguito secondo il previgente ordinamento universitario in Giurisprudenza, Economia e commercio, Scienze politiche, Scienze dell'amministrazione o in titoli dichiarati equipollenti o equiparati secondo la normativa vigente; \n- Laurea specialistica (LS) conseguita ai sensi del D.M. n. 509/1999, appartenente alle classi corrispondenti agli ambiti giuridico, economico, politico-amministrativo e delle scienze dell'amministrazione; \n- Laurea magistrale (LM) conseguita ai sensi del D.M. n. 270/2004, appartenente a una…",
-   "prove": "La selezione avverrà sulla base della disamina dei curricula e sulla valutazione di un colloquio individuale .",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "",
-   "key": "inpa:f3e7867f4d0e4d758dfc88c2a013392b",
-   "primaVista": "2026-11-30",
+   "key": "inpa:4404cdb00e2643969c3f4c6d743a477e",
+   "primaVista": "2026-12-17",
    "entiMonitorati": [],
    "categoria": "comuni"
-  },
-  {
-   "id": "cp:conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-docente-cosenza-2026-2",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Conservatorio di Musica ‘Stanislao Giacomantonio’ di Cosenza, 13 docenti",
-   "ente": "Conservatorio di musica «Stanislao Giacomantonio» di Cosenza",
-   "profilo": "docente",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-16",
-   "pubblicazione": "",
-   "descrizione": "Concorsi docenza accademici",
-   "link": "https://www.concorsipubblici.com/conservatorio-di-musica-stanislao-giacomantonio-di-cosenza-concorso-docente-cosenza-2026-2",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "",
-   "titoliStudio": "Diploma di conservatorio",
-   "requisiti": "",
-   "prove": "",
-   "candidatura": "",
-   "linkBando": "",
-   "key": "t:conservatorio di musica stanislao giacom|2026-12-16|",
-   "primaVista": "2026-11-18",
-   "entiMonitorati": [
-    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
   },
   {
    "id": "inpa:74690c61652845d4a9abb7e0c8995188",
@@ -585,45 +210,6 @@
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
-  },
-  {
-   "id": "inpa:ea0d7353434d4543973a7a19b2cebc94",
-   "inpaId": "ea0d7353434d4543973a7a19b2cebc94",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Bandi reclutamento a tempo indeterminato Docenti",
-   "ente": "Conservatorio di Musica 'Stanislao Giacomantonio' di Cosenza",
-   "profilo": "Docente AFAM031",
-   "sedi": [
-    "Lombardia",
-    "Cosenza",
-    "Agrigento",
-    "Catania",
-    "Sicilia",
-    "Como"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-17",
-   "pubblicazione": "2026-08-29",
-   "contratto": "tempo indeterminato",
-   "descrizione": "Bandi reclutamento a tempo indeterminato Docenti",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ea0d7353434d4543973a7a19b2cebc94",
-   "linkEnte": "",
-   "key": "inpa:ea0d7353434d4543973a7a19b2cebc94",
-   "primaVista": "2026-11-17",
-   "entiMonitorati": [
-    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
-    "AFAM – Altri Conservatori e Accademie in Calabria"
-   ],
-   "categoria": "istruzione"
   },
   {
    "id": "inpa:ddce9860e789477ebd4de5e6fee2d4e0",
@@ -1207,6 +793,43 @@
    "categoria": "altro"
   },
   {
+   "id": "inpa:7e7816eea7de4cbe9771b26cf336962a",
+   "inpaId": "7e7816eea7de4cbe9771b26cf336962a",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI INCARICHI DI LAVORO AUTONOMO RIVOLTI A MEDICI SPECIALIZZANDI DA DESTINARE ALL’UOC PRONTO SOCCORSO E MEDICINA D’URGENZA DELL’AZIENDA OSPEDALIERA DI COSENZA.",
+   "ente": "Azienda Ospedaliera di Cosenza",
+   "profilo": "medico di medicina d'urgenza e di pronto soccorso",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 20,
+   "scadenza": "2026-12-22",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo determinato",
+   "descrizione": "ATTIVITÀ E MODALITÀ DI SVOLGIMENTO\nL’attività oggetto dell’incarico sarà svolta:\n• \n- per un massimo di 8 ore settimanali;\n• \n- in turni organizzati dalla Direzione Medica di Presidio, in raccordo con la Direzione della Struttura\ninteressata;\n• \n- nel rispetto della normativa vigente e della compatibilità con il percorso di formazione specialistica.\nL’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.\nTRATTAMENTO ECONOMICO\nPer l’attività svolta è corrisposto un compenso orario pari a euro 40,00 (quaranta/00) lordi,…",
+   "mansioni": "L’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.",
+   "titoliStudio": "Laurea in Medicina e Chirurgia.\nSe conseguito all’estero, il titolo di studio deve essere riconosciuto equiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;\nAbilitazione all’esercizio della professione di Medico Chirurgo;\nmedicina e chirurgia",
+   "requisiti": "Possono partecipare alla procedura i candidati in possesso dei seguenti requisiti:\n• \n- Laurea in Medicina e Chirurgia. Se conseguito all’estero, il titolo di studio deve essere riconosciuto\nequiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;\n• \n- Abilitazione all’esercizio della professione di Medico Chirurgo;\n• \n- iscrizione all’Albo dell’Ordine Professionale dei Medici Chirurghi, da possedere al momento\ndell’inizio attività. L’iscrizione al corrispondente Albo professionale di uno dei paesi dell’Unione Europea consente la partecipazione all’avviso,…",
+   "prove": "Per titoli.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20%283%29_signed.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7e7816eea7de4cbe9771b26cf336962a",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsipubblici.com/azienda-ospedaliera-di-cosenza-concorso-medico-di-medicina-durgenza-e-di-pronto-soccorso-cosenza-1"
+   ],
+   "key": "inpa:7e7816eea7de4cbe9771b26cf336962a",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [
+    "Azienda Ospedaliera di Cosenza"
+   ],
+   "categoria": "sanita"
+  },
+  {
    "id": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
    "inpaId": "0716dec3194b4ac8a9f1e9299ded8225",
    "fonti": [
@@ -1647,6 +1270,78 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:28506692fb824f88820f547c7e55f32e",
+   "inpaId": "28506692fb824f88820f547c7e55f32e",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Concorso pubblico PROCEDURA ANNULLATA",
+   "ente": "Comune di Platania",
+   "profilo": "ISTRUTTORE AMMINISTRATIVO",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-25",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo indeterminato, part time, mobilità",
+   "descrizione": "Il Comune di Platania, in provincia di Catanzaro, bandisce un concorso pubblico per soli esami per 1 posto di istruttore amministrativo, a tempo indeterminato e parziale (18 ore settimanali). La procedura è subordinata all'esito negativo della mobilità prevista dall'art. 34-bis.\nServe un diploma di scuola secondaria di secondo grado di durata quinquennale. Le prove sono una prova scritta e una prova orale, precedute da una preselezione eventuale. La domanda si presenta online sul portale inPA.",
+   "mansioni": "",
+   "titoliStudio": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.\nPer qualsiasi diploma",
+   "requisiti": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.",
+   "prove": "Il programma d’esame verterà sui seguenti argomenti:\n– Nozioni di diritto costituzionale e di diritto amministrativo, con riferimento al ruolo e alle funzioni degli enti locali;\n– Elementi di ordinamento degli enti locali (D.Lgs. n. 267/2000);\n– Elementi di diritto amministrativo, con particolare…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/comunicazione%20annullamento%20procedura%20istruttore.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28506692fb824f88820f547c7e55f32e",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-platania/"
+   ],
+   "key": "inpa:28506692fb824f88820f547c7e55f32e",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:8cff29cfada541718657ee9450d20ea5",
+   "inpaId": "8cff29cfada541718657ee9450d20ea5",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Indizione del concorso pubblico, ... PROCEDURA ANNULLATA",
+   "ente": "Comune di Platania",
+   "profilo": "Educatore Professionale",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2026-12-25",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Indizione del concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore professionale, Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e parziale al 50% (18 ore settimanali).",
+   "mansioni": "",
+   "titoliStudio": "Scienze dell’educazione \nScienze della formazione",
+   "requisiti": "con il medesimo atto è stato approvato il relativo bando, nel quale devono essere disciplinati in modo completo  e coerente i requisiti di partecipazione, le modalità di presentazione della domanda, le riserve, le preferenze, le  prove, il calendario, le misure di sostegno per i candidati con disabilità o DSA, il trattamento dei dati personali e  ogni altro elemento richiesto dalla disciplina vigente;",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/det_00226_16-12-2026%20inpa.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8cff29cfada541718657ee9450d20ea5",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-platania-concorso-educatore-professionale-catanzaro-2026"
+   ],
+   "key": "inpa:8cff29cfada541718657ee9450d20ea5",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:9e39af84f37c46cf945c9391217dd3a9",
    "inpaId": "9e39af84f37c46cf945c9391217dd3a9",
    "fonti": [
@@ -1922,6 +1617,37 @@
    "categoria": "istruzione"
   },
   {
+   "id": "inpa:82d0889e2cbb46b7a3db4d7993447c48",
+   "inpaId": "82d0889e2cbb46b7a3db4d7993447c48",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "avviso di procedura comparativa per la progressione straordinaria tra aree per la copertura di n. 1 posto area dei Funzionari EQ (ex cat. D ) - Profilo Funzionario di Polizia Locale — mediante progressione verticale straordinaria.",
+   "ente": "Comune di Gizzeria",
+   "profilo": "Profilo Funzionario di Polizia Locale",
+   "sedi": [
+    "Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-28",
+   "pubblicazione": "2026-12-16",
+   "contratto": "tempo indeterminato",
+   "descrizione": "Procedura comparativa per la progressione straordinaria tra le aree , ai sensi dell'art. 52, comma l-bis ultimo periodo del D.lgs n. 165/2001 e ss.mm.ii (come modificato dal D.L. 80/2021, convertito con legge 113/2021) e dell'art. 13 del CCNL Funzioni Locali del 16/11/2022 e dell’ Art. 12 del CCNL FL del 23.02.2026 riservata al personale in servizio presso il Comune di GIZZERIA, istruttore, per la copertura di n. 1 posto a tempo indeterminato, 36 ore settimanali, da inquadrare area dei Funzionari EQ (ex cat. D ) - Profilo Funzionario di Polizia Locale — mediante progressione verticale…",
+   "mansioni": "Alla domanda di partecipazi one dovranno essere allegati, copia di un documento di  riconoscimento in corso di validità e curriculu m vitae e professional e, che evidenzi la  posizione di lavoro e le mansioni svolte, le esperienze professionali acquisite ed i  percorsi formativi svolti.\n dettagliato curriculum formativo e professionale che evidenzi la posizione di lavoro  e le mansioni di Istruttore Amministrativo…",
+   "titoliStudio": " essere in possesso del titolo di studio per la partecipazione alla procedura di cui al  presente avviso indicati alla Tabella C di cui al CCNL del personale del comparto  funzioni locali — periodo 2019-2021, siglat o il 16 novembre 2022 e precisamente:  a) laurea ( triennale o magistrale) con almeno 5 anni di esperienza maturata ne//’area  degli Istruttori e/o nella corrispondent e categoria del precedente…",
+   "requisiti": "Per l'ammissione alla procedura è rich iesto il possesso dei seguenti requisiti  alla data di scadenza del termine stabilito nel presente avviso di selezione comparativa:\n essere in possesso del titolo di studio per la partecipazione alla procedura di cui al  presente avviso indicati alla Tabella C di cui al CCNL del personale del comparto  funzioni locali — periodo 2019-2021, siglat o il 16 novembre 2022 e precisamente:  a) laurea ( triennale o magistrale) con almeno 5 anni di esperienza maturata ne//’area  degli Istruttori e/o nella corrispondent e categoria del precedente sistema di  classificazione”\nOPPURE  b) diploma di scuola…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/0ba9f3c5-1685-47d8-9586-d9666cc5c27c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=82d0889e2cbb46b7a3db4d7993447c48",
+   "linkEnte": "",
+   "key": "inpa:82d0889e2cbb46b7a3db4d7993447c48",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:512f266fbd464dd5837c83fa418d970c",
    "inpaId": "512f266fbd464dd5837c83fa418d970c",
    "fonti": [
@@ -2167,6 +1893,7 @@
    "inpaId": "a6413ab59b094f02b1530441e6b9055e",
    "fonti": [
     "Concorsando",
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ - profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile,…",
@@ -2180,16 +1907,17 @@
    "scadenza": "2026-12-29",
    "pubblicazione": "2026-12-14",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nServe una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione. È prevista una sola prova scritta, con temi o quesiti a risposta sintetica.",
+   "descrizione": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ – profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile, ai sensi dell’art. 35, comma 3-bis, lettera b) del d.lgs. n. 165/2001, nonche’ ai sensi del comma 15 sexies dell’art. 1 del d.l. n. 144/2026, introdotto dalla legge di conversione n. 174/2026.",
    "mansioni": "le norme previste dal Regolamento sull’Ordinamento degli Uffici e dei Servizi del Comune di Briatico,  per quanto attiene le funzioni e i compiti gestionali;",
    "titoliStudio": "Serve una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione.",
-   "requisiti": "Concorso pubblico, per titoli ed esami, per n. 1 Funzionario Amministrativo, a tempo pieno ed indeterminato, con valorizzazione dell'esperienza professionale maturata presso l'Ente che emana il bando, ai sensi dell'art. 35, comma 3-bis, lett. b) del decreto legislativo n. 165/2001.",
+   "requisiti": "Titolo di studio come di seguito specificato: diploma di laurea vecchio ordinamento (DL) in: Giurisprudenza, Scienze politiche, Scienze dell’Amministrazione, Economia e Commercio; oppure Laurea specialistica (LS – DM 509/99) o Laurea magistrale (LM – DM 270/04) equiparata ad uno dei diplomi di Laurea (DL) specificati, oppure una tra le seguenti lauree triennali: DM 509/99 DM 270/2004 02-Scienze dei servizi giuridici L 14 –Scienze dei servizi giuridici 15 –Scienze politiche e delle relazioni internazionali L 36 –Scienze politiche e delle relazioni internazionali 17 –Scienze dell’economia e…",
    "prove": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nÈ prevista una sola prova scritta, con…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2b4fe99d-2eeb-4702-87aa-11b77d62e61a",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20Funzionario%20Amministrativo_signed%20%281%29.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
    "linkEnte": "",
    "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-briatico-concorso-funzionario-amministrativo-vibo-valentia-2026",
     "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-amministrativo-presso-il-comune-di-briatico/"
    ],
    "key": "inpa:a6413ab59b094f02b1530441e6b9055e",
@@ -2301,6 +2029,76 @@
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
+  },
+  {
+   "id": "inpa:a933a8db82124baa93bb32b05b9060de",
+   "inpaId": "a933a8db82124baa93bb32b05b9060de",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 INCARICO DI SUPPORTO LOGISTICO E TERRITORIALE CON COMPETENZE NATURALISTICHE E CONOSCENZA DEL TERRITORIO DELLA CITTÀ METROPOLITANA DI REGGIO CALABRIA",
+   "ente": "Accademia di Belle Arti di Catanzaro",
+   "profilo": "Professionista esterno",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-15",
+   "contratto": "",
+   "descrizione": "l’Accademia di Belle Arti di Catanzaro intende procedere all’individuazione di n. 1 professionista esterno al quale conferire un incarico temporaneo di collaborazione professionale, mediante procedura comparativa per titoli ed esperienze professionali, per curriculum.",
+   "mansioni": "L'incarico consiste nello svolgimento di attività di supporto logistico e territoriale a favore dell'équipe impegnata nella realizzazione delle attività progettuali.\n· agevolare gli spostamenti dell'équipe di progetto nelle aree interessate dalle attività di sopralluogo, ripresa e documentazione;\n· agevolare, ove possibile, i contatti con soggetti, operatori, associazioni, realtà locali e interlocutori del…",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e22bcc62-0c49-4395-abc1-ae9420f89f3d",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a933a8db82124baa93bb32b05b9060de",
+   "linkEnte": "",
+   "key": "inpa:a933a8db82124baa93bb32b05b9060de",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC",
+    "AFAM – Accademia di Belle Arti di Catanzaro",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:44aba9041e544444a59d4a51a902466f",
+   "inpaId": "44aba9041e544444a59d4a51a902466f",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
+   "ente": "Comune di Oriolo",
+   "profilo": "collaboratore",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
+   "mansioni": "",
+   "titoliStudio": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nPer qualsiasi laurea",
+   "requisiti": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nConoscenza dell'uso degli strumenti e delle applicazioni informatiche più diffuse di Windows, Office, Posta elettronica, Internet, ecc.",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20STAFF_001.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=44aba9041e544444a59d4a51a902466f",
+   "linkEnte": "https://www.comune.oriolo.cs.it/Default.aspx",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-oriolo-concorso-collaboratore-cosenza-2026"
+   ],
+   "key": "inpa:44aba9041e544444a59d4a51a902466f",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:98cf3e58bfce47c591cd080e071b32d5",
@@ -2645,6 +2443,105 @@
    "primaVista": "2026-11-13",
    "entiMonitorati": [
     "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:659dd20510744eb1803d28c9829d5094",
+   "inpaId": "659dd20510744eb1803d28c9829d5094",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 CAMERAMAN NELL’AMBITO DEL PROGETTO CULTURE MED HUB #1",
+   "ente": "Accademia di Belle Arti di Catanzaro",
+   "profilo": "Professionista esterno",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-16",
+   "contratto": "",
+   "descrizione": "L’incarico consiste nello svolgimento di attività professionali di ripresa e documentazione audiovisiva, in qualità di cameraman (operatore di ripresa audiovisiva), a supporto dell’équipe artistica e di produzione nell’ambito del progetto “CULTURE MED HUB #1 – Mediterraneo, radici di resistenza” – CUP C69I26001730001.",
+   "mansioni": "",
+   "titoliStudio": "5) di essere in possesso del seguente titolo di studio _______________________________________________ rilasciato da ______________________________________________ in data ____________________________ (qualora il titolo di studio sia stato conseguito all’estero, si dovrà specificare che lo stesso è stato già riconosciuto equipollente al titolo italiano richiesto, l’autorità italiana che ha attestato tale…",
+   "requisiti": "I requisiti dovranno essere posseduti alla data di scadenza del termine per la presentazione delle candidature e mantenuti per tutta la durata dell’incarico.\nL’accertamento della mancanza di uno dei requisiti obbligatori comporterà l’esclusione dalla selezione ovvero, se successivo, la decadenza dall’incarico.\n4) di non aver riportato condanne penali e di non avere procedimenti penali pendenti;\n8) di avere adeguata conoscenza della lingua italiana (tale dichiarazione deve essere sottoscritta unicamente dai cittadini di uno degli Stati membri dell’Unione Europea);",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/7a7c6efd-ddc8-42d7-bd1c-f88ae63df525",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=659dd20510744eb1803d28c9829d5094",
+   "linkEnte": "",
+   "key": "inpa:659dd20510744eb1803d28c9829d5094",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Catanzaro",
+    "AFAM – Altri Conservatori e Accademie in Calabria"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:e02b798df64a47bc88aa9762658c98d7",
+   "inpaId": "e02b798df64a47bc88aa9762658c98d7",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI SELEZIONE COMPARATIVA INTERNA PER PROGRESSIONE VERTICALE TRA LE AREE IN DEROGA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO (36 ORE SETTIMANALI) NELL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – PROFILO PROFESSIONALE “FUNZIONARIO AMMINISTRATIVO-TRIBUTI”, DA…",
+   "ente": "Comune di San Pietro in Guarano",
+   "profilo": "Funzionario",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-16",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Procedura comparativa per la progressione verticale in deroga dall’Area degli Istruttori all’Area dei Funzionari e dell’Elevata Qualificazione, per n. 1 posto nel Settore Amministrativo – Tributi – Transizione Digitale, riservata al personale a tempo indeterminato del Comune di San Pietro in Guarano.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/31798995-d62e-4c2d-b28c-48dc309b705c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e02b798df64a47bc88aa9762658c98d7",
+   "linkEnte": "www.halleyweb.com/c078127/zf/index.php/bandi-di-concorso/index/dettaglio/bando/8",
+   "key": "inpa:e02b798df64a47bc88aa9762658c98d7",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:8eb080e2578e4f2b81c085e81c60dbfa",
+   "inpaId": "8eb080e2578e4f2b81c085e81c60dbfa",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 MUSICISTA COMPOSITORE",
+   "ente": "Accademia di Belle Arti di Catanzaro",
+   "profilo": "Professionista esterno",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-16",
+   "contratto": "",
+   "descrizione": "l’Accademia di Belle Arti di Catanzaro intende procedere all’individuazione di n. 1 professionista esterno al quale conferire un incarico temporaneo di collaborazione professionale, mediante procedura comparativa per titoli ed esperienze professionali, per curriculum.",
+   "mansioni": "· svolgere attività di ricerca e documentazione sulle musiche tradizionali calabresi e, più in generale, sulle tradizioni musicali dell’area mediterranea, con attenzione a repertori, strumenti, pratiche esecutive, voci e contesti culturali;",
+   "titoliStudio": "possesso di un titolo di studio di ambito musicale, preferibilmente diploma accademico di I o II livello conseguito presso un Conservatorio di musica o istituzione AFAM riconosciuta, in discipline coerenti con il profilo (tra cui Musica elettronica, Composizione, Composizione elettroacustica, Musica applicata, o discipline affini); saranno valutati, ove pertinenti, titoli equipollenti o ulteriori titoli di…",
+   "requisiti": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 MUSICISTA COMPOSITORE CHE OPERI SUL TERRITORIO CALABRESE, CHE ABBIA ESPERIENZA NELL'AMBITO DELLE MUSICHE ELETTRONICHE E MUSICHE TRADIZIONALI E CHE ABBIA CONSEGUITO TITOLI DI STUDIO DI SETTORE.\ngodimento dei diritti civili e politici;\nnon aver riportato condanne che comportino l’esclusione dagli incarichi presso la Pubblica Amministrazione, secondo la normativa vigente;\ncomprovata esperienza professionale nella composizione, produzione o elaborazione di musiche elettroniche, elettroacustiche o di ricerca…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/23958003-8423-46d5-9104-65d577c9d67c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8eb080e2578e4f2b81c085e81c60dbfa",
+   "linkEnte": "www.abacatanzaro.it ",
+   "key": "inpa:8eb080e2578e4f2b81c085e81c60dbfa",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [
+    "AFAM – Accademia di Belle Arti di Catanzaro",
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "istruzione"
@@ -3072,6 +2969,37 @@
    "categoria": "altro"
   },
   {
+   "id": "inpa:32a93dab44824740b18d9d0099a35e7d",
+   "inpaId": "32a93dab44824740b18d9d0099a35e7d",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 2 POSTI DI EDUCATORE PROFESSIONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – A TEMPO INDETERMINATO E PARZIALE AL 50% (18 ORE SETTIMANALI)",
+   "ente": "Comune di Platania",
+   "profilo": "Educatore Professionale",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2027-01-05",
+   "pubblicazione": "2026-12-16",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore \nprofessionale, Area dei Funzionari e dell’Elevata Qualificazione, con rapporto di lavoro a \ntempo indeterminato e parziale al 50%, pari a 18 ore settimanali, presso il Comune di \nPlatania, Servizio amministrativo – Settore servizi sociali.",
+   "mansioni": "attività di mediazione e integrazione sociale rivolte a persone migranti, richiedenti asilo  e titolari di protezione internazionale, nei limiti della professionalità posseduta;\nLa prova scritta si svolgerà il 20 gennaio 2027, alle ore 10:00, presso Edificio Scolastico F.\nLa prova orale si svolgerà il 25 gennaio 2027, alle ore 10:00, presso Edificio Scolastico F.",
+   "titoliStudio": "possesso del titolo di studio e dei requisiti professionali richiesti per il profilo, secondo  una delle modalità riconosciute dalla normativa vigente e specificate di seguito.\nTitolo di studio e requisito professionale\nIl candidato deve essere in possesso della laurea nella classe L -19 – Scienze dell’educazione  e della formazione, o della corrispondente classe del previgente ordinamento, ovvero di altro  titolo…",
+   "requisiti": "I requisiti devono essere posseduti alla data di scadenza del termine per la presentazione  della domanda e devono permanere, salvo le specifiche ipotesi di ammissione con riserva  previste dalla legge, fino alla stipulazione del contratto individuale di lavoro.\ncittadinanza italiana oppure possesso delle condizioni previste dall’art. 38 del decreto  legislativo n. 165/2001 per i cittadini degli Stati membri dell’Unione europea, per i  familiari di cittadini dell’Unione europea e per i cittadini di Paesi terzi ammes si dalla  legge;\netà non inferiore a 18 anni;\ngodimento dei diritti civili e politici;\nidoneità fisica allo svolgimento delle…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/d3030973-cf4c-4461-9a10-1918e8bc57ec",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=32a93dab44824740b18d9d0099a35e7d",
+   "linkEnte": "",
+   "key": "inpa:32a93dab44824740b18d9d0099a35e7d",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:c43734f011ce47729eb98ae03b76525c",
    "inpaId": "c43734f011ce47729eb98ae03b76525c",
    "fonti": [
@@ -3249,6 +3177,78 @@
     "Vigili del Fuoco"
    ],
    "categoria": "forze"
+  },
+  {
+   "id": "inpa:2fe796b07cfd490b927a59e87d949183",
+   "inpaId": "2fe796b07cfd490b927a59e87d949183",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
+   "ente": "Agenzia Nazionale per L'Amministrazione e La Destinazione Dei Beni Sequestrati e Confiscati alla Criminalita' Organizzata",
+   "profilo": "Assistente - Famiglia professionale “amministrativo – legale – gestionale\"",
+   "sedi": [
+    "Palermo",
+    "Lombardia",
+    "Campania",
+    "Lazio",
+    "Roma",
+    "Reggio Calabria",
+    "Napoli",
+    "Milano",
+    "Sicilia"
+   ],
+   "nazionale": false,
+   "posti": 7,
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-15",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
+   "mansioni": "",
+   "titoliStudio": "Trattandosi di professionalità per le quali è  richiesto un titolo di studio superiore alla scuola dell’obbligo, alla copertura dei posti  si provvede mediante concorso pubblico, ai sensi dell’articolo 35, comma 1, lettera a),  del decreto legislativo 30 marzo 2001, n. 165, nel rispetto delle disposizioni della legge\n313, ne danno notizia al momento della candidatura;  h) possesso del titolo di studio richiesto ,…",
+   "requisiti": "1, 3 e 18, comma 2, della legge n. 68/1999, mediante l'indizione di un concorso pubblico  unico, per esami, articolato in distinte graduatorie per profilo professionale, provincia di  destinazione e categoria di riserva, integralmente riservato ai soggetti in po ssesso dei  requisiti di cui alla medesima legge;\nIl concorso è finalizzato alla copertura delle quote d'obbligo di cui agli articoli 3 e 18,  comma 2, della legge 12 marzo 1999, n. 68, ed è pertanto integralmente riservato ai  soggetti in possesso dei relativi requisiti.\nIl candidato che sia contemporaneamente in possesso dei requisiti previsti per le  categorie di cui all’articolo…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/c3cf0ae3-ccf6-455b-8997-5d5ead3b36f5",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2fe796b07cfd490b927a59e87d949183",
+   "linkEnte": "https://www.benisequestraticonfiscati.it/",
+   "key": "inpa:2fe796b07cfd490b927a59e87d949183",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "altro"
+  },
+  {
+   "id": "cp:universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-3",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Universita' degli studi Magna Græcia di Catanzaro, 1 ricercatore , GSD 06/MEDS-06 - Chirurgia generale",
+   "ente": "Università di Catanzaro «Magna Græcia»",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-14",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a\ntempo determinato, GSD 06/MEDS-06 - Chirurgia generale. \n(GU n.96 del 15-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-3",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "",
+   "titoliStudio": "Dottorato di ricerca",
+   "requisiti": "titolo di dottore di ricerca o titolo equivalente, conseguito in Italia o all'estero",
+   "prove": "Valutazione dei titoli, del curriculum, della produzione scientifica, conoscenza della lingua straniera",
+   "candidatura": "https://web.unicz.it/it/category/concorsi-personale-docente",
+   "linkBando": "",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-di-catanzaro-magna-graecia-concorso-ricercatore-catanzaro-2027-2"
+   ],
+   "key": "t:universita di catanzaro magna grcia|2027-01-14|",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
