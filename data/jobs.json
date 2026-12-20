@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T10:53+00:00",
+ "aggiornato": "2026-12-20T10:57+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 50
+   "bandi": 49
   },
   "Concorsando": {
    "ok": true,
@@ -15,203 +15,36 @@
   }
  },
  "totale": 105,
- "nuoviOggi": 5,
+ "nuoviOggi": 1,
  "bandi": [
   {
-   "id": "inpa:ef16c1cf48ab48a88300642cdf6b8416",
-   "inpaId": "ef16c1cf48ab48a88300642cdf6b8416",
+   "id": "inpa:57a383b98b4e4982b41710df14f000e1",
+   "inpaId": "57a383b98b4e4982b41710df14f000e1",
    "fonti": [
     "inPA"
    ],
-   "titolo": "Avviso di selezione pubblica comparativa per il conferimento di un incarico a tempo determinato e parziale al 50% (18 ore settimanali), ai sensi dell'art. 110, comma 1, del D.Lgs. 267/2000, di un Funzionario Amministrativo (Area dei Funzionari e delle E.Q.) con responsabilità dell'Area Funzionale…",
-   "ente": "Comune di Cropalati",
-   "profilo": "Funzionario Amministrativo – Responsabile Area Affari Generali (art. 110 c.1 TUEL)",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-19",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Comune di Cropalati (CS) – Selezione comparativa per curriculum ed eventuale colloquio per 1 Funzionario Amministrativo ex art. 110 c.1 TUEL, part-time 18 ore, Responsabile Area Affari Generali. Scadenza: 29/12/2026 ore 23:59.",
-   "mansioni": "",
-   "titoliStudio": "Titolo di studio richiesto: Laurea (DL) in Giurisprudenza, Scienze Politiche o Economia e Commercio, oppure LS/LM equiparata, oppure Laurea triennale in Scienze Politiche o Economia e Commercio equiparata.",
-   "requisiti": "La domanda va presentata esclusivamente tramite il Portale inPA, previa registrazione con SPID, CIE, CNS o eIDAS, entro le ore 23:59 del 29 dicembre 2026, allegando il curriculum vitae in formato europeo. È richiesto il possesso di un indirizzo PEC.\nLa selezione non ha natura concorsuale e non dà luogo a graduatoria. L'incarico sarà conferito con decreto del Sindaco.\nPer tutte le informazioni si rinvia al testo integrale dell'avviso allegato.",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/fbfafb2d-5d08-445c-b4e8-e0b7a2b4e9b6",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ef16c1cf48ab48a88300642cdf6b8416",
-   "linkEnte": "https://comune.cropalati.cs.it/",
-   "key": "inpa:ef16c1cf48ab48a88300642cdf6b8416",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:187b2742e949470bae7fcd004ec7c668",
-   "inpaId": "187b2742e949470bae7fcd004ec7c668",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 1 POSTO NELL’AREA DEI FUNZIONARI E DELL’ELEVATA…",
-   "ente": "Provincia di Cosenza",
-   "profilo": "FUNZIONARIO TECNICO",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo indeterminato",
-   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n.1 (una) unità di personale dall’Area degli Istruttori nel p rofilo Funzionario Tecnico.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/fafa34cb-eba0-4b08-8386-94ea12ccf3a9",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=187b2742e949470bae7fcd004ec7c668",
-   "linkEnte": "https://www.provincia.cs.it/portale/",
-   "key": "inpa:187b2742e949470bae7fcd004ec7c668",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:a29e998ac938467db896bca8630053d6",
-   "inpaId": "a29e998ac938467db896bca8630053d6",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 3 POSTI NELL’AREA DEI FUNZIONARI E DELL’ELEVATA…",
-   "ente": "Provincia di Cosenza",
-   "profilo": "Funzionario Amministrativo e/o Funzionario Amministrativo Contabile",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 3,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo indeterminato",
-   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n. 3 (tre) unità di personale dall’Area degli Istruttori nel p rofilo Funzionario Amministrativo e/o Amministrativo Contabile .",
-   "mansioni": "",
-   "titoliStudio": "9.1.2. sulla base delle esperienze dichiarate nelle domande di partecipazione e riportate nella  domanda nonché nei relativi curricula professionali:  a) esperienza maturata nell’Area di provenienza, anche a tempo determinato (punti 20);  b) titolo di studio posseduto (punti 20);  c) competenze professionali maturate e possedute, anche con riferimento alla formazione  acquisita nell’ambito lavorativo (punti…",
-   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e7d3d3fb-5848-4b0a-9b36-63d0b497e0f1",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a29e998ac938467db896bca8630053d6",
-   "linkEnte": "",
-   "key": "inpa:a29e998ac938467db896bca8630053d6",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:9f3d9d01ad134d95a3ac92c5440e9975",
-   "inpaId": "9f3d9d01ad134d95a3ac92c5440e9975",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 2 POSTI NELL’AREA DEGLI ISTRUTTORI - Profilo…",
-   "ente": "Provincia di Cosenza",
-   "profilo": "Istruttore Amministrativo",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo indeterminato",
-   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n.2 (due) unità di personale dall’Area degli Operatori Esperti nel profilo Istruttore Amministrativo.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/97ffa5f6-7f56-4638-9125-f5e201f05193",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3d9d01ad134d95a3ac92c5440e9975",
-   "linkEnte": "https://www.provincia.cs.it/portale/",
-   "key": "inpa:9f3d9d01ad134d95a3ac92c5440e9975",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:25636f034dcd444098fbe9692212512b",
-   "inpaId": "25636f034dcd444098fbe9692212512b",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "COMUNE DI BOVA MARINA",
-   "ente": "Comune di Bova Marina - Settore Amministrativo",
-   "profilo": "ISTRUTTORE AMMINISTRATIVO (EX CAT. C)",
+   "titolo": "AVVISO DI PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE AI SENSI DELL'ARTICOLO 13 DEL CCNL 23.02.2026 FUNZIONI LOCALI RISERVATA AL PERSONALE DEL COMUNE DI BENESTARE, PER LA COPERTURA DI N. 01 POSTO DI ISTRUTTORE AMMINISTRATIVO-CONTABILE NELL'AREA DEGLI ISTRUTTORI DA DESTINARE ALL’AREA…",
+   "ente": "Comune di Benestare",
+   "profilo": "ISTRUTTORE",
    "sedi": [
     "Calabria"
    ],
    "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "AVVISO PUBBLICO PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI PER LA COPERTURA DI N.2 POSTI DA INQUADRARE NELL'AREA DEGLI ISTRUTTORI (EX CAT. C) A TEMPO PIENO ED INDETERMINATO",
+   "posti": 1,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-19",
+   "contratto": "",
+   "descrizione": "AVVISO SELEZIONE PER LA PROGRESSIONE AD ISTRUTTORE - AI SENSI DELL'ART. 13 DEL CCNL EE LL 23.02.2026",
    "mansioni": "",
    "titoliStudio": "",
-   "requisiti": "REQUISITI SOGGETTIVI\nRelativamente al requisito dell’equivalenza si rinvia a quanto previsto  all’articolo 1, comma 4, del vigente Regolamento comunale a cui si fa espresso rinvio.",
+   "requisiti": "La medesima componente sostanziale non può produrre duplicazione di punteggio con la  valutazione dell’esperienza professionale o delle competenze disciplinata dall’articolo 29 e  dall’ Allegato A.\nLa medesima componente sostanziale non può essere utilizzata per produrre  duplicazione di punteggio tra il presente Allegato e la valutazione dell’esperienza  professionale o delle competenze di cui all’ Allegato A.",
    "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/479f3a78-2d04-43a8-938b-a6fa35ed3739",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=25636f034dcd444098fbe9692212512b",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/66153983-fd12-4393-9c29-00f8b1850dae",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57a383b98b4e4982b41710df14f000e1",
    "linkEnte": "",
-   "key": "inpa:25636f034dcd444098fbe9692212512b",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:11e018725d934502b138e511c84903ef",
-   "inpaId": "11e018725d934502b138e511c84903ef",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Comune di Amato – Selezione per titoli ed esami per 1 Funzionario tecnico a tempo determinato (36 mesi) e parziale (12 ore settimanali) – AMATO-FT_2026",
-   "ente": "Comune di Amato",
-   "profilo": "Funzionario tecnico",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-19",
-   "pubblicazione": "2026-12-09",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Il Comune di Amato (Catanzaro) bandisce una selezione pubblica, per titoli ed esami, per l'assunzione a tempo determinato di 36 mesi e a tempo parziale (12 ore settimanali) di 1 funzionario tecnico, area dei funzionari e dell'elevata qualificazione, da assegnare all'Area Tecnica.\nServe una laurea nelle classi previste dal bando. È prevista una prova scritta, anche a risposta multipla, e una prova preselettiva solo se le domande superano 50.",
-   "mansioni": "La sede di lavoro è il Comune di Amato, ferma restando la necessità di effettuare sopralluoghi e attività  esterne connesse alle mansioni attribuite.\nLa prova scritta si svolgerà in una data distinta da quella eventualmente fissata per la preselezione.\nIl dipendente svolgerà attività tecniche e amministrative riconducibili al profilo di Funzionario tecnico,  nell’ambito delle competenze dell’Area di assegnazione e…",
-   "titoliStudio": "È richiesto il possesso di almeno uno dei seguenti titoli di studio: • Laurea Triennale ai sensi del D.M. n. 270/2004 appartenente ad una delle seguenti classi: L-2 Biotecnologie;\nL-34 Scienze geologiche; oppure • Laurea Triennale ai sensi del D.M. n. 509/1999 appartenente ad una delle seguenti classi: 01 Biotecnologie;\n42 Disegno industriale; oppure • Laurea Magistrale ai sensi del D.M. n. 270/2004 appartenente…",
-   "requisiti": "È richiesto il possesso di almeno uno dei seguenti titoli di studio: • Laurea Triennale ai sensi del D.M. n. 270/2004 appartenente ad una delle seguenti classi: L-2 Biotecnologie; L-4 Disegno industriale; L-7 Ingegneria civile e ambientale; L-8 Ingegneria dell’informazione; L-9 Ingegneria industriale; L-17 Scienze dell’architettura; L-21 Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale; L-23 Scienze e tecniche dell’edilizia; L-25 Scienze e tecnologie agrarie e forestali; L-26 Scienze e tecnologie agroalimentari; L-27 Scienze e tecnologie chimiche; L-32…",
-   "prove": "Il Comune di Amato (Catanzaro) bandisce una selezione pubblica, per titoli ed esami, per l'assunzione a tempo determinato di 36 mesi e a tempo parziale (12 ore settimanali) di 1 funzionario tecnico, area dei funzionari e dell'elevata qualificazione, da assegnare all'Area Tecnica.\nÈ prevista una…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20di%20concorso%20UTC%20-%20codice%20AMATO-FT_2026._signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=11e018725d934502b138e511c84903ef",
-   "linkEnte": "https://comune.amato.cz.it/it",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-amato-concorso-funzionario-tecnico-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-tecnico-presso-il-comune-di-amato/"
-   ],
-   "key": "inpa:11e018725d934502b138e511c84903ef",
-   "primaVista": "2026-12-09",
+   "key": "inpa:57a383b98b4e4982b41710df14f000e1",
+   "primaVista": "2026-12-20",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -1040,6 +873,7 @@
    "id": "inpa:a83d08d1ad514e2d9dc81c0516866300",
    "inpaId": "a83d08d1ad514e2d9dc81c0516866300",
    "fonti": [
+    "Concorsando",
     "inPA"
    ],
    "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024",
@@ -1053,15 +887,18 @@
    "scadenza": "2026-12-27",
    "pubblicazione": "2026-12-17",
    "contratto": "tempo indeterminato, part time",
-   "descrizione": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024 DA DESTINARE ALL'AREA AMMINISTRATIVA FINANZIARIA - UFFICIO TRIBUTI",
+   "descrizione": "Il Comune di Benestare (Reggio Calabria) indice un concorso pubblico per esami per la copertura di 1 posto di istruttore amministrativo contabile e tributi, nell'Area degli Istruttori del CCNL Funzioni Locali, a tempo parziale (26 ore settimanali) e indeterminato, da assegnare al settore Amministrativo AA.GG.-Finanziario e Tributi.\nServe il diploma di scuola secondaria di secondo grado di durata quinquennale. Le prove sono una prova scritta e una prova orale, con una preselezione eventuale a quiz.",
    "mansioni": "CCNL 2022-2024 – da adibire ad attività/mansioni previste nella categoria di  appartenenza, in ottemperanza al vigente piano dei fabbisogni del personale;\n2022-2024 – da adibire ad attività/mansioni previste nella categoria di appartenenza",
-   "titoliStudio": "",
+   "titoliStudio": "Serve il diploma di scuola secondaria di secondo grado di durata quinquennale.",
    "requisiti": "",
-   "prove": "Per esami",
+   "prove": "Le prove sono una prova scritta e una prova orale, con una preselezione eventuale a quiz.",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
    "linkBando": "https://portale.inpa.gov.it/api/media/e74e99d5-60a2-4f24-9207-079f935513c8",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a83d08d1ad514e2d9dc81c0516866300",
    "linkEnte": "https://www.comune.benestare.rc.it/",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-contabile-e-tributi-presso-il-comune-di-benestare/"
+   ],
    "key": "inpa:a83d08d1ad514e2d9dc81c0516866300",
    "primaVista": "2026-12-17",
    "entiMonitorati": [],
@@ -1477,6 +1314,136 @@
    "primaVista": "2026-11-25",
    "entiMonitorati": [],
    "categoria": "altro"
+  },
+  {
+   "id": "inpa:ef16c1cf48ab48a88300642cdf6b8416",
+   "inpaId": "ef16c1cf48ab48a88300642cdf6b8416",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Avviso di selezione pubblica comparativa per il conferimento di un incarico a tempo determinato e parziale al 50% (18 ore settimanali), ai sensi dell'art. 110, comma 1, del D.Lgs. 267/2000, di un Funzionario Amministrativo (Area dei Funzionari e delle E.Q.) con responsabilità dell'Area Funzionale…",
+   "ente": "Comune di Cropalati",
+   "profilo": "Funzionario Amministrativo – Responsabile Area Affari Generali (art. 110 c.1 TUEL)",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-12-19",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Comune di Cropalati (CS) – Selezione comparativa per curriculum ed eventuale colloquio per 1 Funzionario Amministrativo ex art. 110 c.1 TUEL, part-time 18 ore, Responsabile Area Affari Generali. Scadenza: 29/12/2026 ore 23:59.",
+   "mansioni": "",
+   "titoliStudio": "Titolo di studio richiesto: Laurea (DL) in Giurisprudenza, Scienze Politiche o Economia e Commercio, oppure LS/LM equiparata, oppure Laurea triennale in Scienze Politiche o Economia e Commercio equiparata.",
+   "requisiti": "La domanda va presentata esclusivamente tramite il Portale inPA, previa registrazione con SPID, CIE, CNS o eIDAS, entro le ore 23:59 del 29 dicembre 2026, allegando il curriculum vitae in formato europeo. È richiesto il possesso di un indirizzo PEC.\nLa selezione non ha natura concorsuale e non dà luogo a graduatoria. L'incarico sarà conferito con decreto del Sindaco.\nPer tutte le informazioni si rinvia al testo integrale dell'avviso allegato.",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/fbfafb2d-5d08-445c-b4e8-e0b7a2b4e9b6",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ef16c1cf48ab48a88300642cdf6b8416",
+   "linkEnte": "https://comune.cropalati.cs.it/",
+   "key": "inpa:ef16c1cf48ab48a88300642cdf6b8416",
+   "primaVista": "2026-12-19",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:187b2742e949470bae7fcd004ec7c668",
+   "inpaId": "187b2742e949470bae7fcd004ec7c668",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 1 POSTO NELL’AREA DEI FUNZIONARI E DELL’ELEVATA…",
+   "ente": "Provincia di Cosenza",
+   "profilo": "FUNZIONARIO TECNICO",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-12-18",
+   "contratto": "tempo indeterminato",
+   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n.1 (una) unità di personale dall’Area degli Istruttori nel p rofilo Funzionario Tecnico.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/fafa34cb-eba0-4b08-8386-94ea12ccf3a9",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=187b2742e949470bae7fcd004ec7c668",
+   "linkEnte": "https://www.provincia.cs.it/portale/",
+   "key": "inpa:187b2742e949470bae7fcd004ec7c668",
+   "primaVista": "2026-12-19",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:a29e998ac938467db896bca8630053d6",
+   "inpaId": "a29e998ac938467db896bca8630053d6",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 3 POSTI NELL’AREA DEI FUNZIONARI E DELL’ELEVATA…",
+   "ente": "Provincia di Cosenza",
+   "profilo": "Funzionario Amministrativo e/o Funzionario Amministrativo Contabile",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 3,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-12-18",
+   "contratto": "tempo indeterminato",
+   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n. 3 (tre) unità di personale dall’Area degli Istruttori nel p rofilo Funzionario Amministrativo e/o Amministrativo Contabile .",
+   "mansioni": "",
+   "titoliStudio": "9.1.2. sulla base delle esperienze dichiarate nelle domande di partecipazione e riportate nella  domanda nonché nei relativi curricula professionali:  a) esperienza maturata nell’Area di provenienza, anche a tempo determinato (punti 20);  b) titolo di studio posseduto (punti 20);  c) competenze professionali maturate e possedute, anche con riferimento alla formazione  acquisita nell’ambito lavorativo (punti…",
+   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/e7d3d3fb-5848-4b0a-9b36-63d0b497e0f1",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a29e998ac938467db896bca8630053d6",
+   "linkEnte": "",
+   "key": "inpa:a29e998ac938467db896bca8630053d6",
+   "primaVista": "2026-12-19",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:9f3d9d01ad134d95a3ac92c5440e9975",
+   "inpaId": "9f3d9d01ad134d95a3ac92c5440e9975",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 2 POSTI NELL’AREA DEGLI ISTRUTTORI - Profilo…",
+   "ente": "Provincia di Cosenza",
+   "profilo": "Istruttore Amministrativo",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2026-12-29",
+   "pubblicazione": "2026-12-18",
+   "contratto": "tempo indeterminato",
+   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n.2 (due) unità di personale dall’Area degli Operatori Esperti nel profilo Istruttore Amministrativo.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/97ffa5f6-7f56-4638-9125-f5e201f05193",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3d9d01ad134d95a3ac92c5440e9975",
+   "linkEnte": "https://www.provincia.cs.it/portale/",
+   "key": "inpa:9f3d9d01ad134d95a3ac92c5440e9975",
+   "primaVista": "2026-12-19",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
   },
   {
    "id": "inpa:a6413ab59b094f02b1530441e6b9055e",
@@ -2034,6 +2001,37 @@
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:25636f034dcd444098fbe9692212512b",
+   "inpaId": "25636f034dcd444098fbe9692212512b",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "COMUNE DI BOVA MARINA",
+   "ente": "Comune di Bova Marina - Settore Amministrativo",
+   "profilo": "ISTRUTTORE AMMINISTRATIVO (EX CAT. C)",
+   "sedi": [
+    "Calabria"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2026-12-31",
+   "pubblicazione": "2026-12-18",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "AVVISO PUBBLICO PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI PER LA COPERTURA DI N.2 POSTI DA INQUADRARE NELL'AREA DEGLI ISTRUTTORI (EX CAT. C) A TEMPO PIENO ED INDETERMINATO",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "REQUISITI SOGGETTIVI\nRelativamente al requisito dell’equivalenza si rinvia a quanto previsto  all’articolo 1, comma 4, del vigente Regolamento comunale a cui si fa espresso rinvio.",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/479f3a78-2d04-43a8-938b-a6fa35ed3739",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=25636f034dcd444098fbe9692212512b",
+   "linkEnte": "",
+   "key": "inpa:25636f034dcd444098fbe9692212512b",
+   "primaVista": "2026-12-19",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:e79b2f24d4b24118b97a4b199cd9385c",
