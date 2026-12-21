@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T10:57+00:00",
+ "aggiornato": "2026-12-21T13:18+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
@@ -7,147 +7,140 @@
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 49
+   "bandi": 48
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 14
+   "bandi": 15
   }
  },
- "totale": 105,
- "nuoviOggi": 1,
+ "totale": 107,
+ "nuoviOggi": 4,
  "bandi": [
   {
-   "id": "inpa:57a383b98b4e4982b41710df14f000e1",
-   "inpaId": "57a383b98b4e4982b41710df14f000e1",
+   "id": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
+   "inpaId": "28f91cdac5a241dbb8c531f0f69c814f",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO DI PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE AI SENSI DELL'ARTICOLO 13 DEL CCNL 23.02.2026 FUNZIONI LOCALI RISERVATA AL PERSONALE DEL COMUNE DI BENESTARE, PER LA COPERTURA DI N. 01 POSTO DI ISTRUTTORE AMMINISTRATIVO-CONTABILE NELL'AREA DEGLI ISTRUTTORI DA DESTINARE ALL’AREA…",
-   "ente": "Comune di Benestare",
-   "profilo": "ISTRUTTORE",
+   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
+   "ente": "Comune di Oriolo",
+   "profilo": "Funzionario",
    "sedi": [
-    "Calabria"
+    "Cosenza"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-19",
-   "contratto": "",
-   "descrizione": "AVVISO SELEZIONE PER LA PROGRESSIONE AD ISTRUTTORE - AI SENSI DELL'ART. 13 DEL CCNL EE LL 23.02.2026",
+   "scadenza": "2027-01-02",
+   "pubblicazione": "2026-12-18",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
    "mansioni": "",
    "titoliStudio": "",
-   "requisiti": "La medesima componente sostanziale non può produrre duplicazione di punteggio con la  valutazione dell’esperienza professionale o delle competenze disciplinata dall’articolo 29 e  dall’ Allegato A.\nLa medesima componente sostanziale non può essere utilizzata per produrre  duplicazione di punteggio tra il presente Allegato e la valutazione dell’esperienza  professionale o delle competenze di cui all’ Allegato A.",
+   "requisiti": "",
    "prove": "Per titoli",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/66153983-fd12-4393-9c29-00f8b1850dae",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57a383b98b4e4982b41710df14f000e1",
-   "linkEnte": "",
-   "key": "inpa:57a383b98b4e4982b41710df14f000e1",
-   "primaVista": "2026-12-20",
+   "linkBando": "",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28f91cdac5a241dbb8c531f0f69c814f",
+   "linkEnte": "https://www.comune.oriolo.cs.it/Home/DettaglioNews?IDNews=272568",
+   "key": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
+   "primaVista": "2026-12-21",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "cp:universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-3",
+   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-4",
    "fonti": [
     "ConcorsiPubblici"
    ],
-   "titolo": "Università «Mediterranea» di Reggio Calabria, 2 professori di prima fascia (annullamento concorso)",
-   "ente": "Università «Mediterranea» di Reggio Calabria",
-   "profilo": "professore di prima fascia",
+   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
+   "ente": "Università «Magna Graecia» di Catanzaro",
+   "profilo": "ricercatore",
    "sedi": [
-    "Reggio Calabria"
+    "Catanzaro"
    ],
    "nazionale": false,
    "posti": null,
-   "scadenza": "2026-12-20",
+   "scadenza": "2027-01-18",
    "pubblicazione": "",
-   "descrizione": "Annullamento dell'avviso di valutazione comparativa, per titoli e discussione pubblica, per la copertura di quattro posti di ricercatore a tempo determinato in tenure track, vari GSD. (GU n.90 del 20-11-2026)",
-   "link": "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-professore-di-prima-fascia-reggio-calabria-3",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 05/BIOS-11 - Farmacologia. (GU n.97 del 18-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-4",
    "inpaId": null,
-   "contratto": "tempo indeterminato",
-   "mansioni": "",
+   "contratto": "tempo determinato",
+   "mansioni": "b. Il dato è trattato per la gestione del contenzio so e per le attività di recupero crediti dell'Università verso personale, studenti e soggetti terzi.\ne. Gestione delle procedure selettive e/o concorsuali per il reclutamento, attività didattica e similari, collaborazioni, ricerca;",
    "titoliStudio": "Dottorato di ricerca",
-   "requisiti": "",
-   "prove": "",
-   "candidatura": "",
-   "linkBando": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2026-0"
-   ],
-   "key": "t:universita mediterranea di reggio calabr|2026-12-20|",
-   "primaVista": "2026-11-23",
+   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• Titolo di Dottore di Ricerca coerente con il BIOS-11/A Farmacologia; \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato nell’ambito di un progetto integralmente finanziato con risorse a valere sul PNRR. \nAi fini della partecipazione alla presente procedura, la…",
+   "prove": "Discussione pubblica.",
+   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1793-2026 dalle ore 00:00 del 18.12.2026 alle ore 23:59 del 18.01.2027.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/informativa-trattamento-dati-personali-2-1-1-5.pdf",
+   "key": "t:universita magna graecia di catanzaro|2027-01-18|",
+   "primaVista": "2026-12-21",
    "entiMonitorati": [
-    "Università Mediterranea di Reggio Calabria"
+    "Università Magna Graecia di Catanzaro"
    ],
    "categoria": "istruzione"
   },
   {
-   "id": "inpa:bcfb21ec6e224851ba73ddbaf768f2d3",
-   "inpaId": "bcfb21ec6e224851ba73ddbaf768f2d3",
+   "id": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
+   "inpaId": "6125bb6e1dfe42e5b749b34ed72f7793",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVIO DELLA PROCEDURA DI STABILIZZAZIONE, AI SENSI DELL'ART. 3, COMMA 5, DEL DECRETO-LEGGE 22 APRILE 2023, N. 44, CONVERTITO CON MODIFICAZIONI DALLA LEGGE 21 GIUGNO 2023, N. 74, PER L'ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI) DI N. 2 UNITÀ DI PERSONALE NON DIRIGENZIALE –…",
-   "ente": "Comune di Filadelfia",
-   "profilo": "esecutore/cuoco",
+   "titolo": "Comune di Vibo Valentia - Selezione pubblica per titoli ed esami, per la copertura a tempo indeterminato e pieno di n. 1 (uno) posto di Istruttore di Polizia Locale - Area degli Istruttori (ex cat. C1), comparto Funzioni Locali",
+   "ente": "Comune di Vibo Valentia",
+   "profilo": "AGENTE POLIZIA LOCALE \"ISTRUTTORE\"",
    "sedi": [
-    "Calabria"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-21",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "https://www.comune.filadelfia.vv.it/",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "LEGGE",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/53cd5811-a860-420b-8493-30934e0309e5",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bcfb21ec6e224851ba73ddbaf768f2d3",
-   "linkEnte": "https://www.comune.filadelfia.vv.it/",
-   "key": "inpa:bcfb21ec6e224851ba73ddbaf768f2d3",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:aa4cd226c1e04459924575c96eaa567b",
-   "inpaId": "aa4cd226c1e04459924575c96eaa567b",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI UN POSTO, A TEMPO PIENO E INDETERMINATO, DI N.1 UNITA’ AREA DEGLI ISTRUTTORI - CCNL FUNZIONI LOCALI - DA DESTINARE AL SERVIZIO AFFARI GENERALI",
-   "ente": "Comune di Mesoraca",
-   "profilo": "istruttore amministrativo",
-   "sedi": [
-    "Crotone"
+    "Vibo Valentia"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-21",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Il Comune di Mesoraca (Crotone) bandisce un concorso pubblico, per soli esami, per l'assunzione a tempo pieno e indeterminato di 1 istruttore amministrativo, area degli istruttori, da assegnare al Servizio Affari Generali.\nServono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici. Sono previste una prova scritta e una prova orale, con un'eventuale preselezione a quiz. Il bando è subordinato all'esito negativo della procedura di mobilità dell'art. 34 bis e viene revocato se il posto è coperto in quel modo.",
-   "mansioni": "PRINCIPALI COMPITI E MANSIONI\nL'istruttore amministrativo svolge attività istruttorie, preparatorie e propositive in  campo amministrativo, svolge attività di ricerca, studio ed elaborazione di dati in  funzione della gestione delle pr atiche relative agli affari generali e la definizione degli  obiettivi.",
-   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici.",
-   "requisiti": "Oltre ai requisiti generali di cui sopra, i candidati devono essere in possesso dei seguenti requisiti specifici:\n1. essere in possesso di un diploma di scuola media superiore;\n2. Conoscenza dei sistemi applicativi informatici;\n3. Conoscenza della lingua inglese.",
-   "prove": "Preselezione \nNel caso in cui il numero delle domande sia superiore a 20, viene prevista fin da ora la facoltà di svolgere una preselezione. Tale prova preselettiva consisterà nella risoluzione, in un tempo predeterminato, di un test basato su quesiti (da un minimo di 10 ad un massimo di 30) a…",
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Selezione pubblica per titoli ed esami, per la copertura a tempo indeterminato e pieno di n. 1 (uno) posto di Istruttore di Polizia Locale - Area degli Istruttori (ex cat. C1), comparto Funzioni Locali, con impegnativa oraria a 36 ore settimanali, presso il Comune di Vibo Valentia - Corpo di Polizia Locale”.",
+   "mansioni": "Elementi di Diritto e Procedura Penale, con particolare riferimento agli atti e all’attività di Polizia\nNorme sulla Circolazione Stradale e attività di infortunistica stradale;\nIl conferimento dei dati personali è obbligatorio per consentire lo svolgimento delle attività di selezione,  l’instaurazione e la gestione del rapporto di lavoro.",
+   "titoliStudio": "l. godimento dei diritti civili e politici negli stati di appartenenza o di provenienza;  m. possesso, fatta eccezione della titolarità della cittadinanza italiana, di tutti gli altri requisiti previsti per  i cittadini della Repubblica (requisiti generali, titolo di studio, requisiti specifici indicati dal bando).\n− il titolo di studio posseduto con l’indicazione della data in cui è stato conseguito e…",
+   "requisiti": "REQUISITI PER L'AMMISSIONE ALLA SELEZIONE\nREQUISITI PER I CITTADINI DEGLI STATI MEMBRI DELL'UNIONE EUROPEA AMMESSI PER\nl. godimento dei diritti civili e politici negli stati di appartenenza o di provenienza;  m. possesso, fatta eccezione della titolarità della cittadinanza italiana, di tutti gli altri requisiti previsti per  i cittadini della Repubblica (requisiti generali, titolo di studio, requisiti specifici indicati dal bando).\nTali requisiti devono essere posseduti alla data di scadenz a del termine utile per la presentazione della  domanda di ammissione alla selezione.\nIl possesso dei requisiti sopra elencati dovrà essere…",
+   "prove": "Per titoli e esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20istruttore.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aa4cd226c1e04459924575c96eaa567b",
-   "linkEnte": "https://www.comune.mesoraca.kr.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-mesoraca/"
+   "linkBando": "https://portale.inpa.gov.it/api/media/0f8913c8-b0f5-4163-8751-fc6befb6b503",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6125bb6e1dfe42e5b749b34ed72f7793",
+   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=24195&anno=2026&idsezione=70&permalink",
+   "key": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
+   "primaVista": "2026-12-21",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
-   "key": "inpa:aa4cd226c1e04459924575c96eaa567b",
-   "primaVista": "2026-12-11",
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:86cbd80054204af29462cba100afce62",
+   "inpaId": "86cbd80054204af29462cba100afce62",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONFERIMENTO DI INCARICO A TEMPO DETERMINATO e PART TIME (18 ORE) DI RESPONSABILE AREA FINANZIARIA EX ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 E SS.MM.II. (FUNZIONARIO – EX CAT. D)",
+   "ente": "Comune di Fabrizia",
+   "profilo": "RESPONSABILE AREA FINANZIARIA",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-21",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Posto di funzionario di elevata qualificazione per Responsabile Area Finanziaria",
+   "mansioni": "comprovata esperienza professionale nell'ambito del Settore Economico -Finanziario derivante dall'aver  esercitato, presso enti locali o loro società partecipate attività di lavoro dipendente o attività di  collaborazione equivalente, anche di natura autonoma, o attività di consulente esperto;",
+   "titoliStudio": "Titolo di studio:\nDiploma di laurea (DL) conseguito secondo l’ordinamento didattico previgente al regolamento di cui al  decreto del Ministro dell’università e della ricerca scientifica e tecnologica 3 novembre 1999, n. 509 in\nLa dichiarazione  del possesso di un titolo di studio equipollente ad uno di quelli sopra elencati deve riportare anche gli  estremi della norma che stabilisce l’equipollenza.",
+   "requisiti": "Possono presentare la propria candidatura i soggetti in possesso dei seguenti requisiti generali e  specifici.\nRequisiti generali:\netà non inferiore agli anni 18 e non superiore a quella prevista come limite massimo dalle norme vigenti  per il collocamento a riposo;\ncittadinanza italiana, ai sensi del D.P.C.M. 7 febbraio 1994 n. 174 art. 1 co.1;\ngodimento dei diritti civili e politici;",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/6b2be6db-a079-42bc-9081-b17a1cf41e4c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86cbd80054204af29462cba100afce62",
+   "linkEnte": "https://servizi.comune.fabrizia.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=2",
+   "key": "inpa:86cbd80054204af29462cba100afce62",
+   "primaVista": "2026-12-21",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -185,6 +178,40 @@
    "primaVista": "2026-11-19",
    "entiMonitorati": [],
    "categoria": "altro"
+  },
+  {
+   "id": "cp:comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Comune di Mesoraca, 1 istruttore amministrativo",
+   "ente": "Comune di Mesoraca",
+   "profilo": "istruttore amministrativo",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-21",
+   "pubblicazione": "",
+   "descrizione": "Il Comune di Mesoraca (Crotone) bandisce un concorso pubblico, per soli esami, per l'assunzione a tempo pieno e indeterminato di 1 istruttore amministrativo, area degli istruttori, da assegnare al Servizio Affari Generali.\nServono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici. Sono previste una prova scritta e una prova orale, con un'eventuale preselezione a quiz. Il bando è subordinato all'esito negativo della procedura di mobilità dell'art. 34 bis e viene revocato se il posto è coperto in quel modo.",
+   "link": "https://www.concorsipubblici.com/comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
+   "inpaId": "aa4cd226c1e04459924575c96eaa567b",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "mansioni": "PRINCIPALI COMPITI E MANSIONI\nL'istruttore amministrativo svolge attività istruttorie, preparatorie e propositive in  campo amministrativo, svolge attività di ricerca, studio ed elaborazione di dati in  funzione della gestione delle pr atiche relative agli affari generali e la definizione degli  obiettivi.",
+   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici.",
+   "requisiti": "Oltre ai requisiti generali di cui sopra, i candidati devono essere in possesso dei seguenti requisiti specifici:\n1. essere in possesso di un diploma di scuola media superiore;\n2. Conoscenza dei sistemi applicativi informatici;\n3. Conoscenza della lingua inglese.",
+   "prove": "Preselezione \nNel caso in cui il numero delle domande sia superiore a 20, viene prevista fin da ora la facoltà di svolgere una preselezione. Tale prova preselettiva consisterà nella risoluzione, in un tempo predeterminato, di un test basato su quesiti (da un minimo di 10 ad un massimo di 30) a…",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20istruttore.pdf",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-mesoraca/"
+   ],
+   "key": "inpa:aa4cd226c1e04459924575c96eaa567b",
+   "primaVista": "2026-12-11",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:7e7816eea7de4cbe9771b26cf336962a",
@@ -1586,6 +1613,37 @@
    "categoria": "calabria"
   },
   {
+   "id": "inpa:57a383b98b4e4982b41710df14f000e1",
+   "inpaId": "57a383b98b4e4982b41710df14f000e1",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE AI SENSI DELL'ARTICOLO 13 DEL CCNL 23.02.2026 FUNZIONI LOCALI RISERVATA AL PERSONALE DEL COMUNE DI BENESTARE, PER LA COPERTURA DI N. 01 POSTO DI ISTRUTTORE AMMINISTRATIVO-CONTABILE NELL'AREA DEGLI ISTRUTTORI DA DESTINARE ALL’AREA…",
+   "ente": "Comune di Benestare",
+   "profilo": "ISTRUTTORE",
+   "sedi": [
+    "Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-12-19",
+   "contratto": "",
+   "descrizione": "AVVISO SELEZIONE PER LA PROGRESSIONE AD ISTRUTTORE - AI SENSI DELL'ART. 13 DEL CCNL EE LL 23.02.2026",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "La medesima componente sostanziale non può produrre duplicazione di punteggio con la  valutazione dell’esperienza professionale o delle competenze disciplinata dall’articolo 29 e  dall’ Allegato A.\nLa medesima componente sostanziale non può essere utilizzata per produrre  duplicazione di punteggio tra il presente Allegato e la valutazione dell’esperienza  professionale o delle competenze di cui all’ Allegato A.",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/66153983-fd12-4393-9c29-00f8b1850dae",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57a383b98b4e4982b41710df14f000e1",
+   "linkEnte": "",
+   "key": "inpa:57a383b98b4e4982b41710df14f000e1",
+   "primaVista": "2026-12-20",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:a933a8db82124baa93bb32b05b9060de",
    "inpaId": "a933a8db82124baa93bb32b05b9060de",
    "fonti": [
@@ -1619,41 +1677,6 @@
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "calabria"
-  },
-  {
-   "id": "inpa:44aba9041e544444a59d4a51a902466f",
-   "inpaId": "44aba9041e544444a59d4a51a902466f",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
-   "ente": "Comune di Oriolo",
-   "profilo": "collaboratore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
-   "mansioni": "",
-   "titoliStudio": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nPer qualsiasi laurea",
-   "requisiti": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nConoscenza dell'uso degli strumenti e delle applicazioni informatiche più diffuse di Windows, Office, Posta elettronica, Internet, ecc.",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20STAFF_001.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=44aba9041e544444a59d4a51a902466f",
-   "linkEnte": "https://www.comune.oriolo.cs.it/Default.aspx",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-oriolo-concorso-collaboratore-cosenza-2026"
-   ],
-   "key": "inpa:44aba9041e544444a59d4a51a902466f",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
   },
   {
    "id": "inpa:98cf3e58bfce47c591cd080e071b32d5",
@@ -2001,6 +2024,36 @@
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "cp:comune-di-oriolo-concorso-collaboratore-cosenza-2026",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Comune di Oriolo, 1 collaboratore",
+   "ente": "Comune di Oriolo",
+   "profilo": "collaboratore",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-30",
+   "pubblicazione": "",
+   "descrizione": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l’ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore – Cat. D1",
+   "link": "https://www.concorsipubblici.com/comune-di-oriolo-concorso-collaboratore-cosenza-2026",
+   "inpaId": "44aba9041e544444a59d4a51a902466f",
+   "contratto": "tempo determinato",
+   "mansioni": "",
+   "titoliStudio": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nPer qualsiasi laurea",
+   "requisiti": "Diploma di laurea vecchio ordinamento, laurea specialistica o laurea magistrale;\nConoscenza dell'uso degli strumenti e delle applicazioni informatiche più diffuse di Windows, Office, Posta elettronica, Internet, ecc.",
+   "prove": "",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20STAFF_001.pdf",
+   "key": "inpa:44aba9041e544444a59d4a51a902466f",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:25636f034dcd444098fbe9692212512b",
@@ -2659,6 +2712,7 @@
    "id": "inpa:4600acd5c77b4bfd83463bd321d5874f",
    "inpaId": "4600acd5c77b4bfd83463bd321d5874f",
    "fonti": [
+    "Concorsando",
     "inPA"
    ],
    "titolo": "Selezione pubblica ex art. 110, comma 1, D.Lgs. 267/2000 per un Funzionario amministrativo a tempo determinato e parziale (18 ore settimanali), Area dei Funzionari e dell’Elevata Qualificazione, responsabile del Settore 1",
@@ -2672,15 +2726,18 @@
    "scadenza": "2027-01-06",
    "pubblicazione": "2026-12-18",
    "contratto": "tempo determinato, part time",
-   "descrizione": "Selezione pubblica ex art. 110, comma 1, D.Lgs. 267/2000 per un Funzionario amministrativo a tempo determinato e parziale (18 ore settimanali), Area dei Funzionari e dell’Elevata Qualificazione, responsabile del Settore 1",
+   "descrizione": "Il Comune di Castiglione Cosentino (Cosenza) indice una selezione pubblica comparativa, ai sensi dell'art. 110, comma 1, del TUEL, per un incarico di funzionario amministrativo responsabile del Settore 1 (Amministrativo, Vigilanza, Servizi demografici e Transizione digitale), nell'Area dei funzionari e dell'elevata qualificazione. Il contratto è a tempo determinato di 12 mesi, comunque non oltre il mandato del Sindaco, e a tempo parziale di 18 ore settimanali.\nServe una laurea di qualsiasi classe, triennale, specialistica, magistrale o del vecchio ordinamento, con almeno 24 mesi di…",
    "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per colloquio",
+   "titoliStudio": "Serve una laurea di qualsiasi classe, triennale, specialistica, magistrale o del vecchio ordinamento, con almeno 24 mesi di esperienza nelle pubbliche amministrazioni e una comprovata esperienza pluriennale nelle materie dell'incarico.",
+   "requisiti": "Serve una laurea di qualsiasi classe, triennale, specialistica, magistrale o del vecchio ordinamento, con almeno 24 mesi di esperienza nelle pubbliche amministrazioni e una comprovata esperienza pluriennale nelle materie dell'incarico.",
+   "prove": "Serve una laurea di qualsiasi classe, triennale, specialistica, magistrale o del vecchio ordinamento, con almeno 24 mesi di esperienza nelle pubbliche amministrazioni e una comprovata esperienza pluriennale nelle materie dell'incarico.\nLa selezione valuta i curricula e prevede un colloquio con la…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
    "linkBando": "https://portale.inpa.gov.it/api/media/4a1f7c31-4607-49e6-a487-0bfcb62b2c42",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4600acd5c77b4bfd83463bd321d5874f",
    "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-amministrativo-presso-il-comune-di-castiglione-cosentino/"
+   ],
    "key": "inpa:4600acd5c77b4bfd83463bd321d5874f",
    "primaVista": "2026-12-18",
    "entiMonitorati": [],
@@ -3149,6 +3206,7 @@
    "id": "inpa:29832283f539444fbf74e5aeda13fbc4",
    "inpaId": "29832283f539444fbf74e5aeda13fbc4",
    "fonti": [
+    "Concorsando",
     "inPA"
    ],
    "titolo": "Concorso pubblico, per titoli ed esami, per n. 1 unità di personale da inquadrare nell'Area dei Funzionari, Settore Tecnico Informatico a tempo pieno e indeterminato, profilo: statistica ed elaborazione dati riferiti ai sistemi di valutazione e assicurazione della qualità del sistema universitario",
@@ -3162,15 +3220,18 @@
    "scadenza": "2027-01-17",
    "pubblicazione": "2026-12-18",
    "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "È indetto un Concorso pubblico, per titoli ed esami, per la costituzione di un rapporto di lavoro a tempo indeterminato per n. 1 unità di personale da inquadrare nell'Area dei Funzionari, Settore Tecnico profilo: statistica ed elaborazione dati riferiti ai sistemi di valutazione e assicurazione della qualità del sistema universitario - cod. selezione UNIRC_1_2026.",
+   "descrizione": "L'Università degli Studi Mediterranea di Reggio Calabria indice un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato nell'Area dei funzionari, Settore Tecnico Informatico, con profilo di statistica ed elaborazione dati riferiti ai sistemi di valutazione e assicurazione della qualità del sistema universitario (codice UNIRC_08_2026). Il concorso prevede una frazione di riserva per i volontari delle Forze Armate e per il servizio civile.\nÈ richiesta una laurea. Le prove sono una prova scritta, sulla specifica professionalità, e una prova orale, con accertamento…",
    "mansioni": "Il profilo professionale ricercato deve possedere le competenze e svolgere le attività di seguito specificate:\nAttività da svolgere",
-   "titoliStudio": "Per l’ammissione è richiesto il possesso del Titolo di studio come appresso specificato:\nTitolo di studio conseguito all’estero.\nI candidati in possesso di un titolo di studio conseguito all’estero sono ammessi al concorso con riserva e, nel caso  risultino vincitori della presente procedura, hanno l'onere, a pena di decadenza, di presentare istanza di  riconoscimento entro quindici giorni dalla pubblicazione della…",
+   "titoliStudio": "È richiesta una laurea.",
    "requisiti": "−Conoscenza della lingua inglese\n−Collaborazione all’analisi e definizione di requisiti e specifiche per la progettazione e la manutenzione dei datamart a supporto del Data Warehouse di Ateneo per la creazione della reportistica all’interno del Cruscotto di Ateneo.",
-   "prove": "Per titoli e esami",
+   "prove": "L'Università degli Studi Mediterranea di Reggio Calabria indice un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato nell'Area dei funzionari, Settore Tecnico Informatico, con profilo di statistica ed elaborazione dati riferiti ai sistemi di valutazione e…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
    "linkBando": "https://portale.inpa.gov.it/api/media/bbf289fd-14d5-48c4-9d8c-1e5e2e7ab05b",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=29832283f539444fbf74e5aeda13fbc4",
    "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-tecnico-informatico-per-statistica-ed-elaborazione-dati-presso-luniversita-mediterranea-di-reggio-calabria/"
+   ],
    "key": "inpa:29832283f539444fbf74e5aeda13fbc4",
    "primaVista": "2026-12-18",
    "entiMonitorati": [
