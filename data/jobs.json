@@ -1,217 +1,223 @@
 {
- "aggiornato": "2026-12-21T13:18+00:00",
+ "aggiornato": "2026-12-22T12:51+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 96
+   "bandi": 100
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 48
+   "bandi": 47
   },
   "Concorsando": {
    "ok": true,
    "bandi": 15
   }
  },
- "totale": 107,
- "nuoviOggi": 4,
+ "totale": 110,
+ "nuoviOggi": 6,
  "bandi": [
   {
-   "id": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
-   "inpaId": "28f91cdac5a241dbb8c531f0f69c814f",
+   "id": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
+   "inpaId": "ad0d80dd18e84e098bac71aa5e393b55",
    "fonti": [
     "inPA"
    ],
-   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
-   "ente": "Comune di Oriolo",
-   "profilo": "Funzionario",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-02",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28f91cdac5a241dbb8c531f0f69c814f",
-   "linkEnte": "https://www.comune.oriolo.cs.it/Home/DettaglioNews?IDNews=272568",
-   "key": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
-   "primaVista": "2026-12-21",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-4",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
-   "ente": "Università «Magna Graecia» di Catanzaro",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2027-01-18",
-   "pubblicazione": "",
-   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 05/BIOS-11 - Farmacologia. (GU n.97 del 18-12-2026)",
-   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-4",
-   "inpaId": null,
-   "contratto": "tempo determinato",
-   "mansioni": "b. Il dato è trattato per la gestione del contenzio so e per le attività di recupero crediti dell'Università verso personale, studenti e soggetti terzi.\ne. Gestione delle procedure selettive e/o concorsuali per il reclutamento, attività didattica e similari, collaborazioni, ricerca;",
-   "titoliStudio": "Dottorato di ricerca",
-   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• Titolo di Dottore di Ricerca coerente con il BIOS-11/A Farmacologia; \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato nell’ambito di un progetto integralmente finanziato con risorse a valere sul PNRR. \nAi fini della partecipazione alla presente procedura, la…",
-   "prove": "Discussione pubblica.",
-   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1793-2026 dalle ore 00:00 del 18.12.2026 alle ore 23:59 del 18.01.2027.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/informativa-trattamento-dati-personali-2-1-1-5.pdf",
-   "key": "t:universita magna graecia di catanzaro|2027-01-18|",
-   "primaVista": "2026-12-21",
-   "entiMonitorati": [
-    "Università Magna Graecia di Catanzaro"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
-   "inpaId": "6125bb6e1dfe42e5b749b34ed72f7793",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Comune di Vibo Valentia - Selezione pubblica per titoli ed esami, per la copertura a tempo indeterminato e pieno di n. 1 (uno) posto di Istruttore di Polizia Locale - Area degli Istruttori (ex cat. C1), comparto Funzioni Locali",
-   "ente": "Comune di Vibo Valentia",
-   "profilo": "AGENTE POLIZIA LOCALE \"ISTRUTTORE\"",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-20",
-   "pubblicazione": "2026-12-21",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Selezione pubblica per titoli ed esami, per la copertura a tempo indeterminato e pieno di n. 1 (uno) posto di Istruttore di Polizia Locale - Area degli Istruttori (ex cat. C1), comparto Funzioni Locali, con impegnativa oraria a 36 ore settimanali, presso il Comune di Vibo Valentia - Corpo di Polizia Locale”.",
-   "mansioni": "Elementi di Diritto e Procedura Penale, con particolare riferimento agli atti e all’attività di Polizia\nNorme sulla Circolazione Stradale e attività di infortunistica stradale;\nIl conferimento dei dati personali è obbligatorio per consentire lo svolgimento delle attività di selezione,  l’instaurazione e la gestione del rapporto di lavoro.",
-   "titoliStudio": "l. godimento dei diritti civili e politici negli stati di appartenenza o di provenienza;  m. possesso, fatta eccezione della titolarità della cittadinanza italiana, di tutti gli altri requisiti previsti per  i cittadini della Repubblica (requisiti generali, titolo di studio, requisiti specifici indicati dal bando).\n− il titolo di studio posseduto con l’indicazione della data in cui è stato conseguito e…",
-   "requisiti": "REQUISITI PER L'AMMISSIONE ALLA SELEZIONE\nREQUISITI PER I CITTADINI DEGLI STATI MEMBRI DELL'UNIONE EUROPEA AMMESSI PER\nl. godimento dei diritti civili e politici negli stati di appartenenza o di provenienza;  m. possesso, fatta eccezione della titolarità della cittadinanza italiana, di tutti gli altri requisiti previsti per  i cittadini della Repubblica (requisiti generali, titolo di studio, requisiti specifici indicati dal bando).\nTali requisiti devono essere posseduti alla data di scadenz a del termine utile per la presentazione della  domanda di ammissione alla selezione.\nIl possesso dei requisiti sopra elencati dovrà essere…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/0f8913c8-b0f5-4163-8751-fc6befb6b503",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6125bb6e1dfe42e5b749b34ed72f7793",
-   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=24195&anno=2026&idsezione=70&permalink",
-   "key": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
-   "primaVista": "2026-12-21",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:86cbd80054204af29462cba100afce62",
-   "inpaId": "86cbd80054204af29462cba100afce62",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "CONFERIMENTO DI INCARICO A TEMPO DETERMINATO e PART TIME (18 ORE) DI RESPONSABILE AREA FINANZIARIA EX ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 E SS.MM.II. (FUNZIONARIO – EX CAT. D)",
-   "ente": "Comune di Fabrizia",
-   "profilo": "RESPONSABILE AREA FINANZIARIA",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-21",
-   "pubblicazione": "2026-12-21",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Posto di funzionario di elevata qualificazione per Responsabile Area Finanziaria",
-   "mansioni": "comprovata esperienza professionale nell'ambito del Settore Economico -Finanziario derivante dall'aver  esercitato, presso enti locali o loro società partecipate attività di lavoro dipendente o attività di  collaborazione equivalente, anche di natura autonoma, o attività di consulente esperto;",
-   "titoliStudio": "Titolo di studio:\nDiploma di laurea (DL) conseguito secondo l’ordinamento didattico previgente al regolamento di cui al  decreto del Ministro dell’università e della ricerca scientifica e tecnologica 3 novembre 1999, n. 509 in\nLa dichiarazione  del possesso di un titolo di studio equipollente ad uno di quelli sopra elencati deve riportare anche gli  estremi della norma che stabilisce l’equipollenza.",
-   "requisiti": "Possono presentare la propria candidatura i soggetti in possesso dei seguenti requisiti generali e  specifici.\nRequisiti generali:\netà non inferiore agli anni 18 e non superiore a quella prevista come limite massimo dalle norme vigenti  per il collocamento a riposo;\ncittadinanza italiana, ai sensi del D.P.C.M. 7 febbraio 1994 n. 174 art. 1 co.1;\ngodimento dei diritti civili e politici;",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6b2be6db-a079-42bc-9081-b17a1cf41e4c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86cbd80054204af29462cba100afce62",
-   "linkEnte": "https://servizi.comune.fabrizia.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=2",
-   "key": "inpa:86cbd80054204af29462cba100afce62",
-   "primaVista": "2026-12-21",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:036853c3ae4749a094921f3b6919284b",
-   "inpaId": "036853c3ae4749a094921f3b6919284b",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "BANDO PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO, DELLA DURATA DI 6 (SEI) MESI, TRAMITE SELEZIONE PUBBLICA PER TITOLI E COLLOQUIO, NELL’AMBITO DEL PROGETTO DI RICERCA “NOVIXGEN\"- NUOVE PROSPETTIVE DI SVILUPPO PER L’OLIVICOLTURA ITALIANA ATTRAVERSO LA VALORIZZAZIONE DELLA BIODIVERSITÀ E LA…",
-   "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
-   "profilo": "ricercatore",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-21",
-   "pubblicazione": "2026-11-19",
-   "contratto": "tempo determinato",
-   "descrizione": "Conferimento di n. 1 borsa di studio, della durata di 6 (sei) mesi, tramite selezione pubblica per titoli e colloquio, nell’ambito del progetto di ricerca “NOVIXGEN - Nuove prospettive di sviluppo per l’olivicoltura italiana attraverso la valorizzazione della biodiversità e la selezione di materiale genetico d’olivo tollerante/resistente a xylella fastidiosa e azioni mirate a prevenire il possibile impatto sulla viticoltura” – (Decreto MUR n. 0664890 del 29/12/2022) con scadenza fissata al 31/12/2027, per lo svolgimento di attività di ricerca sulla tematica “Selezione di geni candidati…",
-   "mansioni": "ATTIVITÀ DI RICERCA SULLA TEMATICA “SELEZIONE DI GENI CANDIDATI COINVOLTI\nI settori di riferimento nel cui ambito si svolgerà l’attività di ricerca sono: Area 05 - Scienze Biologiche\nLe attività da svolgere saranno le seguenti:",
-   "titoliStudio": "Titolo di studio\nLM-69 Scienze e tecnologie agrarie,\nLM-7 Biotecnologie agrarie,\nScienze Biologiche \nBiotecnologie \nFarmacia",
-   "requisiti": "Titolo di studio\n• LM-6 Biologia,\n• LM-69 Scienze e tecnologie agrarie,\n• LM-7 Biotecnologie agrarie,\n• LM-8 Biotecnologie industriali,\n• LM-60 Scienze della natura,\n• LM-13 Farmacia e farmacia industriale.\nSono altresì ammesse le Lauree Specialistiche (LS) e i Diplomi di Laurea (DL) equiparati, ai sensi del Decreto Interministeriale 9 luglio 2009, alle suddette Lauree di secondo livello (LM), nonché i titoli dichiarati equipollenti ai medesimi ai sensi della normativa vigente.",
-   "prove": "Colloquio.\nLe attività da svolgere saranno le seguenti:\n• Estrazione di acidi nucleici da materiale fogliare di olivo\n• Studi di espressione genica\n• Elaborazione statistica dei dati.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/prot.%20n.%200081692%20del%2019.11.2026%20Bando%20Borsa%20di%20studio%20cod.%20BS_NOVIXGEN_OFA_RENDE_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=036853c3ae4749a094921f3b6919284b",
-   "linkEnte": "https://www.crea.gov.it/borse-di-studio-e-contratti-incarichi-di-ricerca",
-   "altriLink": [
-    "https://www.concorsipubblici.com/consiglio-la-ricerca-agricoltura-e-lanalisi-delleconomia-agraria-borsa-di-studio-ricercatore-1"
-   ],
-   "key": "inpa:036853c3ae4749a094921f3b6919284b",
-   "primaVista": "2026-11-19",
-   "entiMonitorati": [],
-   "categoria": "altro"
-  },
-  {
-   "id": "cp:comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Comune di Mesoraca, 1 istruttore amministrativo",
-   "ente": "Comune di Mesoraca",
-   "profilo": "istruttore amministrativo",
+   "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER FORMAZIONE GRADUATORIA DI DISPONIBILITA’ PER CONFERIMENTO INCARICHI, A TEMPO DETERMINATO, PER DIRIGENTE MEDICO – DISCIPLINA NEONATOLOGIA - TIN.",
+   "ente": "Azienda Sanitaria Provinciale Crotone",
+   "profilo": "DIRIGENTE MEDICO - DISCIPLINA NEONATOLOGIA - TIN",
    "sedi": [
     "Crotone"
    ],
    "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-21",
-   "pubblicazione": "",
-   "descrizione": "Il Comune di Mesoraca (Crotone) bandisce un concorso pubblico, per soli esami, per l'assunzione a tempo pieno e indeterminato di 1 istruttore amministrativo, area degli istruttori, da assegnare al Servizio Affari Generali.\nServono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici. Sono previste una prova scritta e una prova orale, con un'eventuale preselezione a quiz. Il bando è subordinato all'esito negativo della procedura di mobilità dell'art. 34 bis e viene revocato se il posto è coperto in quel modo.",
-   "link": "https://www.concorsipubblici.com/comune-di-mesoraca-concorso-istruttore-amministrativo-crotone-2026",
-   "inpaId": "aa4cd226c1e04459924575c96eaa567b",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "mansioni": "PRINCIPALI COMPITI E MANSIONI\nL'istruttore amministrativo svolge attività istruttorie, preparatorie e propositive in  campo amministrativo, svolge attività di ricerca, studio ed elaborazione di dati in  funzione della gestione delle pr atiche relative agli affari generali e la definizione degli  obiettivi.",
-   "titoliStudio": "Servono il diploma di scuola secondaria di secondo grado e la patente di guida B, oltre alla conoscenza dell'inglese e dei sistemi informatici.",
-   "requisiti": "Oltre ai requisiti generali di cui sopra, i candidati devono essere in possesso dei seguenti requisiti specifici:\n1. essere in possesso di un diploma di scuola media superiore;\n2. Conoscenza dei sistemi applicativi informatici;\n3. Conoscenza della lingua inglese.",
-   "prove": "Preselezione \nNel caso in cui il numero delle domande sia superiore a 20, viene prevista fin da ora la facoltà di svolgere una preselezione. Tale prova preselettiva consisterà nella risoluzione, in un tempo predeterminato, di un test basato su quesiti (da un minimo di 10 ad un massimo di 30) a…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20istruttore.pdf",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-mesoraca/"
+   "posti": 1,
+   "scadenza": "2027-01-05",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "Si porta a conoscenza che questa Azienda Sanitaria Provinciale, con deliberazione n. 662 del 18/12/2026, ha approvato l’indizione del presente Avviso Pubblico per procedere alla formazione di una graduatoria di disponibilità di personale appartenente al profilo professionale di Dirigente Medico – Disciplina Neonatologia - TIN, per il conferimento di incarichi a tempo determinato e a tempo pieno, con rapporto esclusivo, per comprovate esigenze di carattere esclusivamente temporaneo o eccezionale, quali i casi di sostituzione di personale assente con diritto alla conservazione del posto, di…",
+   "mansioni": "Il colloquio verterà sulle materie inerenti alla disciplina a selezione nonché sui  compiti connessi alla funzione da conferire.",
+   "titoliStudio": "Diploma di Laurea in Medicina e Chirurgia;\nSpecializzazione nella disciplina oggetto dell’Avviso ovvero in disciplina equipollente o affine ai sensi di legge;\nSono ammessi, altresì, i candidati medici regolarmente iscritti a partire dal secondo anno del corso di formazione specialistica, con la precisazione che verranno collocati in graduatoria separata e che potranno essere eventualmente assunti subordinatamente…",
+   "requisiti": "REQUISITI DI AMMISSIONE\nREQUISITI GENERALI\nPossono partecipare all’avviso coloro che possiedono i seguenti requisiti:\n idoneità fisica all'impiego: l’accertamento della idoneità fisica all'impiego  sarà effettuata a cura dell'Azienda Sanitaria Provinciale di Crotone, prima  della immissione in servizio.\nREQUISITI SPECIFICI",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/70f3d9ad-e3ae-4628-bee5-03a68a508d25",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ad0d80dd18e84e098bac71aa5e393b55",
+   "linkEnte": "www.asp.crotone.it",
+   "key": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "ASP Crotone"
    ],
-   "key": "inpa:aa4cd226c1e04459924575c96eaa567b",
-   "primaVista": "2026-12-11",
+   "categoria": "sanita"
+  },
+  {
+   "id": "inpa:30e9b6cc19fe45e8b530a86807859438",
+   "inpaId": "30e9b6cc19fe45e8b530a86807859438",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia Aeronautica Militare 2027",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 150,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-22",
+   "contratto": "",
+   "descrizione": "Concorso, per esami, per l’ammissione di 150 (centocinquanta) Allievi alla prima classe dei corsi regolari dell’Accademia Aeronautica.",
+   "mansioni": "Sul portale del reclutamento (da ora portale inPA), raggiungibile all’indirizzo www.inpa.gov.it,  verrà pubblicato il presente bando di concorso, i ter mini per la presentazione delle domande, il  reindirizzamento al portale di concorsi on -line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel portale inPA, inoltre, potranno anc he essere inserite ulteriori  informazioni comprese…",
+   "titoliStudio": "I predetti vincitori non potranno far valere gli esami universitari sostenuti  prima dell’ammissione ai corsi d’Accademia ai fini del conseguimento dell a laurea/laurea  magistrale prevista al termine del ciclo formativo.\nIn considerazione del fatto che l’ordinamento universitario non riconosce la possibilità di  conseguire più volte lo stesso titolo accademico, non potranno essere ammessi a partecipare a l …",
+   "requisiti": "I vincitori de l concorso di cui al precedente comma 1 saranno ammessi quali A llievi alla  frequenza dei corsi con riserva di accertamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmente pre vista  dalla normativa vigente.\nRequisiti di partecipazione\nAl concorso possono partecipare i giovani in possesso dei seguenti requisiti:  a. essere cittadini italiani;  b. avere compiuto il diciassettesimo anno di età e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di presentazione delle domande.\nTale requisito…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2447e9c5-0256-4964-9430-551b769746dc",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=30e9b6cc19fe45e8b530a86807859438",
+   "linkEnte": "https://concorsi.difesa.it",
+   "key": "inpa:30e9b6cc19fe45e8b530a86807859438",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Esercito Italiano",
+    "Aeronautica Militare"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:09fb97aec4724fb7b84d42e232a456c2",
+   "inpaId": "09fb97aec4724fb7b84d42e232a456c2",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia Marina Militare 2027",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 171,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-22",
+   "contratto": "",
+   "descrizione": "Concorso, per esami, per l’ammissione di 171 (centosettantuno) Allievi alla prima classe dei corsi normali dell’Accademia Navale.",
+   "mansioni": "Sul portale del reclutamento (da ora portale in PA), raggiungibile all’indirizzo www.inpa.gov.it,  saranno pubblicati il presente bando di concorso, i termini per la presentazione delle domande, il  reindirizzamento al portale dei con corsi on-line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel portale inPA, inoltre, potranno anche essere inserite ulte riori  informazioni comprese…",
+   "titoliStudio": "I predetti vincitori non potranno far valere gli esami universitari  sostenuti prima dell’ammissione ai corsi d’Accademia ai fini del conseguimento dell a  laurea/laurea magistrale prevista al termine del ciclo formativo.\nIn considerazione del fatto che l’ordinamento universitario non riconosce la possi bilità d i  conseguire più volte lo stesso titolo accademico, non potranno essere ammessi a partecipare a l …",
+   "requisiti": "I vincitori d el concorso di cui al precedente comma 1 saranno ammessi quali A llievi alla  frequenza dei corsi con riserva di acce rtamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmen te pre vista  dalla normativa vigente .\nRequisiti di partecipazione\nAl concorso di cui al precedente art. 1 possono partecipare i giovani in possesso dei seguenti  requisiti:  a. essere cittadini italiani;  b. avere compiuto il diciassettesimo anno di et à e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/94fc6094-3ee1-4ce7-8e83-d1b0b339d4ab",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=09fb97aec4724fb7b84d42e232a456c2",
+   "linkEnte": "https://concorsi.difesa.it",
+   "key": "inpa:09fb97aec4724fb7b84d42e232a456c2",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Esercito Italiano",
+    "Marina Militare"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:eff76a561563412da9313fa58e5353ba",
+   "inpaId": "eff76a561563412da9313fa58e5353ba",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e…",
+   "ente": "Ministero della Giustizia - Ufficio Centrale Archivi Notarili",
+   "profilo": "Dirigente",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 2,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e integrazioni.",
+   "mansioni": "",
+   "titoliStudio": "1. essere in possesso del diploma di laurea in giurisprudenza (vecchio ordinamento) o corrispondenti  lauree specialistiche/magistrali del nuovo ordinamento, ovvero titolo di studio conseguito all’estero,  riconosciuto equipollente alla predetta laurea in base alla legislazione vigen te in Italia, in discipline  giuridiche;",
+   "requisiti": "Requisiti di partecipazione\nPer l’ammissione alla procedura è richiesto, alla data di scadenza del termine per la  presentazione della domanda, il possesso dei seguenti requisiti:\n4. non avere procedimenti penali pendenti e non aver riportato sentenze penali di condanna o  di applicazione della pena su richiesta;\nI requisiti sopra elencati devono essere posseduti altresì alla data della successiva immissione  nel ruolo dei dirigenti dell’Amministrazione Autonoma degli Archivi N otarili – Ministero della\nLa mancanza anche di uno solo dei requisiti di ammissione alla selezione comporta  l’esclusione dalla procedura di mobilità e la decadenza…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/ac372d55-c378-4517-a747-78cec3347334",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eff76a561563412da9313fa58e5353ba",
+   "linkEnte": "",
+   "key": "inpa:eff76a561563412da9313fa58e5353ba",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Ministero della Giustizia"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
+   "inpaId": "6c91eb9efc214d5db934a0dd4a7bf83f",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "CCIAA CATANZARO CROTONE VIBO VALENTIA: SELEZIONE PUBBLICA PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 3 POSTI, A TEMPO PIENO E INDETERMINATO, NELL’AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI, PER I PROFILI PROFESSIONALI DI “ISTRUTTORE PROCESSI ORGANIZZATIVI DI SUPPORTO”, “ISTRUTTORE…",
+   "ente": "Camera di Commercio Industria Artigianato e Agricoltura di Catanzaro Crotone e Vibo Valentia",
+   "profilo": "istruttore amministrativo",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 3,
+   "scadenza": "2027-01-21",
+   "pubblicazione": "2026-12-22",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "SELEZIONE PUBBLICA PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 3 POSTI, A TEMPO PIENO E INDETERMINATO, NELL’AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI, PER I PROFILI PROFESSIONALI DI “ISTRUTTORE PROCESSI ORGANIZZATIVI DI SUPPORTO”, “ISTRUTTORE SERVIZI ANAGRAFICI, DI REGOLAZIONE DEL MERCATO E DI E-GOVERNMENT” E “ISTRUTTORE SERVIZI PROMOZIONALI, PER LO SVILUPPO DELLE IMPRESE, IL TURISMO E L’ORIENTAMENTO AL LAVORO” – CCIAA CATANZARO CROTONE VIBO VALENTIA",
+   "mansioni": "Fornisce supporto e collabora nella gestione – a seconda della posizione ricoperta – di un  adeguato sistema di funzionament o dell’ente, dei sistemi di gestione e compliance, nella  predisposizione di documenti programmatici e nelle attività di controllo strategico e di  gestione.\nSvolge compiti istruttori all’interno dei processi nei quali opera, anche med iante raccolta,  organizzazione ed elaborazione di dati…",
+   "titoliStudio": "a) Diploma di scuola secondaria di secondo grado, riconosciuto dall’ordinamento italiano;\nPer qualsiasi diploma",
+   "requisiti": "a) Diploma di scuola secondaria di secondo grado, riconosciuto dall’ordinamento italiano; \nb) conoscenza della lingua inglese e dell'uso degli strumenti informatici e digitali più diffusi. Tali conoscenze sono accertate nel corso della prova orale, ai sensi di quanto previsto dal Regolamento.",
+   "prove": "Qualora il numero delle domande di partecipazione pervenute sia pari o superiore a 100, l'Amministrazione si riserva la facoltà di effettuare una prova preselettiva, per ragioni di celerità, economicità ed efficacia. La preselezione consiste nella somministrazione di quesiti a risposta multipla…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando_Camera_Commercio_profili_Istruttore-signed.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6c91eb9efc214d5db934a0dd4a7bf83f",
+   "linkEnte": "https://czkrvv.camcom.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/camera-di-commercio-industria-artigianato-e-agricoltura-di-crotone-concorso-istruttore"
+   ],
+   "key": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
+   "primaVista": "2026-12-22",
    "entiMonitorati": [],
-   "categoria": "comuni"
+   "categoria": "altro"
+  },
+  {
+   "id": "inpa:5cd6cf1111034d73a01b032c9bf04829",
+   "inpaId": "5cd6cf1111034d73a01b032c9bf04829",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, profilo professionale di ottica, indetto con D.C.P. del 17/12/2026",
+   "ente": "Ministero dell'Interno - Direzione centrale per gli affari generali e le politiche del personale della Polizia di Stato - Servizio Concorsi",
+   "profilo": "vice ispettore tecnico della polizia di stato profilo professionale di ottica",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 2,
+   "scadenza": "2027-01-21",
+   "pubblicazione": "2026-12-22",
+   "contratto": "",
+   "descrizione": "Si pubblica il bando del concorso pubblico, per titoli ed esami, per la copertura di n. 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, per il profilo professionale di ottica, indetto con decreto del Capo della Polizia - Direttore generale della pubblica sicurezza del 17 dicembre 2026.\nLe domande di partecipazione potranno essere presentate dalle ore 00:00 del 23.12.2026 alle ore 23:59 del 21.01.2027 , utilizzando esclusivamente la procedura informatica disponibile all’indirizzo concorsionline.poliziadistato.it…",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/cc386bb7-eefe-4ccb-b19c-3905736edc4e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5cd6cf1111034d73a01b032c9bf04829",
+   "linkEnte": "https://www.poliziadistato.it/articolo/32126b2a41a989b67553755646",
+   "key": "inpa:5cd6cf1111034d73a01b032c9bf04829",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Polizia di Stato"
+   ],
+   "categoria": "forze"
   },
   {
    "id": "inpa:7e7816eea7de4cbe9771b26cf336962a",
@@ -249,37 +255,6 @@
     "Azienda Ospedaliera di Cosenza"
    ],
    "categoria": "sanita"
-  },
-  {
-   "id": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
-   "inpaId": "0716dec3194b4ac8a9f1e9299ded8225",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER LO SCORRIMENTO DI GRADUATORIE DI CONCORSI PUBBLICI DI ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI FINALIZZATO ALL’ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N. 1 (UNO) FUNZIONARIO TECNICO AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE (EQ) PRESSO IL SERVIZIO MANUTENTIVO DEL…",
-   "ente": "Comune di Rocca di Neto",
-   "profilo": "Funzionario tecnico - manutentivo",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-22",
-   "pubblicazione": "2026-12-11",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "AVV I SO P U BBLI C O P E R LO S C O R R I ME N TO DI G R A D U A T O R I E D I C O N C O R SI P U BBL I C I D I A L T RI E NTI D EL C O M P A R TO F U N Z I O N I L O C A L I FINALI Z Z A TO A L L ’ A SS U N Z I O N E A T E MPO PIENO E D I N D E TE R M I N ATO D I N. 1 ( UNO) F U N ZI O N ARIO T E C N I C O AREA D E I FU N ZI O N A R I E D E L L ' E L E V A T A Q U A L I F ICA Z I O N E ( E Q ) PR E SSO I L SERVIZIO MANUTENTIVO DEL C O MUNE D I ROCCA DI NETO .",
-   "mansioni": "",
-   "titoliStudio": "in possesso del titolo di studio previsto per l'accesso al ruolo di Funzionario Tecnico;\nA tal fine dovranno  indicare l'Ente che ha approvato la graduatoria ed il provvedimento (numero e data) di approvazione  della stessa;  o il titolo di studio posseduto, (con indicazione dell’anno accademico di conseguimento e dell’Ateneo  che lo ha rilasciato con relativa sede);  o di non essere titolari di contratti di lavoro…",
-   "requisiti": "I requisiti di accesso debbono essere posseduti non solo alla data di scadenza del termine stabilito nel  presente avviso, ma anche all’atto della sottoscrizione del contratto di lavoro.",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/45eac839-60f9-437a-98c9-b7befd251bbc",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0716dec3194b4ac8a9f1e9299ded8225",
-   "linkEnte": "http://trasparenzaroccadineto.asmenet.it/",
-   "key": "inpa:0716dec3194b4ac8a9f1e9299ded8225",
-   "primaVista": "2026-12-11",
-   "entiMonitorati": [],
-   "categoria": "comuni"
   },
   {
    "id": "inpa:bc0d9e2806884b66938b5532fe767e83",
@@ -2472,6 +2447,37 @@
    "categoria": "calabria"
   },
   {
+   "id": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
+   "inpaId": "28f91cdac5a241dbb8c531f0f69c814f",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
+   "ente": "Comune di Oriolo",
+   "profilo": "Funzionario",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-02",
+   "pubblicazione": "2026-12-18",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28f91cdac5a241dbb8c531f0f69c814f",
+   "linkEnte": "https://www.comune.oriolo.cs.it/Home/DettaglioNews?IDNews=272568",
+   "key": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
+   "primaVista": "2026-12-21",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:9878f3d77aec4c2791109226bbd5cdb1",
    "inpaId": "9878f3d77aec4c2791109226bbd5cdb1",
    "fonti": [
@@ -3271,6 +3277,106 @@
     "Ministero dell'Istruzione e del Merito"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "cp:universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-4",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Università di Catanzaro «Magna Græcia», 1 ricercatore",
+   "ente": "Università «Magna Graecia» di Catanzaro",
+   "profilo": "ricercatore",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2027-01-18",
+   "pubblicazione": "",
+   "descrizione": "Procedura di selezione per la copertura di un posto di ricercatore a tempo determinato, GSD 05/BIOS-11 - Farmacologia. (GU n.97 del 18-12-2026)",
+   "link": "https://www.concorsipubblici.com/universita-magna-graecia-di-catanzaro-concorso-ricercatore-catanzaro-2027-4",
+   "inpaId": null,
+   "contratto": "tempo determinato",
+   "mansioni": "b. Il dato è trattato per la gestione del contenzio so e per le attività di recupero crediti dell'Università verso personale, studenti e soggetti terzi.\ne. Gestione delle procedure selettive e/o concorsuali per il reclutamento, attività didattica e similari, collaborazioni, ricerca;",
+   "titoliStudio": "Dottorato di ricerca",
+   "requisiti": "Possono partecipare alla procedura selettiva i candidati in possesso dei seguenti requisiti: \n• Titolo di Dottore di Ricerca coerente con il BIOS-11/A Farmacologia; \n• sono o sono stati titolari di contratto da ricercatore a tempo determinato di cui all’art. 24, comma 3, lettera a) della Legge 240/2010, nel testo vigente prima della data di entrata in vigore della Legge 29.06.2022, n. 79 (RTDA), con scadenza nell’anno 2025 o nell’anno 2026, stipulato nell’ambito di un progetto integralmente finanziato con risorse a valere sul PNRR. \nAi fini della partecipazione alla presente procedura, la…",
+   "prove": "Discussione pubblica.",
+   "candidatura": "I candidati potranno compilare la domanda di partecipazione, previa registrazione alla Piattaforma PICA, collegandosi al link:\nhttps://pica.cineca.it/unicz/dr-1793-2026 dalle ore 00:00 del 18.12.2026 alle ore 23:59 del 18.01.2027.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/informativa-trattamento-dati-personali-2-1-1-5.pdf",
+   "key": "t:universita magna graecia di catanzaro|2027-01-18|",
+   "primaVista": "2026-12-21",
+   "entiMonitorati": [
+    "Università Magna Graecia di Catanzaro"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
+   "inpaId": "6125bb6e1dfe42e5b749b34ed72f7793",
+   "fonti": [
+    "Concorsando",
+    "inPA"
+   ],
+   "titolo": "Comune di Vibo Valentia - Selezione pubblica per titoli ed esami, per la copertura a tempo indeterminato e pieno di n. 1 (uno) posto di Istruttore di Polizia Locale - Area degli Istruttori (ex cat. C1), comparto Funzioni Locali",
+   "ente": "Comune di Vibo Valentia",
+   "profilo": "AGENTE POLIZIA LOCALE \"ISTRUTTORE\"",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Il Comune di Vibo Valentia indice un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato (36 ore settimanali) di istruttore di polizia locale (Area degli istruttori).\nSono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente di guida di categoria B. Le prove sono una prova scritta a domande a risposta aperta e un colloquio; con più di 50 candidati è prevista una preselezione con quiz a risposta multipla.",
+   "mansioni": "Elementi di Diritto e Procedura Penale, con particolare riferimento agli atti e all’attività di Polizia\nNorme sulla Circolazione Stradale e attività di infortunistica stradale;\nIl conferimento dei dati personali è obbligatorio per consentire lo svolgimento delle attività di selezione,  l’instaurazione e la gestione del rapporto di lavoro.",
+   "titoliStudio": "Sono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente di guida di categoria B. Le prove sono una prova scritta a domande a risposta aperta e un colloquio; con più di 50 candidati è prevista una preselezione con quiz a risposta multipla.",
+   "requisiti": "Sono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente di guida di categoria B. Le prove sono una prova scritta a domande a risposta aperta e un colloquio; con più di 50 candidati è prevista una preselezione con quiz a risposta multipla.",
+   "prove": "Il Comune di Vibo Valentia indice un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato (36 ore settimanali) di istruttore di polizia locale (Area degli istruttori).\nSono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/0f8913c8-b0f5-4163-8751-fc6befb6b503",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6125bb6e1dfe42e5b749b34ed72f7793",
+   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=24195&anno=2026&idsezione=70&permalink",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-di-polizia-locale-presso-il-comune-di-vibo-valentia/"
+   ],
+   "key": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
+   "primaVista": "2026-12-21",
+   "entiMonitorati": [
+    "Comuni capoluogo, Province e Città Metropolitana RC"
+   ],
+   "categoria": "calabria"
+  },
+  {
+   "id": "inpa:86cbd80054204af29462cba100afce62",
+   "inpaId": "86cbd80054204af29462cba100afce62",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONFERIMENTO DI INCARICO A TEMPO DETERMINATO e PART TIME (18 ORE) DI RESPONSABILE AREA FINANZIARIA EX ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 E SS.MM.II. (FUNZIONARIO – EX CAT. D)",
+   "ente": "Comune di Fabrizia",
+   "profilo": "RESPONSABILE AREA FINANZIARIA",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-21",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "Posto di funzionario di elevata qualificazione per Responsabile Area Finanziaria",
+   "mansioni": "comprovata esperienza professionale nell'ambito del Settore Economico -Finanziario derivante dall'aver  esercitato, presso enti locali o loro società partecipate attività di lavoro dipendente o attività di  collaborazione equivalente, anche di natura autonoma, o attività di consulente esperto;",
+   "titoliStudio": "Titolo di studio:\nDiploma di laurea (DL) conseguito secondo l’ordinamento didattico previgente al regolamento di cui al  decreto del Ministro dell’università e della ricerca scientifica e tecnologica 3 novembre 1999, n. 509 in\nLa dichiarazione  del possesso di un titolo di studio equipollente ad uno di quelli sopra elencati deve riportare anche gli  estremi della norma che stabilisce l’equipollenza.",
+   "requisiti": "Possono presentare la propria candidatura i soggetti in possesso dei seguenti requisiti generali e  specifici.\nRequisiti generali:\netà non inferiore agli anni 18 e non superiore a quella prevista come limite massimo dalle norme vigenti  per il collocamento a riposo;\ncittadinanza italiana, ai sensi del D.P.C.M. 7 febbraio 1994 n. 174 art. 1 co.1;\ngodimento dei diritti civili e politici;",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/6b2be6db-a079-42bc-9081-b17a1cf41e4c",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86cbd80054204af29462cba100afce62",
+   "linkEnte": "https://servizi.comune.fabrizia.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=2",
+   "key": "inpa:86cbd80054204af29462cba100afce62",
+   "primaVista": "2026-12-21",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
