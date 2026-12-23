@@ -1,291 +1,111 @@
 {
- "aggiornato": "2026-12-22T12:51+00:00",
+ "aggiornato": "2026-12-23T12:30+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 100
+   "bandi": 98
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 47
+   "bandi": 48
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 15
+   "bandi": 16
   }
  },
- "totale": 110,
- "nuoviOggi": 6,
+ "totale": 111,
+ "nuoviOggi": 2,
  "bandi": [
   {
-   "id": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
-   "inpaId": "ad0d80dd18e84e098bac71aa5e393b55",
+   "id": "inpa:b355bef7f0f147caaff2052cfa159117",
+   "inpaId": "b355bef7f0f147caaff2052cfa159117",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER FORMAZIONE GRADUATORIA DI DISPONIBILITA’ PER CONFERIMENTO INCARICHI, A TEMPO DETERMINATO, PER DIRIGENTE MEDICO – DISCIPLINA NEONATOLOGIA - TIN.",
-   "ente": "Azienda Sanitaria Provinciale Crotone",
-   "profilo": "DIRIGENTE MEDICO - DISCIPLINA NEONATOLOGIA - TIN",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-05",
-   "pubblicazione": "2026-12-21",
-   "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "Si porta a conoscenza che questa Azienda Sanitaria Provinciale, con deliberazione n. 662 del 18/12/2026, ha approvato l’indizione del presente Avviso Pubblico per procedere alla formazione di una graduatoria di disponibilità di personale appartenente al profilo professionale di Dirigente Medico – Disciplina Neonatologia - TIN, per il conferimento di incarichi a tempo determinato e a tempo pieno, con rapporto esclusivo, per comprovate esigenze di carattere esclusivamente temporaneo o eccezionale, quali i casi di sostituzione di personale assente con diritto alla conservazione del posto, di…",
-   "mansioni": "Il colloquio verterà sulle materie inerenti alla disciplina a selezione nonché sui  compiti connessi alla funzione da conferire.",
-   "titoliStudio": "Diploma di Laurea in Medicina e Chirurgia;\nSpecializzazione nella disciplina oggetto dell’Avviso ovvero in disciplina equipollente o affine ai sensi di legge;\nSono ammessi, altresì, i candidati medici regolarmente iscritti a partire dal secondo anno del corso di formazione specialistica, con la precisazione che verranno collocati in graduatoria separata e che potranno essere eventualmente assunti subordinatamente…",
-   "requisiti": "REQUISITI DI AMMISSIONE\nREQUISITI GENERALI\nPossono partecipare all’avviso coloro che possiedono i seguenti requisiti:\n idoneità fisica all'impiego: l’accertamento della idoneità fisica all'impiego  sarà effettuata a cura dell'Azienda Sanitaria Provinciale di Crotone, prima  della immissione in servizio.\nREQUISITI SPECIFICI",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/70f3d9ad-e3ae-4628-bee5-03a68a508d25",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ad0d80dd18e84e098bac71aa5e393b55",
-   "linkEnte": "www.asp.crotone.it",
-   "key": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
-   "primaVista": "2026-12-22",
-   "entiMonitorati": [
-    "ASP Crotone"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:30e9b6cc19fe45e8b530a86807859438",
-   "inpaId": "30e9b6cc19fe45e8b530a86807859438",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia Aeronautica Militare 2027",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 150,
-   "scadenza": "2027-01-20",
-   "pubblicazione": "2026-12-22",
-   "contratto": "",
-   "descrizione": "Concorso, per esami, per l’ammissione di 150 (centocinquanta) Allievi alla prima classe dei corsi regolari dell’Accademia Aeronautica.",
-   "mansioni": "Sul portale del reclutamento (da ora portale inPA), raggiungibile all’indirizzo www.inpa.gov.it,  verrà pubblicato il presente bando di concorso, i ter mini per la presentazione delle domande, il  reindirizzamento al portale di concorsi on -line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel portale inPA, inoltre, potranno anc he essere inserite ulteriori  informazioni comprese…",
-   "titoliStudio": "I predetti vincitori non potranno far valere gli esami universitari sostenuti  prima dell’ammissione ai corsi d’Accademia ai fini del conseguimento dell a laurea/laurea  magistrale prevista al termine del ciclo formativo.\nIn considerazione del fatto che l’ordinamento universitario non riconosce la possibilità di  conseguire più volte lo stesso titolo accademico, non potranno essere ammessi a partecipare a l …",
-   "requisiti": "I vincitori de l concorso di cui al precedente comma 1 saranno ammessi quali A llievi alla  frequenza dei corsi con riserva di accertamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmente pre vista  dalla normativa vigente.\nRequisiti di partecipazione\nAl concorso possono partecipare i giovani in possesso dei seguenti requisiti:  a. essere cittadini italiani;  b. avere compiuto il diciassettesimo anno di età e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di presentazione delle domande.\nTale requisito…",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2447e9c5-0256-4964-9430-551b769746dc",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=30e9b6cc19fe45e8b530a86807859438",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:30e9b6cc19fe45e8b530a86807859438",
-   "primaVista": "2026-12-22",
-   "entiMonitorati": [
-    "Esercito Italiano",
-    "Aeronautica Militare"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:09fb97aec4724fb7b84d42e232a456c2",
-   "inpaId": "09fb97aec4724fb7b84d42e232a456c2",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Accademia Marina Militare 2027",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 171,
-   "scadenza": "2027-01-20",
-   "pubblicazione": "2026-12-22",
-   "contratto": "",
-   "descrizione": "Concorso, per esami, per l’ammissione di 171 (centosettantuno) Allievi alla prima classe dei corsi normali dell’Accademia Navale.",
-   "mansioni": "Sul portale del reclutamento (da ora portale in PA), raggiungibile all’indirizzo www.inpa.gov.it,  saranno pubblicati il presente bando di concorso, i termini per la presentazione delle domande, il  reindirizzamento al portale dei con corsi on-line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel portale inPA, inoltre, potranno anche essere inserite ulte riori  informazioni comprese…",
-   "titoliStudio": "I predetti vincitori non potranno far valere gli esami universitari  sostenuti prima dell’ammissione ai corsi d’Accademia ai fini del conseguimento dell a  laurea/laurea magistrale prevista al termine del ciclo formativo.\nIn considerazione del fatto che l’ordinamento universitario non riconosce la possi bilità d i  conseguire più volte lo stesso titolo accademico, non potranno essere ammessi a partecipare a l …",
-   "requisiti": "I vincitori d el concorso di cui al precedente comma 1 saranno ammessi quali A llievi alla  frequenza dei corsi con riserva di acce rtamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmen te pre vista  dalla normativa vigente .\nRequisiti di partecipazione\nAl concorso di cui al precedente art. 1 possono partecipare i giovani in possesso dei seguenti  requisiti:  a. essere cittadini italiani;  b. avere compiuto il diciassettesimo anno di et à e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di…",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/94fc6094-3ee1-4ce7-8e83-d1b0b339d4ab",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=09fb97aec4724fb7b84d42e232a456c2",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:09fb97aec4724fb7b84d42e232a456c2",
-   "primaVista": "2026-12-22",
-   "entiMonitorati": [
-    "Esercito Italiano",
-    "Marina Militare"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:eff76a561563412da9313fa58e5353ba",
-   "inpaId": "eff76a561563412da9313fa58e5353ba",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e…",
-   "ente": "Ministero della Giustizia - Ufficio Centrale Archivi Notarili",
-   "profilo": "Dirigente",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 2,
-   "scadenza": "2027-01-20",
-   "pubblicazione": "2026-12-21",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e integrazioni.",
-   "mansioni": "",
-   "titoliStudio": "1. essere in possesso del diploma di laurea in giurisprudenza (vecchio ordinamento) o corrispondenti  lauree specialistiche/magistrali del nuovo ordinamento, ovvero titolo di studio conseguito all’estero,  riconosciuto equipollente alla predetta laurea in base alla legislazione vigen te in Italia, in discipline  giuridiche;",
-   "requisiti": "Requisiti di partecipazione\nPer l’ammissione alla procedura è richiesto, alla data di scadenza del termine per la  presentazione della domanda, il possesso dei seguenti requisiti:\n4. non avere procedimenti penali pendenti e non aver riportato sentenze penali di condanna o  di applicazione della pena su richiesta;\nI requisiti sopra elencati devono essere posseduti altresì alla data della successiva immissione  nel ruolo dei dirigenti dell’Amministrazione Autonoma degli Archivi N otarili – Ministero della\nLa mancanza anche di uno solo dei requisiti di ammissione alla selezione comporta  l’esclusione dalla procedura di mobilità e la decadenza…",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/ac372d55-c378-4517-a747-78cec3347334",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eff76a561563412da9313fa58e5353ba",
-   "linkEnte": "",
-   "key": "inpa:eff76a561563412da9313fa58e5353ba",
-   "primaVista": "2026-12-22",
-   "entiMonitorati": [
-    "Ministero della Giustizia"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
-   "inpaId": "6c91eb9efc214d5db934a0dd4a7bf83f",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "CCIAA CATANZARO CROTONE VIBO VALENTIA: SELEZIONE PUBBLICA PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 3 POSTI, A TEMPO PIENO E INDETERMINATO, NELL’AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI, PER I PROFILI PROFESSIONALI DI “ISTRUTTORE PROCESSI ORGANIZZATIVI DI SUPPORTO”, “ISTRUTTORE…",
-   "ente": "Camera di Commercio Industria Artigianato e Agricoltura di Catanzaro Crotone e Vibo Valentia",
-   "profilo": "istruttore amministrativo",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 3,
-   "scadenza": "2027-01-21",
-   "pubblicazione": "2026-12-22",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "SELEZIONE PUBBLICA PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 3 POSTI, A TEMPO PIENO E INDETERMINATO, NELL’AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI, PER I PROFILI PROFESSIONALI DI “ISTRUTTORE PROCESSI ORGANIZZATIVI DI SUPPORTO”, “ISTRUTTORE SERVIZI ANAGRAFICI, DI REGOLAZIONE DEL MERCATO E DI E-GOVERNMENT” E “ISTRUTTORE SERVIZI PROMOZIONALI, PER LO SVILUPPO DELLE IMPRESE, IL TURISMO E L’ORIENTAMENTO AL LAVORO” – CCIAA CATANZARO CROTONE VIBO VALENTIA",
-   "mansioni": "Fornisce supporto e collabora nella gestione – a seconda della posizione ricoperta – di un  adeguato sistema di funzionament o dell’ente, dei sistemi di gestione e compliance, nella  predisposizione di documenti programmatici e nelle attività di controllo strategico e di  gestione.\nSvolge compiti istruttori all’interno dei processi nei quali opera, anche med iante raccolta,  organizzazione ed elaborazione di dati…",
-   "titoliStudio": "a) Diploma di scuola secondaria di secondo grado, riconosciuto dall’ordinamento italiano;\nPer qualsiasi diploma",
-   "requisiti": "a) Diploma di scuola secondaria di secondo grado, riconosciuto dall’ordinamento italiano; \nb) conoscenza della lingua inglese e dell'uso degli strumenti informatici e digitali più diffusi. Tali conoscenze sono accertate nel corso della prova orale, ai sensi di quanto previsto dal Regolamento.",
-   "prove": "Qualora il numero delle domande di partecipazione pervenute sia pari o superiore a 100, l'Amministrazione si riserva la facoltà di effettuare una prova preselettiva, per ragioni di celerità, economicità ed efficacia. La preselezione consiste nella somministrazione di quesiti a risposta multipla…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando_Camera_Commercio_profili_Istruttore-signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6c91eb9efc214d5db934a0dd4a7bf83f",
-   "linkEnte": "https://czkrvv.camcom.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/camera-di-commercio-industria-artigianato-e-agricoltura-di-crotone-concorso-istruttore"
-   ],
-   "key": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
-   "primaVista": "2026-12-22",
-   "entiMonitorati": [],
-   "categoria": "altro"
-  },
-  {
-   "id": "inpa:5cd6cf1111034d73a01b032c9bf04829",
-   "inpaId": "5cd6cf1111034d73a01b032c9bf04829",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, profilo professionale di ottica, indetto con D.C.P. del 17/12/2026",
-   "ente": "Ministero dell'Interno - Direzione centrale per gli affari generali e le politiche del personale della Polizia di Stato - Servizio Concorsi",
-   "profilo": "vice ispettore tecnico della polizia di stato profilo professionale di ottica",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 2,
-   "scadenza": "2027-01-21",
-   "pubblicazione": "2026-12-22",
-   "contratto": "",
-   "descrizione": "Si pubblica il bando del concorso pubblico, per titoli ed esami, per la copertura di n. 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, per il profilo professionale di ottica, indetto con decreto del Capo della Polizia - Direttore generale della pubblica sicurezza del 17 dicembre 2026.\nLe domande di partecipazione potranno essere presentate dalle ore 00:00 del 23.12.2026 alle ore 23:59 del 21.01.2027 , utilizzando esclusivamente la procedura informatica disponibile all’indirizzo concorsionline.poliziadistato.it…",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/cc386bb7-eefe-4ccb-b19c-3905736edc4e",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5cd6cf1111034d73a01b032c9bf04829",
-   "linkEnte": "https://www.poliziadistato.it/articolo/32126b2a41a989b67553755646",
-   "key": "inpa:5cd6cf1111034d73a01b032c9bf04829",
-   "primaVista": "2026-12-22",
-   "entiMonitorati": [
-    "Polizia di Stato"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:7e7816eea7de4cbe9771b26cf336962a",
-   "inpaId": "7e7816eea7de4cbe9771b26cf336962a",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI INCARICHI DI LAVORO AUTONOMO RIVOLTI A MEDICI SPECIALIZZANDI DA DESTINARE ALL’UOC PRONTO SOCCORSO E MEDICINA D’URGENZA DELL’AZIENDA OSPEDALIERA DI COSENZA.",
-   "ente": "Azienda Ospedaliera di Cosenza",
-   "profilo": "medico di medicina d'urgenza e di pronto soccorso",
+   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO E PIENO, AI SENSI DELL’ ART. 110 COMMA 1 DELT.U.E.L., DA DESTINARE AL SETTORE FINANZIARIO TRIBUTARIO CON PROFILO PROFESSIONALE DI “FUNZIONARIO CONTABILE” AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
+   "ente": "Comune di San Lucido",
+   "profilo": "“FUNZIONARIO CONTABILE” AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
    "sedi": [
     "Cosenza"
    ],
    "nazionale": false,
-   "posti": 20,
-   "scadenza": "2026-12-22",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo determinato",
-   "descrizione": "ATTIVITÀ E MODALITÀ DI SVOLGIMENTO\nL’attività oggetto dell’incarico sarà svolta:\n• \n- per un massimo di 8 ore settimanali;\n• \n- in turni organizzati dalla Direzione Medica di Presidio, in raccordo con la Direzione della Struttura\ninteressata;\n• \n- nel rispetto della normativa vigente e della compatibilità con il percorso di formazione specialistica.\nL’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.\nTRATTAMENTO ECONOMICO\nPer l’attività svolta è corrisposto un compenso orario pari a euro 40,00 (quaranta/00) lordi,…",
-   "mansioni": "L’attività si svolgerà sotto il coordinamento dei dirigenti medici in servizio presso le strutture di assegnazione.",
-   "titoliStudio": "Laurea in Medicina e Chirurgia.\nSe conseguito all’estero, il titolo di studio deve essere riconosciuto equiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;\nAbilitazione all’esercizio della professione di Medico Chirurgo;\nmedicina e chirurgia",
-   "requisiti": "Possono partecipare alla procedura i candidati in possesso dei seguenti requisiti:\n• \n- Laurea in Medicina e Chirurgia. Se conseguito all’estero, il titolo di studio deve essere riconosciuto\nequiparato all’analogo titolo di studio acquisito in Italia, secondo la normativa vigente;\n• \n- Abilitazione all’esercizio della professione di Medico Chirurgo;\n• \n- iscrizione all’Albo dell’Ordine Professionale dei Medici Chirurghi, da possedere al momento\ndell’inizio attività. L’iscrizione al corrispondente Albo professionale di uno dei paesi dell’Unione Europea consente la partecipazione all’avviso,…",
-   "prove": "Per titoli.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando%20%283%29_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7e7816eea7de4cbe9771b26cf336962a",
+   "posti": 1,
+   "scadenza": "2027-01-06",
+   "pubblicazione": "2026-12-22",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "Selezione pubblica comparativa per il conferimento di un incarico a tempo pieno (36 ore settimanali) ai sensi dell’art. 110, comma 1, del T.U.E.L.,",
+   "mansioni": "",
+   "titoliStudio": "Diploma di laurea rilasciato secondo l'ordinamento previgente al DM 509/1999 in:\nLaurea specialistica ex D.M. n.509/1999 equiparata, ai sensi del DM 9 luglio\n2009, ad uno dei diplomi di laurea sub a);",
+   "requisiti": "I cittadini degli stati membri dell’Unione Europea devono altresì possedere i  seguenti requisiti:\nessere in possesso, fatta eccezione della cittadinanza italiana, di tutti gli altri  requisiti previsti per i cittadini della Repubblica;\navere adeguata conoscenza della lingua italiana.  b) età non inferiore agli anni 18 e non superiore all’età costituente il limite per il\n3  collocamento a riposo;  c) idoneità fisica all’impiego.\nL’inidoneità fisica alla mansione impedisce la costituzione del  rapporto di lavoro e sarà accertata dall’Amministrazione prima dell’assunzione in base al",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/0ac9d7d7-0d98-47eb-89c0-d57a801b9b61",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b355bef7f0f147caaff2052cfa159117",
    "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/azienda-ospedaliera-di-cosenza-concorso-medico-di-medicina-durgenza-e-di-pronto-soccorso-cosenza-1"
-   ],
-   "key": "inpa:7e7816eea7de4cbe9771b26cf336962a",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [
-    "Azienda Ospedaliera di Cosenza"
-   ],
-   "categoria": "sanita"
+   "key": "inpa:b355bef7f0f147caaff2052cfa159117",
+   "primaVista": "2026-12-23",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
-   "id": "inpa:bc0d9e2806884b66938b5532fe767e83",
-   "inpaId": "bc0d9e2806884b66938b5532fe767e83",
+   "id": "inpa:973d85222c1b4c999a7ec11fbfb64128",
+   "inpaId": "973d85222c1b4c999a7ec11fbfb64128",
    "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "SELEZIONE FUNZIONARIO TECNICO E.Q.",
+   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA PER LA COPERTURA DI N. 1 UNITÀ DI PERSONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO, A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI), PRESSO IL COMUNE DI SANT’ONOFRIO.",
+   "ente": "Comune di Sant'Onofrio",
+   "profilo": "FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX  CATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-08",
+   "pubblicazione": "2026-12-23",
+   "contratto": "tempo indeterminato, part time, mobilità",
+   "descrizione": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA PER LA COPERTURA DI N. 1 UNITÀ DI \nPERSONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX \nCATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO, A \nTEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI), PRESSO IL COMUNE DI \nSANT’ONOFRIO.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/047ad7fb-71c6-430d-88b9-7b356c5527f9",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=973d85222c1b4c999a7ec11fbfb64128",
+   "linkEnte": "https://www.comune.santonofrio.vv.it/it",
+   "key": "inpa:973d85222c1b4c999a7ec11fbfb64128",
+   "primaVista": "2026-12-23",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "cp:comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Comune di Calopezzati, 1 funzionario tecnico",
    "ente": "Comune di Calopezzati",
    "profilo": "funzionario tecnico",
    "sedi": [
     "Cosenza"
    ],
    "nazionale": false,
-   "posti": 1,
+   "posti": null,
    "scadenza": "2026-12-23",
-   "pubblicazione": "2026-11-23",
-   "contratto": "tempo indeterminato, part time",
+   "pubblicazione": "",
    "descrizione": "Il Comune di Calopezzati (CS) indice un concorso pubblico per esami per assumere a tempo indeterminato e parziale (91,67%, 33 ore settimanali) 1 funzionario tecnico (Area dei Funzionari e dell'Elevata Qualificazione, CCNL Funzioni Locali) da assegnare all'Area Tecnica.\nServe una laurea nelle classi indicate dal bando (architettura, ingegneria civile ed edile, ingegneria ambientale, pianificazione territoriale). Sono previste un'eventuale preselezione a risposta multipla, una prova scritta e una prova orale. La tassa di concorso è di 10 euro.",
+   "link": "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026",
+   "inpaId": "bc0d9e2806884b66938b5532fe767e83",
+   "contratto": "tempo indeterminato, part time",
    "mansioni": "Le date e il luogo dove si svolgeranno le prove d’esame verrà pubbli cato almeno quindici giorni prima  dello svolgimento delle stesse, mediante apposito avviso sul portale I NPA e sul sito  www.comune.calopezzati.cs.it nella sezione “Amministrazione Tra sparente” – sottosezione “Bandi di  concorso”; tale avviso ha valore di notifica a tutti gli effetti e non seguirà pertanto nessun’altra  comunicazione al riguardo.",
    "titoliStudio": "Serve una laurea nelle classi indicate dal bando (architettura, ingegneria civile ed edile, ingegneria ambientale, pianificazione territoriale).",
    "requisiti": "Possesso di uno dei seguenti titoli di studio: - Diploma di Laurea secondo il vecchio ordinamento universitario ante D.M. 509/1999 in Architettura, Urbanistica, Pianificazione Territoriale, Urbanistica ed Ambientale, Ingegneria Edile, Ingegneria Civile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione Territoriale e Urbanistica, Politica del Territorio ed equipollenti; oppure - Laurea Specialistica ex D.M. 509/1999 nelle seguenti classi: 3/S Architettura del paesaggio, 4/S (classi lauree specialistiche in Architettura e Ingegneria Edile), 28/S (classi…",
    "prove": "PRESELEZIONE \nLa Commissione Esaminatrice si riserva di sottoporre i candidati ad una prova preselettiva a risposta multipla sulle stesse materie oggetto delle prove d’esame, qualora a seguito di insindacabile giudizio della medesima il numero delle domande pervenute dovesse essere ritenuto…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
    "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando-Concorso_TECNICO-23-11-2026_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bc0d9e2806884b66938b5532fe767e83",
-   "linkEnte": "https://portale.inpa.gov.it/",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026",
     "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-tecnico-presso-il-comune-di-calopezzati/"
    ],
    "key": "inpa:bc0d9e2806884b66938b5532fe767e83",
@@ -664,78 +484,6 @@
    "categoria": "comuni"
   },
   {
-   "id": "inpa:28506692fb824f88820f547c7e55f32e",
-   "inpaId": "28506692fb824f88820f547c7e55f32e",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Concorso pubblico PROCEDURA ANNULLATA",
-   "ente": "Comune di Platania",
-   "profilo": "ISTRUTTORE AMMINISTRATIVO",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo indeterminato, part time, mobilità",
-   "descrizione": "Si rende noto che, con determinazione del Responsabile del Servizio n. 226 del 16/12/2026, è stato disposto l’annullamento in autotutela del concorso pubblico per soli esami per la copertura di n. 1 posto di Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale (18 ore settimanali), pubblicato sul Portale inPA con codice PLATANIA_AMM_2027. \nGli interessati sono pertanto invitati a non presentare ulteriori domande di partecipazione. \nSi procederà alla pubblicazione di un nuovo bando di concorso, con contestuale indicazione delle modalità di partecipazione per i…",
-   "mansioni": "",
-   "titoliStudio": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.\nPer qualsiasi diploma",
-   "requisiti": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.",
-   "prove": "Il programma d’esame verterà sui seguenti argomenti:\n– Nozioni di diritto costituzionale e di diritto amministrativo, con riferimento al ruolo e alle funzioni degli enti locali;\n– Elementi di ordinamento degli enti locali (D.Lgs. n. 267/2000);\n– Elementi di diritto amministrativo, con particolare…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/comunicazione%20annullamento%20procedura%20istruttore.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28506692fb824f88820f547c7e55f32e",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-platania/"
-   ],
-   "key": "inpa:28506692fb824f88820f547c7e55f32e",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:8cff29cfada541718657ee9450d20ea5",
-   "inpaId": "8cff29cfada541718657ee9450d20ea5",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Indizione del concorso pubblico, ... PROCEDURA ANNULLATA",
-   "ente": "Comune di Platania",
-   "profilo": "Educatore Professionale",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-12-15",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "P\nSi rende noto che, con determinazione del Responsabile del Servizio n. 226 del 16/12/2026, è stato disposto l’annullamento in autotutela del concorso pubblico per soli esami per la copertura di n. 1 posto di Istruttore amministrativo – Area degli Istruttori – a tempo indeterminato e parziale (18 ore settimanali), pubblicato sul Portale inPA con codice PLATANIA_AMM_2027. \nGli interessati sono pertanto invitati a non presentare ulteriori domande di partecipazione. \nSi procederà alla pubblicazione di un nuovo bando di concorso, con contestuale indicazione delle modalità di partecipazione per…",
-   "mansioni": "",
-   "titoliStudio": "Scienze dell’educazione \nScienze della formazione",
-   "requisiti": "con il medesimo atto è stato approvato il relativo bando, nel quale devono essere disciplinati in modo completo  e coerente i requisiti di partecipazione, le modalità di presentazione della domanda, le riserve, le preferenze, le  prove, il calendario, le misure di sostegno per i candidati con disabilità o DSA, il trattamento dei dati personali e  ogni altro elemento richiesto dalla disciplina vigente;",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/det_00226_16-12-2026%20inpa.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8cff29cfada541718657ee9450d20ea5",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-platania-concorso-educatore-professionale-catanzaro-2026"
-   ],
-   "key": "inpa:8cff29cfada541718657ee9450d20ea5",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
    "id": "inpa:9e39af84f37c46cf945c9391217dd3a9",
    "inpaId": "9e39af84f37c46cf945c9391217dd3a9",
    "fonti": [
@@ -839,6 +587,70 @@
     "Azienda Zero Calabria"
    ],
    "categoria": "sanita"
+  },
+  {
+   "id": "cp:comune-di-platania-concorso-educatore-professionale-catanzaro-2026",
+   "fonti": [
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Comune di Platania, 2 educatori professionali",
+   "ente": "Comune di Platania",
+   "profilo": "educatore professionale",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-25",
+   "pubblicazione": "",
+   "descrizione": "Indizione del concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore professionale, Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e parziale al 50% (18 ore settimanali).",
+   "link": "https://www.concorsipubblici.com/comune-di-platania-concorso-educatore-professionale-catanzaro-2026",
+   "inpaId": "8cff29cfada541718657ee9450d20ea5",
+   "contratto": "tempo indeterminato",
+   "mansioni": "",
+   "titoliStudio": "Scienze dell’educazione \nScienze della formazione",
+   "requisiti": "con il medesimo atto è stato approvato il relativo bando, nel quale devono essere disciplinati in modo completo  e coerente i requisiti di partecipazione, le modalità di presentazione della domanda, le riserve, le preferenze, le  prove, il calendario, le misure di sostegno per i candidati con disabilità o DSA, il trattamento dei dati personali e  ogni altro elemento richiesto dalla disciplina vigente;",
+   "prove": "",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/det_00226_16-12-2026%20inpa.pdf",
+   "key": "inpa:8cff29cfada541718657ee9450d20ea5",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "cp:comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici"
+   ],
+   "titolo": "Comune di Platania, 1 istruttore amministrativo",
+   "ente": "Comune di Platania",
+   "profilo": "istruttore amministrativo",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-25",
+   "pubblicazione": "",
+   "descrizione": "Il Comune di Platania, in provincia di Catanzaro, bandisce un concorso pubblico per soli esami per 1 posto di istruttore amministrativo, a tempo indeterminato e parziale (18 ore settimanali). La procedura è subordinata all'esito negativo della mobilità prevista dall'art. 34-bis.\nServe un diploma di scuola secondaria di secondo grado di durata quinquennale. Le prove sono una prova scritta e una prova orale, precedute da una preselezione eventuale. La domanda si presenta online sul portale inPA.",
+   "link": "https://www.concorsipubblici.com/comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
+   "inpaId": "28506692fb824f88820f547c7e55f32e",
+   "contratto": "tempo indeterminato, part time, mobilità",
+   "mansioni": "",
+   "titoliStudio": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.\nPer qualsiasi diploma",
+   "requisiti": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.",
+   "prove": "Il programma d’esame verterà sui seguenti argomenti:\n– Nozioni di diritto costituzionale e di diritto amministrativo, con riferimento al ruolo e alle funzioni degli enti locali;\n– Elementi di ordinamento degli enti locali (D.Lgs. n. 267/2000);\n– Elementi di diritto amministrativo, con particolare…",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/comunicazione%20annullamento%20procedura%20istruttore.pdf",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-platania/"
+   ],
+   "key": "inpa:28506692fb824f88820f547c7e55f32e",
+   "primaVista": "2026-12-16",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:7bf80516bac543c0bda3405b4fdbe858",
@@ -2680,6 +2492,43 @@
    "categoria": "altro"
   },
   {
+   "id": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
+   "inpaId": "ad0d80dd18e84e098bac71aa5e393b55",
+   "fonti": [
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER FORMAZIONE GRADUATORIA DI DISPONIBILITA’ PER CONFERIMENTO INCARICHI, A TEMPO DETERMINATO, PER DIRIGENTE MEDICO – DISCIPLINA NEONATOLOGIA - TIN.",
+   "ente": "Azienda Sanitaria Provinciale Crotone",
+   "profilo": "DIRIGENTE MEDICO - DISCIPLINA NEONATOLOGIA - TIN",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-05",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "Si porta a conoscenza che questa Azienda Sanitaria Provinciale, con deliberazione n. 662 del 18/12/2026, ha approvato l’indizione del presente Avviso Pubblico per procedere alla formazione di una graduatoria di disponibilità di personale appartenente al profilo professionale di Dirigente Medico – Disciplina Neonatologia - TIN, per il conferimento di incarichi a tempo determinato e a tempo pieno, con rapporto esclusivo, per comprovate esigenze di carattere esclusivamente temporaneo o eccezionale, quali i casi di sostituzione di personale assente con diritto alla conservazione del posto, di…",
+   "mansioni": "Il colloquio verterà sulle materie inerenti alla disciplina a selezione nonché sui  compiti connessi alla funzione da conferire.",
+   "titoliStudio": "Diploma di Laurea in Medicina e Chirurgia;\nSpecializzazione nella disciplina oggetto dell’Avviso ovvero in disciplina equipollente o affine ai sensi di legge;\nSono ammessi, altresì, i candidati medici regolarmente iscritti a partire dal secondo anno del corso di formazione specialistica, con la precisazione che verranno collocati in graduatoria separata e che potranno essere eventualmente assunti subordinatamente…",
+   "requisiti": " Diploma di Laurea in Medicina e Chirurgia; \n Specializzazione nella disciplina oggetto dell’Avviso ovvero in disciplina equipollente o affine ai sensi di legge; Sono ammessi, altresì, i candidati medici regolarmente iscritti a partire dal secondo anno del corso di formazione specialistica, con la precisazione che verranno collocati in graduatoria separata e che potranno essere eventualmente assunti subordinatamente al conseguimento del titolo di specializzazione e all'esaurimento della graduatoria dei medici già specialisti alla data di scadenza del bando (art. 1, commi 547-548 della L.…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20NEONATOLOGIA%202026%20-%20SOSTI._signed.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ad0d80dd18e84e098bac71aa5e393b55",
+   "linkEnte": "www.asp.crotone.it",
+   "altriLink": [
+    "https://www.concorsipubblici.com/azienda-sanitaria-provinciale-di-crotone-concorso-medico-neonatologo-crotone-2027"
+   ],
+   "key": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "ASP Crotone"
+   ],
+   "categoria": "sanita"
+  },
+  {
    "id": "inpa:32a93dab44824740b18d9d0099a35e7d",
    "inpaId": "32a93dab44824740b18d9d0099a35e7d",
    "fonti": [
@@ -3311,6 +3160,107 @@
    "categoria": "istruzione"
   },
   {
+   "id": "inpa:30e9b6cc19fe45e8b530a86807859438",
+   "inpaId": "30e9b6cc19fe45e8b530a86807859438",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia Aeronautica Militare 2027",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 150,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-22",
+   "contratto": "",
+   "descrizione": "Concorso, per esami, per l’ammissione di 150 (centocinquanta) Allievi alla prima classe dei corsi regolari dell’Accademia Aeronautica.",
+   "mansioni": "Sul portale del reclutamento (da ora portale inPA), raggiungibile all’indirizzo www.inpa.gov.it,  verrà pubblicato il presente bando di concorso, i ter mini per la presentazione delle domande, il  reindirizzamento al portale di concorsi on -line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel portale inPA, inoltre, potranno anc he essere inserite ulteriori  informazioni comprese…",
+   "titoliStudio": "I predetti vincitori non potranno far valere gli esami universitari sostenuti  prima dell’ammissione ai corsi d’Accademia ai fini del conseguimento dell a laurea/laurea  magistrale prevista al termine del ciclo formativo.\nIn considerazione del fatto che l’ordinamento universitario non riconosce la possibilità di  conseguire più volte lo stesso titolo accademico, non potranno essere ammessi a partecipare a l …",
+   "requisiti": "I vincitori de l concorso di cui al precedente comma 1 saranno ammessi quali A llievi alla  frequenza dei corsi con riserva di accertamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmente pre vista  dalla normativa vigente.\nRequisiti di partecipazione\nAl concorso possono partecipare i giovani in possesso dei seguenti requisiti:  a. essere cittadini italiani;  b. avere compiuto il diciassettesimo anno di età e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di presentazione delle domande.\nTale requisito…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2447e9c5-0256-4964-9430-551b769746dc",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=30e9b6cc19fe45e8b530a86807859438",
+   "linkEnte": "https://concorsi.difesa.it",
+   "key": "inpa:30e9b6cc19fe45e8b530a86807859438",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Esercito Italiano",
+    "Aeronautica Militare"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:09fb97aec4724fb7b84d42e232a456c2",
+   "inpaId": "09fb97aec4724fb7b84d42e232a456c2",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Accademia Marina Militare 2027",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 171,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-22",
+   "contratto": "",
+   "descrizione": "Concorso, per esami, per l’ammissione di 171 (centosettantuno) Allievi alla prima classe dei corsi normali dell’Accademia Navale.",
+   "mansioni": "Sul portale del reclutamento (da ora portale in PA), raggiungibile all’indirizzo www.inpa.gov.it,  saranno pubblicati il presente bando di concorso, i termini per la presentazione delle domande, il  reindirizzamento al portale dei con corsi on-line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3; nel portale inPA, inoltre, potranno anche essere inserite ulte riori  informazioni comprese…",
+   "titoliStudio": "I predetti vincitori non potranno far valere gli esami universitari  sostenuti prima dell’ammissione ai corsi d’Accademia ai fini del conseguimento dell a  laurea/laurea magistrale prevista al termine del ciclo formativo.\nIn considerazione del fatto che l’ordinamento universitario non riconosce la possi bilità d i  conseguire più volte lo stesso titolo accademico, non potranno essere ammessi a partecipare a l …",
+   "requisiti": "I vincitori d el concorso di cui al precedente comma 1 saranno ammessi quali A llievi alla  frequenza dei corsi con riserva di acce rtamento, anche successiva all’ammissione, dei requisiti  prescritti e subordinatamente all’autorizzazione a effettuare assunzioni eventualmen te pre vista  dalla normativa vigente .\nRequisiti di partecipazione\nAl concorso di cui al precedente art. 1 possono partecipare i giovani in possesso dei seguenti  requisiti:  a. essere cittadini italiani;  b. avere compiuto il diciassettesimo anno di et à e non superare il giorno di compimento del  ventiduesimo anno di età alla data di scadenza del termine di…",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/94fc6094-3ee1-4ce7-8e83-d1b0b339d4ab",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=09fb97aec4724fb7b84d42e232a456c2",
+   "linkEnte": "https://concorsi.difesa.it",
+   "key": "inpa:09fb97aec4724fb7b84d42e232a456c2",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Esercito Italiano",
+    "Marina Militare"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:eff76a561563412da9313fa58e5353ba",
+   "inpaId": "eff76a561563412da9313fa58e5353ba",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e…",
+   "ente": "Ministero della Giustizia - Ufficio Centrale Archivi Notarili",
+   "profilo": "Dirigente",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 2,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-21",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e integrazioni.",
+   "mansioni": "",
+   "titoliStudio": "1. essere in possesso del diploma di laurea in giurisprudenza (vecchio ordinamento) o corrispondenti  lauree specialistiche/magistrali del nuovo ordinamento, ovvero titolo di studio conseguito all’estero,  riconosciuto equipollente alla predetta laurea in base alla legislazione vigen te in Italia, in discipline  giuridiche;",
+   "requisiti": "Requisiti di partecipazione\nPer l’ammissione alla procedura è richiesto, alla data di scadenza del termine per la  presentazione della domanda, il possesso dei seguenti requisiti:\n4. non avere procedimenti penali pendenti e non aver riportato sentenze penali di condanna o  di applicazione della pena su richiesta;\nI requisiti sopra elencati devono essere posseduti altresì alla data della successiva immissione  nel ruolo dei dirigenti dell’Amministrazione Autonoma degli Archivi N otarili – Ministero della\nLa mancanza anche di uno solo dei requisiti di ammissione alla selezione comporta  l’esclusione dalla procedura di mobilità e la decadenza…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/ac372d55-c378-4517-a747-78cec3347334",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eff76a561563412da9313fa58e5353ba",
+   "linkEnte": "",
+   "key": "inpa:eff76a561563412da9313fa58e5353ba",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Ministero della Giustizia"
+   ],
+   "categoria": "aziende"
+  },
+  {
    "id": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
    "inpaId": "6125bb6e1dfe42e5b749b34ed72f7793",
    "fonti": [
@@ -3348,9 +3298,80 @@
    "categoria": "calabria"
   },
   {
+   "id": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
+   "inpaId": "6c91eb9efc214d5db934a0dd4a7bf83f",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "CCIAA CATANZARO CROTONE VIBO VALENTIA: SELEZIONE PUBBLICA PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 3 POSTI, A TEMPO PIENO E INDETERMINATO, NELL’AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI, PER I PROFILI PROFESSIONALI DI “ISTRUTTORE PROCESSI ORGANIZZATIVI DI SUPPORTO”, “ISTRUTTORE…",
+   "ente": "Camera di Commercio Industria Artigianato e Agricoltura di Catanzaro Crotone e Vibo Valentia",
+   "profilo": "istruttore amministrativo",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 3,
+   "scadenza": "2027-01-21",
+   "pubblicazione": "2026-12-22",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "La Camera di Commercio di Catanzaro Crotone Vibo Valentia indice una selezione pubblica per titoli ed esami per la copertura di 3 posti a tempo pieno e indeterminato nell'Area degli Istruttori del CCNL Funzioni Locali, per i profili di istruttore processi organizzativi di supporto, istruttore servizi anagrafici, di regolazione del mercato e di e-government, e istruttore servizi promozionali, per lo sviluppo delle imprese, il turismo e l'orientamento al lavoro.\nÈ richiesto il diploma di scuola secondaria di secondo grado, oltre alla conoscenza della lingua inglese e degli strumenti…",
+   "mansioni": "Fornisce supporto e collabora nella gestione – a seconda della posizione ricoperta – di un  adeguato sistema di funzionament o dell’ente, dei sistemi di gestione e compliance, nella  predisposizione di documenti programmatici e nelle attività di controllo strategico e di  gestione.\nSvolge compiti istruttori all’interno dei processi nei quali opera, anche med iante raccolta,  organizzazione ed elaborazione di dati…",
+   "titoliStudio": "È richiesto il diploma di scuola secondaria di secondo grado, oltre alla conoscenza della lingua inglese e degli strumenti informatici e digitali più diffusi, accertate in sede di prova orale.",
+   "requisiti": "a) Diploma di scuola secondaria di secondo grado, riconosciuto dall’ordinamento italiano; \nb) conoscenza della lingua inglese e dell'uso degli strumenti informatici e digitali più diffusi. Tali conoscenze sono accertate nel corso della prova orale, ai sensi di quanto previsto dal Regolamento.",
+   "prove": "Qualora il numero delle domande di partecipazione pervenute sia pari o superiore a 100, l'Amministrazione si riserva la facoltà di effettuare una prova preselettiva, per ragioni di celerità, economicità ed efficacia. La preselezione consiste nella somministrazione di quesiti a risposta multipla…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/bando_Camera_Commercio_profili_Istruttore-signed.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6c91eb9efc214d5db934a0dd4a7bf83f",
+   "linkEnte": "https://czkrvv.camcom.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/camera-di-commercio-industria-artigianato-e-agricoltura-di-crotone-concorso-istruttore",
+    "https://www.concorsando.it/blog/concorsi/3-posti-di-istruttore-presso-la-camera-di-commercio-di-catanzaro-crotone-vibo-valentia/"
+   ],
+   "key": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [],
+   "categoria": "altro"
+  },
+  {
+   "id": "inpa:5cd6cf1111034d73a01b032c9bf04829",
+   "inpaId": "5cd6cf1111034d73a01b032c9bf04829",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, profilo professionale di ottica, indetto con D.C.P. del 17/12/2026",
+   "ente": "Ministero dell'Interno - Direzione centrale per gli affari generali e le politiche del personale della Polizia di Stato - Servizio Concorsi",
+   "profilo": "vice ispettore tecnico della polizia di stato profilo professionale di ottica",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 2,
+   "scadenza": "2027-01-21",
+   "pubblicazione": "2026-12-22",
+   "contratto": "",
+   "descrizione": "Si pubblica il bando del concorso pubblico, per titoli ed esami, per la copertura di n. 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, per il profilo professionale di ottica, indetto con decreto del Capo della Polizia - Direttore generale della pubblica sicurezza del 17 dicembre 2026.\nLe domande di partecipazione potranno essere presentate dalle ore 00:00 del 23.12.2026 alle ore 23:59 del 21.01.2027 , utilizzando esclusivamente la procedura informatica disponibile all’indirizzo concorsionline.poliziadistato.it…",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/cc386bb7-eefe-4ccb-b19c-3905736edc4e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5cd6cf1111034d73a01b032c9bf04829",
+   "linkEnte": "https://www.poliziadistato.it/articolo/32126b2a41a989b67553755646",
+   "key": "inpa:5cd6cf1111034d73a01b032c9bf04829",
+   "primaVista": "2026-12-22",
+   "entiMonitorati": [
+    "Polizia di Stato"
+   ],
+   "categoria": "forze"
+  },
+  {
    "id": "inpa:86cbd80054204af29462cba100afce62",
    "inpaId": "86cbd80054204af29462cba100afce62",
    "fonti": [
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "CONFERIMENTO DI INCARICO A TEMPO DETERMINATO e PART TIME (18 ORE) DI RESPONSABILE AREA FINANZIARIA EX ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 E SS.MM.II. (FUNZIONARIO – EX CAT. D)",
@@ -3364,15 +3385,18 @@
    "scadenza": "2027-01-21",
    "pubblicazione": "2026-12-21",
    "contratto": "tempo determinato, part time",
-   "descrizione": "Posto di funzionario di elevata qualificazione per Responsabile Area Finanziaria",
+   "descrizione": "conferimento di incarico a tempo determinato e part time (18 ore) di responsabile area finanziaria ex art. 110, comma 1, del d.lgs. n. 267/2000 e ss.mm.ii. (funzionario – ex cat. d)",
    "mansioni": "comprovata esperienza professionale nell'ambito del Settore Economico -Finanziario derivante dall'aver  esercitato, presso enti locali o loro società partecipate attività di lavoro dipendente o attività di  collaborazione equivalente, anche di natura autonoma, o attività di consulente esperto;",
-   "titoliStudio": "Titolo di studio:\nDiploma di laurea (DL) conseguito secondo l’ordinamento didattico previgente al regolamento di cui al  decreto del Ministro dell’università e della ricerca scientifica e tecnologica 3 novembre 1999, n. 509 in\nLa dichiarazione  del possesso di un titolo di studio equipollente ad uno di quelli sopra elencati deve riportare anche gli  estremi della norma che stabilisce l’equipollenza.",
-   "requisiti": "Possono presentare la propria candidatura i soggetti in possesso dei seguenti requisiti generali e  specifici.\nRequisiti generali:\netà non inferiore agli anni 18 e non superiore a quella prevista come limite massimo dalle norme vigenti  per il collocamento a riposo;\ncittadinanza italiana, ai sensi del D.P.C.M. 7 febbraio 1994 n. 174 art. 1 co.1;\ngodimento dei diritti civili e politici;",
-   "prove": "Per titoli e colloquio",
+   "titoliStudio": "Titolo di studio:\naver conseguito una particolare specializzazione professionale, culturale e scientifica desumibile dalla formazione universitaria e post universitaria, da eventuali pubblicazioni scientifiche e da concrete esperienze di lavoro maturate in posizioni funzionali previste per l’accesso alla dirigenza (ad esempio con riferimento al comparto Funzioni Locali si tratta delle posizioni di ex…",
+   "requisiti": "Titolo di studio:\nDiploma di laurea (DL) conseguito secondo l’ordinamento didattico previgente al regolamento di cui al decreto del Ministro dell’università e della ricerca scientifica e tecnologica 3 novembre 1999, n. 509 in Economia e Commercio, Ingegneria gestionale, o diplomi di laurea equipollenti per legge, ovvero delle corrispondenti Lauree specialistiche (LS) di cui all’ordinamento previsto dal D.M. n. 509/1999 ovvero delle corrispondenti Lauree magistrali (LM) di cui all’ordinamento previsto dal D.M. n. 270/2004, conseguiti presso un’università o altro istituto universitario statale…",
+   "prove": "Il colloquio è finalizzato alla verifica delle competenze manageriali possedute, all’approfondimento delle esperienze dichiarate, nonché all’esame di tematiche specialistiche della posizione di lavoro da ricoprire.\nIn particolare, il colloquio verterà sui seguenti argomenti:\n• profili…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6b2be6db-a079-42bc-9081-b17a1cf41e4c",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO_110_RESPONSABILE_AREA_FINANZIARIA.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86cbd80054204af29462cba100afce62",
    "linkEnte": "https://servizi.comune.fabrizia.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=2",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-fabrizia-concorso-funzionario-finanziario-vibo-valentia-2027"
+   ],
    "key": "inpa:86cbd80054204af29462cba100afce62",
    "primaVista": "2026-12-21",
    "entiMonitorati": [],
