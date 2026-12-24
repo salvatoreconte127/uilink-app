@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-23T12:30+00:00",
+ "aggiornato": "2026-12-24T12:38+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 98
+   "bandi": 101
   },
   "ConcorsiPubblici": {
    "ok": true,
@@ -11,107 +11,120 @@
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 16
+   "bandi": 15
   }
  },
- "totale": 111,
- "nuoviOggi": 2,
+ "totale": 113,
+ "nuoviOggi": 3,
  "bandi": [
   {
-   "id": "inpa:b355bef7f0f147caaff2052cfa159117",
-   "inpaId": "b355bef7f0f147caaff2052cfa159117",
+   "id": "inpa:b0dc689ebec3447f8afe197314b86d6d",
+   "inpaId": "b0dc689ebec3447f8afe197314b86d6d",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO E PIENO, AI SENSI DELL’ ART. 110 COMMA 1 DELT.U.E.L., DA DESTINARE AL SETTORE FINANZIARIO TRIBUTARIO CON PROFILO PROFESSIONALE DI “FUNZIONARIO CONTABILE” AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
-   "ente": "Comune di San Lucido",
-   "profilo": "“FUNZIONARIO CONTABILE” AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
+   "titolo": "Bando di mobilità a domanda per l’acquisizione a tempo pieno e indeterminato, mediante passaggio diretto tra amministrazioni pubbliche, di n. 45 unità dell’Area Funzionari, ex terza area, - di cui 2 riservati alla Direzione Provinciale di Bolzano - da adibire agli Uffici dell’Agenzia delle Entrate",
+   "ente": "Agenzia delle Entrate",
+   "profilo": "Area Funzionari - Funzionari gestionali",
    "sedi": [
-    "Cosenza"
+    "Nazionale"
    ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-06",
-   "pubblicazione": "2026-12-22",
-   "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "Selezione pubblica comparativa per il conferimento di un incarico a tempo pieno (36 ore settimanali) ai sensi dell’art. 110, comma 1, del T.U.E.L.,",
-   "mansioni": "",
-   "titoliStudio": "Diploma di laurea rilasciato secondo l'ordinamento previgente al DM 509/1999 in:\nLaurea specialistica ex D.M. n.509/1999 equiparata, ai sensi del DM 9 luglio\n2009, ad uno dei diplomi di laurea sub a);",
-   "requisiti": "I cittadini degli stati membri dell’Unione Europea devono altresì possedere i  seguenti requisiti:\nessere in possesso, fatta eccezione della cittadinanza italiana, di tutti gli altri  requisiti previsti per i cittadini della Repubblica;\navere adeguata conoscenza della lingua italiana.  b) età non inferiore agli anni 18 e non superiore all’età costituente il limite per il\n3  collocamento a riposo;  c) idoneità fisica all’impiego.\nL’inidoneità fisica alla mansione impedisce la costituzione del  rapporto di lavoro e sarà accertata dall’Amministrazione prima dell’assunzione in base al",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/0ac9d7d7-0d98-47eb-89c0-d57a801b9b61",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b355bef7f0f147caaff2052cfa159117",
-   "linkEnte": "",
-   "key": "inpa:b355bef7f0f147caaff2052cfa159117",
-   "primaVista": "2026-12-23",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:973d85222c1b4c999a7ec11fbfb64128",
-   "inpaId": "973d85222c1b4c999a7ec11fbfb64128",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA PER LA COPERTURA DI N. 1 UNITÀ DI PERSONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO, A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI), PRESSO IL COMUNE DI SANT’ONOFRIO.",
-   "ente": "Comune di Sant'Onofrio",
-   "profilo": "FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX  CATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-08",
-   "pubblicazione": "2026-12-23",
-   "contratto": "tempo indeterminato, part time, mobilità",
-   "descrizione": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA PER LA COPERTURA DI N. 1 UNITÀ DI \nPERSONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX \nCATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO, A \nTEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI), PRESSO IL COMUNE DI \nSANT’ONOFRIO.",
+   "nazionale": true,
+   "posti": 43,
+   "scadenza": "2027-01-23",
+   "pubblicazione": "2026-12-24",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Bando di mobilità per 45 unità, Area funzionari. di cui 2 riservati alla Direzione Provinciale di Bolzano.",
    "mansioni": "",
    "titoliStudio": "",
-   "requisiti": "",
+   "requisiti": "1 Requisiti di ammissione\n1.2 I requisiti di cui al punto precedente devono essere posseduti alla data di  scadenza del termine per la presentazione della domanda di partecipazione  e devono permanere alla data effettiva di trasferimento .\n2.2 Il candidato dovrà dichiarare di essere in possesso del nulla osta preventivo  ed incondizionato alla mobilità dell’Amministrazione di appartenenza ,  inserendolo nell’apposita sezione “Allegati” del Portale InPA, oppure  caricare nella suddetta area la dichiarazione rilasciata dall’Amministrazione  di appartenenza attestante la non sussistenza dei requisiti per cui è previsto  il rilascio del nulla…",
    "prove": "Per colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/047ad7fb-71c6-430d-88b9-7b356c5527f9",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=973d85222c1b4c999a7ec11fbfb64128",
-   "linkEnte": "https://www.comune.santonofrio.vv.it/it",
-   "key": "inpa:973d85222c1b4c999a7ec11fbfb64128",
-   "primaVista": "2026-12-23",
-   "entiMonitorati": [],
-   "categoria": "comuni"
+   "linkBando": "https://portale.inpa.gov.it/api/media/f1af2ce9-8313-4add-a38e-0721e4b748fd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b0dc689ebec3447f8afe197314b86d6d",
+   "linkEnte": "",
+   "key": "inpa:b0dc689ebec3447f8afe197314b86d6d",
+   "primaVista": "2026-12-24",
+   "entiMonitorati": [
+    "Agenzia delle Entrate"
+   ],
+   "categoria": "aziende"
   },
   {
-   "id": "cp:comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026",
+   "id": "inpa:3eb800ff31454e398f52016a24b7e6ab",
+   "inpaId": "3eb800ff31454e398f52016a24b7e6ab",
    "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici"
+    "inPA"
    ],
-   "titolo": "Comune di Calopezzati, 1 funzionario tecnico",
-   "ente": "Comune di Calopezzati",
-   "profilo": "funzionario tecnico",
+   "titolo": "Bando di mobilità a domanda per l’acquisizione a tempo pieno e indeterminato, mediante passaggio diretto tra amministrazioni pubbliche, di n. 97 unità dell’Area Assistenti, ex seconda area, - di cui 2 riservati alla Direzione Provinciale di Bolzano - da adibire agli Uffici dell’Agenzia delle Entrate",
+   "ente": "Agenzia delle Entrate",
+   "profilo": "Area Assistenti",
    "sedi": [
-    "Cosenza"
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 95,
+   "scadenza": "2027-01-23",
+   "pubblicazione": "2026-12-24",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Bando di mobilità per 97 unità, Area assistenti, di cui 2 riservati alla Direzione Provinciale di Bolzano.",
+   "mansioni": "Assistente gestionale: gestione delle attività di supporto amministrativo,  organizzativo e documentale nell'ambito dei processi dell'Agenzia; gestione  e aggiornamento di dati, archivi, documenti e informazioni di competenza;  supporto allo svolgimento degli adempimenti amministrativi, con tabili e  delle procedure di approvvigionamento; c ollaborazione alle attività di  programmazione, monitoraggio e controllo di…",
+   "titoliStudio": "",
+   "requisiti": "1 Requisiti di ammissione\n1.2 I requisiti di cui al punto precedente devono essere posseduti alla data di  scadenza del termine per la presentazione della domanda di partecipazione  e devono permanere alla data effettiva di trasferimento .\ninserendolo nell’apposita sezione “Allegati” del Portale InPA, oppure  caricare nella suddetta area la dichiarazione rilasciata dall’Amministrazione  di appartenenza attestante la non sussistenza dei requisiti per cui è previsto  il rilascio del nulla osta, ai sensi dell’articolo 30, comma 1, del decreto  legislativo n. 165/2001 .\nNon saranno accettate autodichiarazioni presentate dai candidati attestanti…",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/3a0422b6-35be-4a97-8cf7-6cbb59dd0bdd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eb800ff31454e398f52016a24b7e6ab",
+   "linkEnte": "",
+   "key": "inpa:3eb800ff31454e398f52016a24b7e6ab",
+   "primaVista": "2026-12-24",
+   "entiMonitorati": [
+    "Agenzia delle Entrate"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:9f3b551dfa304e779e3e58e3ef79acf8",
+   "inpaId": "9f3b551dfa304e779e3e58e3ef79acf8",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Bando di mobilità volontaria esterna per la copertura, mediante passaggio diretto tra amministrazioni pubbliche, di n. 67 posti dell'Area dei Funzionari - di cui 7 riservati alla Provincia Autonoma di Bolzano - presso l'Agenzia delle dogane e dei monopoli.",
+   "ente": "Agenzia delle Dogane e dei Monopoli",
+   "profilo": "Area dei Funzionari",
+   "sedi": [
+    "Trentino Alto Adige",
+    "Lombardia",
+    "Marche",
+    "Liguria",
+    "Lazio",
+    "Friuli Venezia Giulia",
+    "Piemonte",
+    "Veneto",
+    "Emilia Romagna",
+    "Sardegna",
+    "Valle d'Aosta"
    ],
    "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-23",
-   "pubblicazione": "",
-   "descrizione": "Il Comune di Calopezzati (CS) indice un concorso pubblico per esami per assumere a tempo indeterminato e parziale (91,67%, 33 ore settimanali) 1 funzionario tecnico (Area dei Funzionari e dell'Elevata Qualificazione, CCNL Funzioni Locali) da assegnare all'Area Tecnica.\nServe una laurea nelle classi indicate dal bando (architettura, ingegneria civile ed edile, ingegneria ambientale, pianificazione territoriale). Sono previste un'eventuale preselezione a risposta multipla, una prova scritta e una prova orale. La tassa di concorso è di 10 euro.",
-   "link": "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-tecnico-cosenza-2026",
-   "inpaId": "bc0d9e2806884b66938b5532fe767e83",
-   "contratto": "tempo indeterminato, part time",
-   "mansioni": "Le date e il luogo dove si svolgeranno le prove d’esame verrà pubbli cato almeno quindici giorni prima  dello svolgimento delle stesse, mediante apposito avviso sul portale I NPA e sul sito  www.comune.calopezzati.cs.it nella sezione “Amministrazione Tra sparente” – sottosezione “Bandi di  concorso”; tale avviso ha valore di notifica a tutti gli effetti e non seguirà pertanto nessun’altra  comunicazione al riguardo.",
-   "titoliStudio": "Serve una laurea nelle classi indicate dal bando (architettura, ingegneria civile ed edile, ingegneria ambientale, pianificazione territoriale).",
-   "requisiti": "Possesso di uno dei seguenti titoli di studio: - Diploma di Laurea secondo il vecchio ordinamento universitario ante D.M. 509/1999 in Architettura, Urbanistica, Pianificazione Territoriale, Urbanistica ed Ambientale, Ingegneria Edile, Ingegneria Civile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione Territoriale e Urbanistica, Politica del Territorio ed equipollenti; oppure - Laurea Specialistica ex D.M. 509/1999 nelle seguenti classi: 3/S Architettura del paesaggio, 4/S (classi lauree specialistiche in Architettura e Ingegneria Edile), 28/S (classi…",
-   "prove": "PRESELEZIONE \nLa Commissione Esaminatrice si riserva di sottoporre i candidati ad una prova preselettiva a risposta multipla sulle stesse materie oggetto delle prove d’esame, qualora a seguito di insindacabile giudizio della medesima il numero delle domande pervenute dovesse essere ritenuto…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando-Concorso_TECNICO-23-11-2026_signed.pdf",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-tecnico-presso-il-comune-di-calopezzati/"
+   "posti": 67,
+   "scadenza": "2027-01-25",
+   "pubblicazione": "2026-12-24",
+   "contratto": "mobilità",
+   "descrizione": "Bando di mobilità volontaria esterna per la copertura, mediante passaggio diretto tra amministrazioni pubbliche, di n. 67 posti dell'Area dei Funzionari - di cui 7 riservati alla Provincia Autonoma di Bolzano - presso l'Agenzia delle dogane e dei monopoli.",
+   "mansioni": "",
+   "titoliStudio": "Si precisa che per l’accesso alla famiglia professionale di Funzionario  tecnico professionale, i candidati devono essere in possesso dell’abilitazione all’esercizio della  professione di ingegnere o di architetto e dell’iscrizione all’albo degli ingegneri o degli  architetti.\nAbilitazioni Professionali, Attestazioni e Certificazioni (Legge 4/2013)”.\nTitoli di studio (fino a un massimo di 5 punti)  a) Diploma di…",
+   "requisiti": "Si precisa che per l’accesso alla famiglia professionale di Funzionario  tecnico professionale, i candidati devono essere in possesso dell’abilitazione all’esercizio della  professione di ingegnere o di architetto e dell’iscrizione all’albo degli ingegneri o degli  architetti.\nRequisiti di ammissione e cause di esclusione\nPer l’ammissione alla selezione sono richiesti, a pena di esclusione dalla procedura, i seguenti  requisiti:\nI requisiti di ammissione di cui al comma 1 devono essere posseduti dalla data di scadenza del  termine per la presentazione delle domande alla procedura e fino alla data dell’immissione nei  ruoli di…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/aad05f3b-98fe-457c-a7e3-7c951689672e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3b551dfa304e779e3e58e3ef79acf8",
+   "linkEnte": "",
+   "key": "inpa:9f3b551dfa304e779e3e58e3ef79acf8",
+   "primaVista": "2026-12-24",
+   "entiMonitorati": [
+    "Agenzia delle Dogane e dei Monopoli"
    ],
-   "key": "inpa:bc0d9e2806884b66938b5532fe767e83",
-   "primaVista": "2026-11-23",
-   "entiMonitorati": [],
-   "categoria": "comuni"
+   "categoria": "aziende"
   },
   {
    "id": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
@@ -1258,43 +1271,6 @@
     "Comuni capoluogo, Province e Città Metropolitana RC"
    ],
    "categoria": "calabria"
-  },
-  {
-   "id": "inpa:a6413ab59b094f02b1530441e6b9055e",
-   "inpaId": "a6413ab59b094f02b1530441e6b9055e",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ - profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile,…",
-   "ente": "Comune di Briatico",
-   "profilo": "Funzionario Amministrativo - Area Funzionari ed Elevate Qualificazioni",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-14",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ – profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile, ai sensi dell’art. 35, comma 3-bis, lettera b) del d.lgs. n. 165/2001, nonche’ ai sensi del comma 15 sexies dell’art. 1 del d.l. n. 144/2026, introdotto dalla legge di conversione n. 174/2026.",
-   "mansioni": "le norme previste dal Regolamento sull’Ordinamento degli Uffici e dei Servizi del Comune di Briatico,  per quanto attiene le funzioni e i compiti gestionali;",
-   "titoliStudio": "Serve una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione.",
-   "requisiti": "Titolo di studio come di seguito specificato: diploma di laurea vecchio ordinamento (DL) in: Giurisprudenza, Scienze politiche, Scienze dell’Amministrazione, Economia e Commercio; oppure Laurea specialistica (LS – DM 509/99) o Laurea magistrale (LM – DM 270/04) equiparata ad uno dei diplomi di Laurea (DL) specificati, oppure una tra le seguenti lauree triennali: DM 509/99 DM 270/2004 02-Scienze dei servizi giuridici L 14 –Scienze dei servizi giuridici 15 –Scienze politiche e delle relazioni internazionali L 36 –Scienze politiche e delle relazioni internazionali 17 –Scienze dell’economia e…",
-   "prove": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nÈ prevista una sola prova scritta, con…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20Funzionario%20Amministrativo_signed%20%281%29.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
-   "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-briatico-concorso-funzionario-amministrativo-vibo-valentia-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-amministrativo-presso-il-comune-di-briatico/"
-   ],
-   "key": "inpa:a6413ab59b094f02b1530441e6b9055e",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [],
-   "categoria": "comuni"
   },
   {
    "id": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
@@ -2564,6 +2540,37 @@
    "categoria": "comuni"
   },
   {
+   "id": "inpa:b355bef7f0f147caaff2052cfa159117",
+   "inpaId": "b355bef7f0f147caaff2052cfa159117",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO E PIENO, AI SENSI DELL’ ART. 110 COMMA 1 DELT.U.E.L., DA DESTINARE AL SETTORE FINANZIARIO TRIBUTARIO CON PROFILO PROFESSIONALE DI “FUNZIONARIO CONTABILE” AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
+   "ente": "Comune di San Lucido",
+   "profilo": "“FUNZIONARIO CONTABILE” AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D)",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-06",
+   "pubblicazione": "2026-12-22",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "Selezione pubblica comparativa per il conferimento di un incarico a tempo pieno (36 ore settimanali) ai sensi dell’art. 110, comma 1, del T.U.E.L.,",
+   "mansioni": "",
+   "titoliStudio": "Diploma di laurea rilasciato secondo l'ordinamento previgente al DM 509/1999 in:\nLaurea specialistica ex D.M. n.509/1999 equiparata, ai sensi del DM 9 luglio\n2009, ad uno dei diplomi di laurea sub a);",
+   "requisiti": "I cittadini degli stati membri dell’Unione Europea devono altresì possedere i  seguenti requisiti:\nessere in possesso, fatta eccezione della cittadinanza italiana, di tutti gli altri  requisiti previsti per i cittadini della Repubblica;\navere adeguata conoscenza della lingua italiana.  b) età non inferiore agli anni 18 e non superiore all’età costituente il limite per il\n3  collocamento a riposo;  c) idoneità fisica all’impiego.\nL’inidoneità fisica alla mansione impedisce la costituzione del  rapporto di lavoro e sarà accertata dall’Amministrazione prima dell’assunzione in base al",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/0ac9d7d7-0d98-47eb-89c0-d57a801b9b61",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b355bef7f0f147caaff2052cfa159117",
+   "linkEnte": "",
+   "key": "inpa:b355bef7f0f147caaff2052cfa159117",
+   "primaVista": "2026-12-23",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:4600acd5c77b4bfd83463bd321d5874f",
    "inpaId": "4600acd5c77b4bfd83463bd321d5874f",
    "fonti": [
@@ -2595,6 +2602,74 @@
    ],
    "key": "inpa:4600acd5c77b4bfd83463bd321d5874f",
    "primaVista": "2026-12-18",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:a6413ab59b094f02b1530441e6b9055e",
+   "inpaId": "a6413ab59b094f02b1530441e6b9055e",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ - profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile,…",
+   "ente": "Comune di Briatico",
+   "profilo": "Funzionario Amministrativo - Area Funzionari ed Elevate Qualificazioni",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-07",
+   "pubblicazione": "2026-12-14",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ – profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile, ai sensi dell’art. 35, comma 3-bis, lettera b) del d.lgs. n. 165/2001, nonche’ ai sensi del comma 15 sexies dell’art. 1 del d.l. n. 144/2026, introdotto dalla legge di conversione n. 174/2026.",
+   "mansioni": "le norme previste dal Regolamento sull’Ordinamento degli Uffici e dei Servizi del Comune di Briatico,  per quanto attiene le funzioni e i compiti gestionali;",
+   "titoliStudio": "Serve una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione.",
+   "requisiti": "Titolo di studio come di seguito specificato: diploma di laurea vecchio ordinamento (DL) in: Giurisprudenza, Scienze politiche, Scienze dell’Amministrazione, Economia e Commercio; oppure Laurea specialistica (LS – DM 509/99) o Laurea magistrale (LM – DM 270/04) equiparata ad uno dei diplomi di Laurea (DL) specificati, oppure una tra le seguenti lauree triennali: DM 509/99 DM 270/2004 02-Scienze dei servizi giuridici L 14 –Scienze dei servizi giuridici 15 –Scienze politiche e delle relazioni internazionali L 36 –Scienze politiche e delle relazioni internazionali 17 –Scienze dell’economia e…",
+   "prove": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nÈ prevista una sola prova scritta, con…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20Funzionario%20Amministrativo_signed%20%281%29.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-briatico-concorso-funzionario-amministrativo-vibo-valentia-2026",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-amministrativo-presso-il-comune-di-briatico/"
+   ],
+   "key": "inpa:a6413ab59b094f02b1530441e6b9055e",
+   "primaVista": "2026-12-14",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:973d85222c1b4c999a7ec11fbfb64128",
+   "inpaId": "973d85222c1b4c999a7ec11fbfb64128",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA PER LA COPERTURA DI N. 1 UNITÀ DI PERSONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO, A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI), PRESSO IL COMUNE DI SANT’ONOFRIO.",
+   "ente": "Comune di Sant'Onofrio",
+   "profilo": "FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX  CATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-08",
+   "pubblicazione": "2026-12-23",
+   "contratto": "tempo indeterminato, part time, mobilità",
+   "descrizione": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA PER LA COPERTURA DI N. 1 UNITÀ DI \nPERSONALE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX \nCATEGORIA D) – PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO, A \nTEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI), PRESSO IL COMUNE DI \nSANT’ONOFRIO.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/047ad7fb-71c6-430d-88b9-7b356c5527f9",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=973d85222c1b4c999a7ec11fbfb64128",
+   "linkEnte": "https://www.comune.santonofrio.vv.it/it",
+   "key": "inpa:973d85222c1b4c999a7ec11fbfb64128",
+   "primaVista": "2026-12-23",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -3265,11 +3340,12 @@
    "inpaId": "6125bb6e1dfe42e5b749b34ed72f7793",
    "fonti": [
     "Concorsando",
+    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "Comune di Vibo Valentia - Selezione pubblica per titoli ed esami, per la copertura a tempo indeterminato e pieno di n. 1 (uno) posto di Istruttore di Polizia Locale - Area degli Istruttori (ex cat. C1), comparto Funzioni Locali",
    "ente": "Comune di Vibo Valentia",
-   "profilo": "AGENTE POLIZIA LOCALE \"ISTRUTTORE\"",
+   "profilo": "poliziotto municipale , agente di polizia municipale , agente polizia locale",
    "sedi": [
     "Vibo Valentia"
    ],
@@ -3281,13 +3357,14 @@
    "descrizione": "Il Comune di Vibo Valentia indice un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato (36 ore settimanali) di istruttore di polizia locale (Area degli istruttori).\nSono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente di guida di categoria B. Le prove sono una prova scritta a domande a risposta aperta e un colloquio; con più di 50 candidati è prevista una preselezione con quiz a risposta multipla.",
    "mansioni": "Elementi di Diritto e Procedura Penale, con particolare riferimento agli atti e all’attività di Polizia\nNorme sulla Circolazione Stradale e attività di infortunistica stradale;\nIl conferimento dei dati personali è obbligatorio per consentire lo svolgimento delle attività di selezione,  l’instaurazione e la gestione del rapporto di lavoro.",
    "titoliStudio": "Sono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente di guida di categoria B. Le prove sono una prova scritta a domande a risposta aperta e un colloquio; con più di 50 candidati è prevista una preselezione con quiz a risposta multipla.",
-   "requisiti": "Sono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente di guida di categoria B. Le prove sono una prova scritta a domande a risposta aperta e un colloquio; con più di 50 candidati è prevista una preselezione con quiz a risposta multipla.",
-   "prove": "Il Comune di Vibo Valentia indice un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato (36 ore settimanali) di istruttore di polizia locale (Area degli istruttori).\nSono richiesti il diploma di scuola secondaria di secondo grado di durata quinquennale e la patente…",
+   "requisiti": "Per l'ammissione alla selezione e all'accesso al successivo rapporto di impiego sono richiesti a pena di esclusione i seguenti requisiti:\na. Cittadinanza italiana salvo le equiparazioni stabilite dalle leggi vigenti o cittadinanza in uno dei paesi dell’Unione Europea;\nb. Età non inferiore ad anni 18 compiuti alla data di scadenza del termine stabilito nel presente bando di concorso per la presentazione della domanda di ammissione;\nc. Idoneità psico-fisica attitudinale all'impiego ed alle mansioni proprie del profilo professionale oggetto della selezione ai sensi della vigente normativa,…",
+   "prove": "Preselezione \nQualora il numero dei candidati ammessi sia superiore a 50 (cinquanta), verrà effettuata una preselezione da svolgersi attraverso quiz a risposta multipla il cui contenuto è da riferirsi ad argomenti di cultura generale e/o attitudinali.\n1° Prova scritta\nLa prova consiste in domande…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/0f8913c8-b0f5-4163-8751-fc6befb6b503",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20Istruttore%20di%20Vigilanza%202026.pdf%20PUBBLICATO.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6125bb6e1dfe42e5b749b34ed72f7793",
    "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=24195&anno=2026&idsezione=70&permalink",
    "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-vibo-valentia-concorso-poliziotto-municipale-agente-di-polizia-municipale-agente-polizia",
     "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-di-polizia-locale-presso-il-comune-di-vibo-valentia/"
    ],
    "key": "inpa:6125bb6e1dfe42e5b749b34ed72f7793",
