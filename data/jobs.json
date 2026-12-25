@@ -1,536 +1,22 @@
 {
- "aggiornato": "2026-12-24T12:38+00:00",
+ "aggiornato": "2026-12-25T12:25+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 101
+   "bandi": 90
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 48
+   "bandi": 42
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 15
+   "bandi": 13
   }
  },
- "totale": 113,
- "nuoviOggi": 3,
+ "totale": 102,
+ "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:b0dc689ebec3447f8afe197314b86d6d",
-   "inpaId": "b0dc689ebec3447f8afe197314b86d6d",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Bando di mobilità a domanda per l’acquisizione a tempo pieno e indeterminato, mediante passaggio diretto tra amministrazioni pubbliche, di n. 45 unità dell’Area Funzionari, ex terza area, - di cui 2 riservati alla Direzione Provinciale di Bolzano - da adibire agli Uffici dell’Agenzia delle Entrate",
-   "ente": "Agenzia delle Entrate",
-   "profilo": "Area Funzionari - Funzionari gestionali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 43,
-   "scadenza": "2027-01-23",
-   "pubblicazione": "2026-12-24",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Bando di mobilità per 45 unità, Area funzionari. di cui 2 riservati alla Direzione Provinciale di Bolzano.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "1 Requisiti di ammissione\n1.2 I requisiti di cui al punto precedente devono essere posseduti alla data di  scadenza del termine per la presentazione della domanda di partecipazione  e devono permanere alla data effettiva di trasferimento .\n2.2 Il candidato dovrà dichiarare di essere in possesso del nulla osta preventivo  ed incondizionato alla mobilità dell’Amministrazione di appartenenza ,  inserendolo nell’apposita sezione “Allegati” del Portale InPA, oppure  caricare nella suddetta area la dichiarazione rilasciata dall’Amministrazione  di appartenenza attestante la non sussistenza dei requisiti per cui è previsto  il rilascio del nulla…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/f1af2ce9-8313-4add-a38e-0721e4b748fd",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b0dc689ebec3447f8afe197314b86d6d",
-   "linkEnte": "",
-   "key": "inpa:b0dc689ebec3447f8afe197314b86d6d",
-   "primaVista": "2026-12-24",
-   "entiMonitorati": [
-    "Agenzia delle Entrate"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:3eb800ff31454e398f52016a24b7e6ab",
-   "inpaId": "3eb800ff31454e398f52016a24b7e6ab",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Bando di mobilità a domanda per l’acquisizione a tempo pieno e indeterminato, mediante passaggio diretto tra amministrazioni pubbliche, di n. 97 unità dell’Area Assistenti, ex seconda area, - di cui 2 riservati alla Direzione Provinciale di Bolzano - da adibire agli Uffici dell’Agenzia delle Entrate",
-   "ente": "Agenzia delle Entrate",
-   "profilo": "Area Assistenti",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 95,
-   "scadenza": "2027-01-23",
-   "pubblicazione": "2026-12-24",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Bando di mobilità per 97 unità, Area assistenti, di cui 2 riservati alla Direzione Provinciale di Bolzano.",
-   "mansioni": "Assistente gestionale: gestione delle attività di supporto amministrativo,  organizzativo e documentale nell'ambito dei processi dell'Agenzia; gestione  e aggiornamento di dati, archivi, documenti e informazioni di competenza;  supporto allo svolgimento degli adempimenti amministrativi, con tabili e  delle procedure di approvvigionamento; c ollaborazione alle attività di  programmazione, monitoraggio e controllo di…",
-   "titoliStudio": "",
-   "requisiti": "1 Requisiti di ammissione\n1.2 I requisiti di cui al punto precedente devono essere posseduti alla data di  scadenza del termine per la presentazione della domanda di partecipazione  e devono permanere alla data effettiva di trasferimento .\ninserendolo nell’apposita sezione “Allegati” del Portale InPA, oppure  caricare nella suddetta area la dichiarazione rilasciata dall’Amministrazione  di appartenenza attestante la non sussistenza dei requisiti per cui è previsto  il rilascio del nulla osta, ai sensi dell’articolo 30, comma 1, del decreto  legislativo n. 165/2001 .\nNon saranno accettate autodichiarazioni presentate dai candidati attestanti…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/3a0422b6-35be-4a97-8cf7-6cbb59dd0bdd",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eb800ff31454e398f52016a24b7e6ab",
-   "linkEnte": "",
-   "key": "inpa:3eb800ff31454e398f52016a24b7e6ab",
-   "primaVista": "2026-12-24",
-   "entiMonitorati": [
-    "Agenzia delle Entrate"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:9f3b551dfa304e779e3e58e3ef79acf8",
-   "inpaId": "9f3b551dfa304e779e3e58e3ef79acf8",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Bando di mobilità volontaria esterna per la copertura, mediante passaggio diretto tra amministrazioni pubbliche, di n. 67 posti dell'Area dei Funzionari - di cui 7 riservati alla Provincia Autonoma di Bolzano - presso l'Agenzia delle dogane e dei monopoli.",
-   "ente": "Agenzia delle Dogane e dei Monopoli",
-   "profilo": "Area dei Funzionari",
-   "sedi": [
-    "Trentino Alto Adige",
-    "Lombardia",
-    "Marche",
-    "Liguria",
-    "Lazio",
-    "Friuli Venezia Giulia",
-    "Piemonte",
-    "Veneto",
-    "Emilia Romagna",
-    "Sardegna",
-    "Valle d'Aosta"
-   ],
-   "nazionale": false,
-   "posti": 67,
-   "scadenza": "2027-01-25",
-   "pubblicazione": "2026-12-24",
-   "contratto": "mobilità",
-   "descrizione": "Bando di mobilità volontaria esterna per la copertura, mediante passaggio diretto tra amministrazioni pubbliche, di n. 67 posti dell'Area dei Funzionari - di cui 7 riservati alla Provincia Autonoma di Bolzano - presso l'Agenzia delle dogane e dei monopoli.",
-   "mansioni": "",
-   "titoliStudio": "Si precisa che per l’accesso alla famiglia professionale di Funzionario  tecnico professionale, i candidati devono essere in possesso dell’abilitazione all’esercizio della  professione di ingegnere o di architetto e dell’iscrizione all’albo degli ingegneri o degli  architetti.\nAbilitazioni Professionali, Attestazioni e Certificazioni (Legge 4/2013)”.\nTitoli di studio (fino a un massimo di 5 punti)  a) Diploma di…",
-   "requisiti": "Si precisa che per l’accesso alla famiglia professionale di Funzionario  tecnico professionale, i candidati devono essere in possesso dell’abilitazione all’esercizio della  professione di ingegnere o di architetto e dell’iscrizione all’albo degli ingegneri o degli  architetti.\nRequisiti di ammissione e cause di esclusione\nPer l’ammissione alla selezione sono richiesti, a pena di esclusione dalla procedura, i seguenti  requisiti:\nI requisiti di ammissione di cui al comma 1 devono essere posseduti dalla data di scadenza del  termine per la presentazione delle domande alla procedura e fino alla data dell’immissione nei  ruoli di…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/aad05f3b-98fe-457c-a7e3-7c951689672e",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3b551dfa304e779e3e58e3ef79acf8",
-   "linkEnte": "",
-   "key": "inpa:9f3b551dfa304e779e3e58e3ef79acf8",
-   "primaVista": "2026-12-24",
-   "entiMonitorati": [
-    "Agenzia delle Dogane e dei Monopoli"
-   ],
-   "categoria": "aziende"
-  },
-  {
-   "id": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
-   "inpaId": "2a30371ee6ac4947ab1e18dd970f2902",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Procedura di stabilizzazione (ai sensi dell’art. 3, comma 5, del D.L. 44/2023) a tempo indeterminato e parziale a 18 ore lavorative settimanali di n. 1 unità lavorativa Area “Operatori esperti” Profilo “Idraulico”",
-   "ente": "Comune di Casali del Manco",
-   "profilo": "Idraulico",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-12-14",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 44/2023, riservata al personale titolare di contratto di lavoro subordinato a tempo determinato e parziale con il Comune di Casali del Manco, per l’assunzione a tempo indeterminato e parziale a 18 ore lavorative settimanali di n. 1 unità lavorativa appartenente all’area degli “Operatori esperti” con profilo professionale di “Idraulico”.",
-   "mansioni": " che il vincitore della selezione, una volta assunto, sarà tenuto a svolgere le mansioni proprie  del profilo professionale attribuito e dell’Area degli “Operatori esperti” (come specificate  nell’allegato A al CCNL 16 novembre 2022), nonché le eventuali mansioni definite sulla  base dei regolamenti dell’Ente, fatto salvo quanto previsto dall’art. 52 del D.Lgs. n.\n165/2001 in materia di attribuzione di mansioni…",
-   "titoliStudio": "",
-   "requisiti": "Indizione procedura di stabilizzazione, ai sensi  personale titolare di contratto di lavoro subordinato a di Casali del Manco e in possesso dei requisiti\nAVVISO  rocedura di stabilizzazione, ai sensi dell’art. 3, comma 5, del D.L. 44/2023, riservata al  personale titolare di contratto di lavoro subordinato a tempo determinato e parziale e in possesso dei requisiti previsti nel presente avviso, per l\nnon continuativi, negli ultimi otto anni, presso l'amministrazione che procede all'assunzione, che sia  stato assunto a tempo determinato a seguito di procedure concorsuali conformi ai principi di cui  all'articolo 35 del decreto legislativo 30…",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/47e2c496-dafc-4e67-86c6-7090726ef055",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2a30371ee6ac4947ab1e18dd970f2902",
-   "linkEnte": "",
-   "key": "inpa:2a30371ee6ac4947ab1e18dd970f2902",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:e94a7bd6da614a19ae286ac976b2a9e6",
-   "inpaId": "e94a7bd6da614a19ae286ac976b2a9e6",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 13 POSTI DI DIRIGENTE MEDICO - AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Crotone",
-    "Catanzaro",
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 13,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-25",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 13 POSTI DI DIRIGENTE MEDICO - AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI PATOLOGIA CLINICA DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla  procedura di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso  (30 giorni), decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/5f1d019c-5a9c-410f-aebb-2c415dc5cae1",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e94a7bd6da614a19ae286ac976b2a9e6",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22223",
-   "key": "inpa:e94a7bd6da614a19ae286ac976b2a9e6",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:9de9fed71d9744b3aab69dfc9492cf59",
-   "inpaId": "9de9fed71d9744b3aab69dfc9492cf59",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 26 POSTI DI DIRIGENTE MEDICO – AREA DI SANITÀ PUBBLICA – DISCIPLINA DI IGIENE…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Catanzaro",
-    "Vibo Valentia",
-    "Cosenza",
-    "Reggio Calabria",
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 26,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-25",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 26 POSTI DI DIRIGENTE MEDICO – AREA DI SANITÀ PUBBLICA – DISCIPLINA DI IGIENE E MEDICINA PREVENTIVA, DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla  procedura di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso  (30 giorni), decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/c01d55e8-3d91-4949-ae7b-e62313afc3fb",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9de9fed71d9744b3aab69dfc9492cf59",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22291",
-   "key": "inpa:9de9fed71d9744b3aab69dfc9492cf59",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:e50f8f2b294c4c0890deb20c10236d5a",
-   "inpaId": "e50f8f2b294c4c0890deb20c10236d5a",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 13 POSTI DI DIRIGENTE MEDICO – AREA DELLA MEDICINA DIAGNOSTICA E DEI SERVIZI – DISCIPLINA DI PATOLOGIA CLINICA, NON COPERTI CON…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Cosenza",
-    "Crotone",
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 13,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-25",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Azienda per il governo della sanità della regione calabria – azienda zero – concorso pubblico, per titoli ed esami, per la copertura a tempo pieno e indeterminato di n. 13 posti di dirigente medico – area della medicina diagnostica e dei servizi – disciplina di patologia clinica, non coperti con contestuale avviso di mobilità da destinare alle seguenti aziende del servizio sanitario regionale",
-   "mansioni": "3) prova orale (max 20 punti) : sulle materie inerenti alla disciplina a concorso nonché sui  compiti connessi alla funzione da conferire.\nLa data e la sede in cui si svolgeranno le prove d’esame saranno notificate ai candidati  mediante avviso pubblicato su “inPA” almeno 15 giorni prima dell’inizio delle prove scritta  e pratica ed almeno 20 giorni prima della prova orale.",
-   "titoliStudio": "Titolo di studio: Laurea in Medicina e Chirurgia;\nIscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro).\nL’iscrizione al corrispondente Albo Professionale di uno dei Paesi dell’Unione Europea consente la partecipazione al concorso pubblico, fermo restando l’obbligo dell’iscrizione all’Albo in Italia…",
-   "requisiti": "• Titolo di studio: Laurea in Medicina e Chirurgia; \n• Iscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro). L’iscrizione al corrispondente Albo Professionale di uno dei Paesi dell’Unione Europea consente la partecipazione al concorso pubblico, fermo restando l’obbligo dell’iscrizione all’Albo in Italia prima dell’assunzione in servizio; \n• Specializzazione in Patologia Clinica e/o discipline equipollenti e/o affini o in alternativa: \n▪ iscrizione a partire dal secondo anno del Corso di…",
-   "prove": "Le prove di esame, per le quali la Commissione dispone di 80 punti, sono articolate come previsto dall’art. 26 del D.P.R. del 10 dicembre 1997, n. 483 e s.m.i. in: \n1) prova scritta (max 30 punti): relazione su caso clinico simulato o su argomenti inerenti alla disciplina messa a concorso o…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Allegato_2_Bando_di_Concorso_di_Patologia%20Clinica.pdf.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e50f8f2b294c4c0890deb20c10236d5a",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22238",
-   "altriLink": [
-    "https://www.concorsipubblici.com/azienda-il-governo-della-sanita-della-regione-calabria-azienda-zero-concorso-medico-patologo"
-   ],
-   "key": "inpa:e50f8f2b294c4c0890deb20c10236d5a",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "Azienda Zero Calabria",
-    "Regione Calabria – Bandi e avvisi"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:ba9a29c868e742af89bea94e931dd593",
-   "inpaId": "ba9a29c868e742af89bea94e931dd593",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 2 POSTI DI DIRIGENTE MEDICO - AREA CHIRURGICA E DELLE SPECIALITA' CHIRURGICHE - DISCIPLINA DI CHIRURGIA MAXILLO - FACCIALE, NON…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "chirurgo maxillo facciale",
-   "sedi": [
-    "Reggio Calabria",
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-25",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Azienda per il governo della sanità della regione calabria – azienda zero – concorso pubblico, per titoli ed esami, per la copertura a tempo pieno e indeterminato di n. 2 posti di dirigente medico – area chirurgica e delle specialita’ chirurgiche – disciplina di chirurgia maxillo – facciale, non coperti con contestuale avviso di mobilità,da destinare alle aziende del servizio sanitario regionale",
-   "mansioni": "3) prova orale (max 20 punti) : sulle materie inerenti alla disciplina a concorso nonché sui  compiti connessi alla funzione da conferire.\nLa data e la sede in cui si svolgeranno le prove d’esame saranno notificate ai candidati  mediante avviso pubblicato su “inPA” almeno 15 giorni prima dell’inizio delle prove scritta  e pratica ed almeno 20 giorni prima della prova orale.",
-   "titoliStudio": "Titolo di studio: Laurea in Medicina e Chirurgia;\nIscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro).\nL’iscrizione al corrispondente Albo Professionale di uno dei Paesi dell’Unione Europea consente la partecipazione al concorso pubblico, fermo restando l’obbligo dell’iscrizione all’Albo in Italia…",
-   "requisiti": "• Titolo di studio: Laurea in Medicina e Chirurgia; \n• Iscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro). L’iscrizione al corrispondente Albo Professionale di uno dei Paesi dell’Unione Europea consente la partecipazione al concorso pubblico, fermo restando l’obbligo dell’iscrizione all’Albo in Italia prima dell’assunzione in servizio; \n• Specializzazione in Chirurgia Maxillo-Facciale e/o discipline equipollenti e/o affini o in alternativa: \n▪ iscrizione a partire dal secondo anno del…",
-   "prove": "Le prove di esame: \n1) prova scritta (max 30 punti): relazione su caso clinico simulato o su argomenti inerenti alla disciplina messa a concorso o soluzione di una serie di quesiti a risposta sintetica inerenti alla disciplina stessa; \n2) prova pratica (max 30 punti): su tecniche e manualità…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Allegato_2_Bando_di_Concorso_di_Chirurgia%20Maxillo-Facciale.pdf.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ba9a29c868e742af89bea94e931dd593",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22254",
-   "altriLink": [
-    "https://www.concorsipubblici.com/azienda-il-governo-della-sanita-della-regione-calabria-azienda-zero-concorso-chirurgo-maxillo"
-   ],
-   "key": "inpa:ba9a29c868e742af89bea94e931dd593",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "Azienda Zero Calabria",
-    "Regione Calabria – Bandi e avvisi"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:63fa494919a54a5f85220b5eb1c98e48",
-   "inpaId": "63fa494919a54a5f85220b5eb1c98e48",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 26 POSTI DI DIRIGENTE MEDICO – AREA DI SANITÀ PUBBLICA – DISCIPLINA DI IGIENE E MEDICINA PREVENTIVA, NON COPERTI CON CONTESTUALE…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Crotone",
-    "Cosenza",
-    "Catanzaro",
-    "Vibo Valentia",
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 26,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-25",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "Azienda per il governo della sanità della regione calabria – azienda zero – concorso pubblico, per titoli ed esami, per la copertura a tempo pieno e indeterminato di n. 26 posti di dirigente medico – area di sanità pubblica – disciplina di igiene e medicina preventiva, non coperti con contestuale avviso di mobilità da destinare alle aziende del servizio sanitario regionale",
-   "mansioni": "3) prova orale (max 20 punti) : sulle materie inerenti alla disciplina a concorso nonché sui  compiti connessi alla funzione da conferire.\nLa data e la sede in cui si svolgeranno le prove d’esame saranno notificate ai candidati  mediante avviso pubblicato su “inPA” almeno 15 giorni prima dell’inizio delle prove scritta  e pratica ed almeno 20 giorni prima della prova orale.",
-   "titoliStudio": "Titolo di studio: Laurea in Medicina e Chirurgia;\nIscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro).\nSpecializzazione in Igiene e Medicina Preventiva e/o discipline equipollenti e/o affini o in alternativa:\nmedicina e chirurgia",
-   "requisiti": "• Titolo di studio: Laurea in Medicina e Chirurgia; \n• Iscrizione all’Albo dell’Ordine dei Medici Chirurghi (che dovrà essere in ogni caso posseduta all’atto di sottoscrizione del contratto individuale di lavoro). \n• Specializzazione in Igiene e Medicina Preventiva e/o discipline equipollenti e/o affini o in alternativa: \n▪ iscrizione a partire dal secondo anno del Corso di specializzazione in Igiene e Medicina Preventiva o discipline equipollenti o affini, ai sensi dell’art. 1, commi 547, 548 e 548 bis, della Legge 145/2018 e s.m.i., della nota del Ministero della Salute prot. n. 40367…",
-   "prove": "Le prove di esame, per le quali la Commissione dispone di 80 punti, sono articolate come previsto dall’art. 26 del D.P.R. del 10 dicembre 1997, n. 483 e s.m.i. in: \n1) prova scritta (max 30 punti): relazione su caso clinico simulato o su argomenti inerenti alla disciplina messa a concorso o…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Allegato_2_Bando_di_Concorso_di_Igiene%20e%20Medicina%20Preventiva.pdf.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=63fa494919a54a5f85220b5eb1c98e48",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22306",
-   "altriLink": [
-    "https://www.concorsipubblici.com/azienda-il-governo-della-sanita-della-regione-calabria-azienda-zero-concorso-medico-igiene-cosenza"
-   ],
-   "key": "inpa:63fa494919a54a5f85220b5eb1c98e48",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "Azienda Zero Calabria",
-    "Regione Calabria – Bandi e avvisi"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:42a0e8b04a664f338df663dfdae19cad",
-   "inpaId": "42a0e8b04a664f338df663dfdae19cad",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO -  AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 2 POSTI DI DIRIGENTE MEDICO - AREA CHIRURGICA E DELLE SPECIALITA'…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Reggio Calabria",
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-25",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 2 POSTI DI DIRIGENTE MEDICO - AREA CHIRURGICA E DELLE SPECIALITA' CHIRURGICHE - DISCIPLINA DI CHIRURGIA MAXILLO - FACCIALE DA DESTINARE ALLE AZIENDE DEL SERVIZIO SANITARIO REGIONALE",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla  procedura di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso  (30 giorni), decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2dde7edf-b989-4e2d-b7e2-00dec5ed5c25",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42a0e8b04a664f338df663dfdae19cad",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22269",
-   "key": "inpa:42a0e8b04a664f338df663dfdae19cad",
-   "primaVista": "2026-11-25",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:d92eb68960e847eaa521ccddf25f8409",
-   "inpaId": "d92eb68960e847eaa521ccddf25f8409",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "CONCORSO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% DI N. 1 AUTISTA (PATENTE C CON CQC MERCI) AREA DEGLI OPERATORI ESPERTI DEL CCNL FUNZIONI LOCALI . COMUNE DI LUZZI.",
-   "ente": "Comune di Luzzi",
-   "profilo": "OPERAIO SPECIALIZZATO AUTISTA PATENTE C CON CQC MERCI",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-24",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Luzzi (Cosenza) indice un concorso pubblico, per esami, per assumere a tempo indeterminato e part-time al 50% (18 ore settimanali) 1 operaio specializzato autista con patente C e CQC (merci), area degli operatori esperti (ex categoria B).\nIl titolo richiesto è un attestato di qualifica professionale tecnica biennale, un diploma di istruzione tecnica o una laurea; in alternativa bastano l'obbligo scolastico e due anni di esperienza lavorativa pertinente negli ultimi cinque anni. Sono previste una prova pratico-attitudinale e una prova orale.",
-   "mansioni": "I lavoratori in possesso del profilo professionale di Operatore tecnico esperto svolgono, a titolo non esaustivo  e nel rispetto delle istruzioni di massima ricevute, i seguenti compiti ed attività:\nassolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività  lavorativa retribuita) maturati negli ultimi cinque anni, inerente le mansioni del posto messo a concorso  in pubbliche…",
-   "titoliStudio": "Titolo di studio:\nattestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore;\nin alternativa - diploma di istruzione tecnica (scuola secondaria di secondo grado) o…",
-   "requisiti": "Titolo di studio: \n- attestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore; \nin alternativa - diploma di istruzione tecnica (scuola secondaria di secondo grado) o una laurea; \nin alternativa - assolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività lavorativa retribuita) maturati negli ultimi cinque…",
-   "prove": "Il programma d'esame prevede una prova pratica-attitudinale e una prova orale come di seguito descritte:\n• prova pratica-attitudinale: la prova potrà consistere nell’utilizzo di una macchina operatrice complessa e/o nella conduzione di un autocarro e/o nella soluzione di uno o più casi pratici…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20Concorso%20Autista%20C.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d92eb68960e847eaa521ccddf25f8409",
-   "linkEnte": "https://www.comunediluzzi.it/it",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-autista-cosenza-2026-0",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-operaio-specializzato-autista-con-patente-c-presso-il-comune-di-luzzi/"
-   ],
-   "key": "inpa:d92eb68960e847eaa521ccddf25f8409",
-   "primaVista": "2026-11-24",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:cffe343d924144dd895e917ff8c753fd",
-   "inpaId": "cffe343d924144dd895e917ff8c753fd",
-   "fonti": [
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "CONCORSO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% DI N. 1 AUTISTA (PATENTE D CON CQC PERSONE) AREA DEGLI OPERATORI ESPERTI DEL CCNL FUNZIONI LOCALI . COMUNE DI LUZZI.",
-   "ente": "Comune di Luzzi",
-   "profilo": "OPERAIO SPECIALIZZATO AUTISTA PATENTE D CON CQC PERSONE",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-24",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "CONCORSO PUBBLICO PER ESAMI PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% -18 ORE - DI N. 1 UNITÀ DI PERSONALE CON IL PROFILO DI OPERAIO SPECIALIZZATO AUTISTA (PATENTE D CON CQC PERSONE) DELL'AREA DEGLI OPERATORI ESPERTI (EX CATEGORIA B) DEL CCNL FUNZIONI LOCALI . COMUNE DI LUZZI.",
-   "mansioni": "I lavoratori in possesso del profilo professionale di Operatore tecnico esperto svolgono, a titolo non esaustivo  e nel rispetto delle istruzioni di massima ricevute, i seguenti compiti ed attività:\nassolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività  lavorativa retribuita) maturati negli ultimi cinque anni, inerente le mansioni del posto messo a concorso  in pubbliche…",
-   "titoliStudio": "Titolo di studio:\nattestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore;\ndiploma di istruzione tecnica (scuola secondaria di secondo grado) o una laurea;\nQualifica…",
-   "requisiti": "Titolo di studio: \n- attestato o diploma di qualifica professionale, avente durata almeno biennale ad indirizzo tecnico, (post Scuola Secondaria di Primo Grado) rilasciato da scuole o Istituti Professionali di Stato, dalla Regione o da centri di formazione professionale legalmente riconosciuti od eventualmente titolo superiore; \nin alternativa \n- diploma di istruzione tecnica (scuola secondaria di secondo grado) o una laurea; \nin alternativa \n- assolvimento dell’obbligo scolastico unitamente a due anni di esperienza professionale (attività lavorativa retribuita) maturati negli ultimi cinque…",
-   "prove": "Il programma d'esame prevede una prova pratica-attitudinale e una prova orale come di seguito descritte:\n• prova pratica-attitudinale: la prova potrà riguardare:\n- Guida operativa del mezzo: Conduzione di un veicolo di categoria D, affrontando manovre specifiche, percorsi urbani/extraurbani e…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20Concorso%20Autista%20D.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cffe343d924144dd895e917ff8c753fd",
-   "linkEnte": "https://www.comunediluzzi.it/it",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-autista-cosenza-2026"
-   ],
-   "key": "inpa:cffe343d924144dd895e917ff8c753fd",
-   "primaVista": "2026-11-24",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:46bb60d29d3f486e893434ec6554e7b9",
-   "inpaId": "46bb60d29d3f486e893434ec6554e7b9",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART TIME 50% DI N 1 UNITA’- PROFILO ISTRUTTORE DIRETTIVO CONTABILE (EX CAT. D) C.C.N.L. FUNZIONI LOCALI - COMUNE DI LUZZI",
-   "ente": "Comune di Luzzi",
-   "profilo": "ISTRUTTORE DIRETTIVO CONTABILE",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-24",
-   "pubblicazione": "2026-11-24",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Luzzi (Cosenza) indice un concorso pubblico, per soli esami, per assumere a tempo indeterminato e part-time al 50% (18 ore settimanali) 1 istruttore direttivo contabile, area dei funzionari e dell'elevata qualificazione, da assegnare al settore Bilancio e programmazione finanziaria.\nServe una laurea in economia, giurisprudenza o scienze politiche (vecchio ordinamento, triennale, specialistica o magistrale nelle classi equiparate) e la patente B. Sono previste una prova scritta e una prova orale, con conoscenza della lingua inglese e dell'informatica.",
-   "mansioni": "Le mansioni del profilo sono quelle previste nelle declaratorie del C.C.N.L. del Comparto Funzioni Locali  del 23.02.2026 e nella delibera di Giunta Comunale n. 38 del 24/03/2023 di identificazione dei nuovi profili  professionali e collocazione degli stessi nelle corrispondenti Aree.\nIn particolare, la figura professionale da selezionare dovrà svolgere tutte le funzioni afferenti all’Area dei\ncapacità di lavoro in…",
-   "titoliStudio": "di diploma di laurea vecchio ordinamento (DL) in Economia e Commercio, Economia Aziendale, Giurisprudenza o Scienze Politiche, oppure Laurea Specialistica (LS – DM 509/1999) o Laurea Magistrale (LM – DM 270/2004) equiparata ad uno dei Diplomi di Laurea specificati o equipollenti;\nEconomia e Commercio \nGiurisprudenza \nScienze politiche",
-   "requisiti": "Il candidato dovrà essere in possesso:\n• di diploma di laurea vecchio ordinamento (DL) in Economia e Commercio, Economia Aziendale, Giurisprudenza o Scienze Politiche, oppure Laurea Specialistica (LS – DM 509/1999) o Laurea Magistrale (LM – DM 270/2004) equiparata ad uno dei Diplomi di Laurea specificati o equipollenti;\n• lauree universitarie rientranti nelle classi 2 (Scienze dei Servizi Giuridici), 31 (Scienze Giuridiche), 15 (Scienze Politiche e delle relazioni internazionali), 17 (Scienze dell’economia e della gestione aziendale), 19 (Scienze dell’amministrazione), 28 (Scienze…",
-   "prove": "Le prove d’esame consisteranno in una prova scritta e una orale e avranno ad oggetto la verifica di competenze tecnico-specialistiche ed eventualmente di competenze comportamentali.\nPer le verifiche delle competenze tecnico-specialistiche sarà richiesto una conoscenza nelle seguenti materie:\n➢…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-11/Bando%20Concorso%20Contabile%20Luzzi.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=46bb60d29d3f486e893434ec6554e7b9",
-   "linkEnte": "https://www.comunediluzzi.it/it",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-luzzi-concorso-istruttore-direttivo-contabile-cosenza-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-direttivo-contabile-presso-il-comune-di-luzzi/"
-   ],
-   "key": "inpa:46bb60d29d3f486e893434ec6554e7b9",
-   "primaVista": "2026-11-24",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:9e39af84f37c46cf945c9391217dd3a9",
-   "inpaId": "9e39af84f37c46cf945c9391217dd3a9",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "USR Calabria - Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune e di sostegno, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205 - D.D.G. n. 2939 del 09 ottobre 2025 – Pubblicazione integrale…",
-   "ente": "Ministero dell'Istruzione - Ufficio Scolastico Regionale per la Calabria",
-   "profilo": "Docente",
-   "sedi": [
-    "Calabria"
-   ],
-   "nazionale": false,
-   "posti": 64,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-12-14",
-   "contratto": "",
-   "descrizione": "Concorso per titoli ed esami per l’accesso ai ruoli del personale docente della scuola secondaria di primo e di secondo grado su posto comune e di sostegno, ai sensi del Decreto ministeriale 26 ottobre 2023, n. 205 - D.D.G. n. 2939 del 09 ottobre 2025 – Pubblicazione integrale graduatoria di merito ed idonei 30% per la classe di concorso ADSS - Sostegno II grado per la regione Calabria",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "L’Amministrazione si riserva di effettuare idonei controlli sul possesso dei requisiti di ammissione alla  presente procedura concorsuale e, in caso di carenza degli stessi, di disporre la decadenza dai benefici  eventualmente conseguiti nonch é di operare successive rettifiche anche in base a eventuali  sopravvenienze, anche giudiziali.",
-   "prove": "Per corso e concorso",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/14e3fe51-a646-4ee2-a94d-84cfdcf98a6c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e39af84f37c46cf945c9391217dd3a9",
-   "linkEnte": "",
-   "key": "inpa:9e39af84f37c46cf945c9391217dd3a9",
-   "primaVista": "2026-12-14",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Ministero dell'Istruzione e del Merito",
-    "Ufficio Scolastico Regionale Calabria"
-   ],
-   "categoria": "istruzione"
-  },
   {
    "id": "inpa:33a24167c39f427fa81502d663d274be",
    "inpaId": "33a24167c39f427fa81502d663d274be",
@@ -1309,7 +795,6 @@
    "id": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
    "inpaId": "a28e9ca6f4bd4ed9a6f2faf0306031f7",
    "fonti": [
-    "ConcorsiPubblici",
     "inPA"
    ],
    "titolo": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
@@ -1325,16 +810,13 @@
    "contratto": "tempo indeterminato",
    "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
    "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di…",
-   "requisiti": "Titolo di studio \n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didattico previgente al D.M. 509/1999 in: Architettura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-Architettura, Ingegneria per l’Ambiente e il Territorio, Pianificazione territoriale e urbanistica; Pianificazione territoriale, urbanistica e ambientale; Politica del territorio; Urbanistica e titoli equipollenti; \n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra indicati, ai sensi del Decreto Interministeriale 9 luglio…",
-   "prove": "MATERIE OGGETTO DI ESAME\n1. Legislazione in materia di urbanistica ed edilizia;\n2. legislazione in materia ambientale (D.lgs 152/2006 e s.m.i.)\n3. La legislazione in materia di contenimento energetico;\n4. Demanio e patrimonio, concessioni e normativa in materia di espropriazione per pubblica…",
+   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in: ArchiteĴura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-ArchiteĴura, Ingegneria per l’Ambiente e il Territorio, Pianiﬁcazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra…",
+   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
+   "prove": "Per esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando_Dirigente%20Area%20Tecnica_signed_Marcato.pdf",
+   "linkBando": "https://portale.inpa.gov.it/api/media/4f2a44b9-c2d2-460b-9c38-72d7bbf094a2",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a28e9ca6f4bd4ed9a6f2faf0306031f7",
    "linkEnte": "https://www.comune.crotone.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-crotone-concorso-dirigente-tecnico-crotone-2026"
-   ],
    "key": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
    "primaVista": "2026-11-27",
    "entiMonitorati": [
@@ -3478,6 +2960,115 @@
    "primaVista": "2026-12-21",
    "entiMonitorati": [],
    "categoria": "comuni"
+  },
+  {
+   "id": "inpa:b0dc689ebec3447f8afe197314b86d6d",
+   "inpaId": "b0dc689ebec3447f8afe197314b86d6d",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Bando di mobilità a domanda per l’acquisizione a tempo pieno e indeterminato, mediante passaggio diretto tra amministrazioni pubbliche, di n. 45 unità dell’Area Funzionari, ex terza area, - di cui 2 riservati alla Direzione Provinciale di Bolzano - da adibire agli Uffici dell’Agenzia delle Entrate",
+   "ente": "Agenzia delle Entrate",
+   "profilo": "Area Funzionari - Funzionari gestionali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 43,
+   "scadenza": "2027-01-23",
+   "pubblicazione": "2026-12-24",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Bando di mobilità per 45 unità, Area funzionari. di cui 2 riservati alla Direzione Provinciale di Bolzano.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "1 Requisiti di ammissione\n1.2 I requisiti di cui al punto precedente devono essere posseduti alla data di  scadenza del termine per la presentazione della domanda di partecipazione  e devono permanere alla data effettiva di trasferimento .\n2.2 Il candidato dovrà dichiarare di essere in possesso del nulla osta preventivo  ed incondizionato alla mobilità dell’Amministrazione di appartenenza ,  inserendolo nell’apposita sezione “Allegati” del Portale InPA, oppure  caricare nella suddetta area la dichiarazione rilasciata dall’Amministrazione  di appartenenza attestante la non sussistenza dei requisiti per cui è previsto  il rilascio del nulla…",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/f1af2ce9-8313-4add-a38e-0721e4b748fd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b0dc689ebec3447f8afe197314b86d6d",
+   "linkEnte": "",
+   "key": "inpa:b0dc689ebec3447f8afe197314b86d6d",
+   "primaVista": "2026-12-24",
+   "entiMonitorati": [
+    "Agenzia delle Entrate"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:3eb800ff31454e398f52016a24b7e6ab",
+   "inpaId": "3eb800ff31454e398f52016a24b7e6ab",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Bando di mobilità a domanda per l’acquisizione a tempo pieno e indeterminato, mediante passaggio diretto tra amministrazioni pubbliche, di n. 97 unità dell’Area Assistenti, ex seconda area, - di cui 2 riservati alla Direzione Provinciale di Bolzano - da adibire agli Uffici dell’Agenzia delle Entrate",
+   "ente": "Agenzia delle Entrate",
+   "profilo": "Area Assistenti",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 95,
+   "scadenza": "2027-01-23",
+   "pubblicazione": "2026-12-24",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "Bando di mobilità per 97 unità, Area assistenti, di cui 2 riservati alla Direzione Provinciale di Bolzano.",
+   "mansioni": "Assistente gestionale: gestione delle attività di supporto amministrativo,  organizzativo e documentale nell'ambito dei processi dell'Agenzia; gestione  e aggiornamento di dati, archivi, documenti e informazioni di competenza;  supporto allo svolgimento degli adempimenti amministrativi, con tabili e  delle procedure di approvvigionamento; c ollaborazione alle attività di  programmazione, monitoraggio e controllo di…",
+   "titoliStudio": "",
+   "requisiti": "1 Requisiti di ammissione\n1.2 I requisiti di cui al punto precedente devono essere posseduti alla data di  scadenza del termine per la presentazione della domanda di partecipazione  e devono permanere alla data effettiva di trasferimento .\ninserendolo nell’apposita sezione “Allegati” del Portale InPA, oppure  caricare nella suddetta area la dichiarazione rilasciata dall’Amministrazione  di appartenenza attestante la non sussistenza dei requisiti per cui è previsto  il rilascio del nulla osta, ai sensi dell’articolo 30, comma 1, del decreto  legislativo n. 165/2001 .\nNon saranno accettate autodichiarazioni presentate dai candidati attestanti…",
+   "prove": "Per colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/3a0422b6-35be-4a97-8cf7-6cbb59dd0bdd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eb800ff31454e398f52016a24b7e6ab",
+   "linkEnte": "",
+   "key": "inpa:3eb800ff31454e398f52016a24b7e6ab",
+   "primaVista": "2026-12-24",
+   "entiMonitorati": [
+    "Agenzia delle Entrate"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:9f3b551dfa304e779e3e58e3ef79acf8",
+   "inpaId": "9f3b551dfa304e779e3e58e3ef79acf8",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Bando di mobilità volontaria esterna per la copertura, mediante passaggio diretto tra amministrazioni pubbliche, di n. 67 posti dell'Area dei Funzionari - di cui 7 riservati alla Provincia Autonoma di Bolzano - presso l'Agenzia delle dogane e dei monopoli.",
+   "ente": "Agenzia delle Dogane e dei Monopoli",
+   "profilo": "Area dei Funzionari",
+   "sedi": [
+    "Trentino Alto Adige",
+    "Lombardia",
+    "Marche",
+    "Liguria",
+    "Lazio",
+    "Friuli Venezia Giulia",
+    "Piemonte",
+    "Veneto",
+    "Emilia Romagna",
+    "Sardegna",
+    "Valle d'Aosta"
+   ],
+   "nazionale": false,
+   "posti": 67,
+   "scadenza": "2027-01-25",
+   "pubblicazione": "2026-12-24",
+   "contratto": "mobilità",
+   "descrizione": "Bando di mobilità volontaria esterna per la copertura, mediante passaggio diretto tra amministrazioni pubbliche, di n. 67 posti dell'Area dei Funzionari - di cui 7 riservati alla Provincia Autonoma di Bolzano - presso l'Agenzia delle dogane e dei monopoli.",
+   "mansioni": "",
+   "titoliStudio": "Si precisa che per l’accesso alla famiglia professionale di Funzionario  tecnico professionale, i candidati devono essere in possesso dell’abilitazione all’esercizio della  professione di ingegnere o di architetto e dell’iscrizione all’albo degli ingegneri o degli  architetti.\nAbilitazioni Professionali, Attestazioni e Certificazioni (Legge 4/2013)”.\nTitoli di studio (fino a un massimo di 5 punti)  a) Diploma di…",
+   "requisiti": "Si precisa che per l’accesso alla famiglia professionale di Funzionario  tecnico professionale, i candidati devono essere in possesso dell’abilitazione all’esercizio della  professione di ingegnere o di architetto e dell’iscrizione all’albo degli ingegneri o degli  architetti.\nRequisiti di ammissione e cause di esclusione\nPer l’ammissione alla selezione sono richiesti, a pena di esclusione dalla procedura, i seguenti  requisiti:\nI requisiti di ammissione di cui al comma 1 devono essere posseduti dalla data di scadenza del  termine per la presentazione delle domande alla procedura e fino alla data dell’immissione nei  ruoli di…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/aad05f3b-98fe-457c-a7e3-7c951689672e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3b551dfa304e779e3e58e3ef79acf8",
+   "linkEnte": "",
+   "key": "inpa:9f3b551dfa304e779e3e58e3ef79acf8",
+   "primaVista": "2026-12-24",
+   "entiMonitorati": [
+    "Agenzia delle Dogane e dei Monopoli"
+   ],
+   "categoria": "aziende"
   },
   {
    "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
