@@ -1,156 +1,22 @@
 {
- "aggiornato": "2026-12-25T12:25+00:00",
+ "aggiornato": "2026-12-26T11:48+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 90
+   "bandi": 88
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 42
+   "bandi": 40
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 13
+   "bandi": 12
   }
  },
- "totale": 102,
+ "totale": 98,
  "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:33a24167c39f427fa81502d663d274be",
-   "inpaId": "33a24167c39f427fa81502d663d274be",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 4 POSTI DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITÀ MEDICHE –…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Cosenza",
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 4,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-11-26",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA, REGIONALE E INTERREGIONALE, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 4 POSTI DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITÀ MEDICHE – DISCIPLINA DI SCIENZE DELL’ ALIMENTAZIONE – DA ASSEGNARE ALLE AZIENDE SANITARIE REGIONALI",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla  procedura di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso  (30 giorni), decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/7f16e181-d719-49d9-8aa3-6c0ce3160b84",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=33a24167c39f427fa81502d663d274be",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22367",
-   "key": "inpa:33a24167c39f427fa81502d663d274be",
-   "primaVista": "2026-11-26",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:3eb73f1b6b9f4c2fa03c3b0916c3028a",
-   "inpaId": "3eb73f1b6b9f4c2fa03c3b0916c3028a",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 4 POSTI DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITÀ MEDICHE – DISCIPLINA DI SCIENZE DELL’ ALIMENTAZIONE DA ASSEGNARE…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE MEDICO",
-   "sedi": [
-    "Cosenza",
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": 4,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "2026-11-26",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA - AZIENDA ZERO -CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 4 POSTI DI DIRIGENTE MEDICO – AREA MEDICA E DELLE SPECIALITÀ MEDICHE – DISCIPLINA DI SCIENZE DELL’ ALIMENTAZIONE DA ASSEGNARE ALLE AZIENDE SANITARIE REGIONALI",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "DI PRECISARE CHE i termini per la presentazione delle domande di partecipazione alla  procedura di mobilità in oggetto, nonché per l’iscrizione alla procedura di cui al bando di concorso  (30 giorni), decorreranno dalla pubblicazione dell’Avviso di mobilità e del Bando di concorso sul",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/5a74b540-bc4a-460f-a579-6866bfd149e6",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eb73f1b6b9f4c2fa03c3b0916c3028a",
-   "linkEnte": "https://online-aziendazero.sisr.regione.calabria.it/L190/sezione/show/22382",
-   "key": "inpa:3eb73f1b6b9f4c2fa03c3b0916c3028a",
-   "primaVista": "2026-11-26",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "cp:comune-di-platania-concorso-educatore-professionale-catanzaro-2026",
-   "fonti": [
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Comune di Platania, 2 educatori professionali",
-   "ente": "Comune di Platania",
-   "profilo": "educatore professionale",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "",
-   "descrizione": "Indizione del concorso pubblico, per soli esami, per la copertura di n. 2 posti di Educatore professionale, Area dei Funzionari e dell’Elevata Qualificazione, a tempo indeterminato e parziale al 50% (18 ore settimanali).",
-   "link": "https://www.concorsipubblici.com/comune-di-platania-concorso-educatore-professionale-catanzaro-2026",
-   "inpaId": "8cff29cfada541718657ee9450d20ea5",
-   "contratto": "tempo indeterminato",
-   "mansioni": "",
-   "titoliStudio": "Scienze dell’educazione \nScienze della formazione",
-   "requisiti": "con il medesimo atto è stato approvato il relativo bando, nel quale devono essere disciplinati in modo completo  e coerente i requisiti di partecipazione, le modalità di presentazione della domanda, le riserve, le preferenze, le  prove, il calendario, le misure di sostegno per i candidati con disabilità o DSA, il trattamento dei dati personali e  ogni altro elemento richiesto dalla disciplina vigente;",
-   "prove": "",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/det_00226_16-12-2026%20inpa.pdf",
-   "key": "inpa:8cff29cfada541718657ee9450d20ea5",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "cp:comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici"
-   ],
-   "titolo": "Comune di Platania, 1 istruttore amministrativo",
-   "ente": "Comune di Platania",
-   "profilo": "istruttore amministrativo",
-   "sedi": [
-    "Catanzaro"
-   ],
-   "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-25",
-   "pubblicazione": "",
-   "descrizione": "Il Comune di Platania, in provincia di Catanzaro, bandisce un concorso pubblico per soli esami per 1 posto di istruttore amministrativo, a tempo indeterminato e parziale (18 ore settimanali). La procedura è subordinata all'esito negativo della mobilità prevista dall'art. 34-bis.\nServe un diploma di scuola secondaria di secondo grado di durata quinquennale. Le prove sono una prova scritta e una prova orale, precedute da una preselezione eventuale. La domanda si presenta online sul portale inPA.",
-   "link": "https://www.concorsipubblici.com/comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
-   "inpaId": "28506692fb824f88820f547c7e55f32e",
-   "contratto": "tempo indeterminato, part time, mobilità",
-   "mansioni": "",
-   "titoliStudio": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.\nPer qualsiasi diploma",
-   "requisiti": "Diploma di scuola secondaria di secondo grado di durata quinquennale o titolo equipollente ai sensi della normativa vigente.",
-   "prove": "Il programma d’esame verterà sui seguenti argomenti:\n– Nozioni di diritto costituzionale e di diritto amministrativo, con riferimento al ruolo e alle funzioni degli enti locali;\n– Elementi di ordinamento degli enti locali (D.Lgs. n. 267/2000);\n– Elementi di diritto amministrativo, con particolare…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/comunicazione%20annullamento%20procedura%20istruttore.pdf",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-platania/"
-   ],
-   "key": "inpa:28506692fb824f88820f547c7e55f32e",
-   "primaVista": "2026-12-16",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
   {
    "id": "inpa:7bf80516bac543c0bda3405b4fdbe858",
    "inpaId": "7bf80516bac543c0bda3405b4fdbe858",
@@ -3037,17 +2903,17 @@
    "ente": "Agenzia delle Dogane e dei Monopoli",
    "profilo": "Area dei Funzionari",
    "sedi": [
-    "Trentino Alto Adige",
-    "Lombardia",
-    "Marche",
-    "Liguria",
-    "Lazio",
-    "Friuli Venezia Giulia",
     "Piemonte",
-    "Veneto",
-    "Emilia Romagna",
     "Sardegna",
-    "Valle d'Aosta"
+    "Liguria",
+    "Lombardia",
+    "Lazio",
+    "Trentino Alto Adige",
+    "Emilia Romagna",
+    "Valle d'Aosta",
+    "Friuli Venezia Giulia",
+    "Veneto",
+    "Marche"
    ],
    "nazionale": false,
    "posti": 67,
