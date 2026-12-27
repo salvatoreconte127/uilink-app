@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-26T11:48+00:00",
+ "aggiornato": "2026-12-27T11:55+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 88
+   "bandi": 86
   },
   "ConcorsiPubblici": {
    "ok": true,
@@ -14,75 +14,9 @@
    "bandi": 12
   }
  },
- "totale": 98,
+ "totale": 97,
  "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:7bf80516bac543c0bda3405b4fdbe858",
-   "inpaId": "7bf80516bac543c0bda3405b4fdbe858",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI MOBILITA' ART.30 DEL D.LGS. N.165/2001, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO, NEL PROFILO DI “FUNZIONARIO TECNICO- AREA TECNICA MANUTENTIVA” - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D), CCNL COMPARTO FUNZIONI LOCALI, DA ASSEGNARE ALL’AREA…",
-   "ente": "Comune di Malito",
-   "profilo": "FUNZIONARIO EQ TECNICO",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-26",
-   "pubblicazione": "2026-11-26",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "AVVISO MOBILITA' FUNZIONARIO TECNICO COPERTURA N. 1 POSTO TEMPO PIENO",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e9db23c7-dd57-47c1-8335-e98389191374",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7bf80516bac543c0bda3405b4fdbe858",
-   "linkEnte": "https://www.comune.malito.cs.it/",
-   "key": "inpa:7bf80516bac543c0bda3405b4fdbe858",
-   "primaVista": "2026-11-26",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:a83d08d1ad514e2d9dc81c0516866300",
-   "inpaId": "a83d08d1ad514e2d9dc81c0516866300",
-   "fonti": [
-    "Concorsando",
-    "inPA"
-   ],
-   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024",
-   "ente": "Comune di Benestare",
-   "profilo": "ISTRUTTORE AMMINISTRATIVO CONTABILE",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-27",
-   "pubblicazione": "2026-12-17",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Benestare (Reggio Calabria) indice un concorso pubblico per esami per la copertura di 1 posto di istruttore amministrativo contabile e tributi, nell'Area degli Istruttori del CCNL Funzioni Locali, a tempo parziale (26 ore settimanali) e indeterminato, da assegnare al settore Amministrativo AA.GG.-Finanziario e Tributi.\nServe il diploma di scuola secondaria di secondo grado di durata quinquennale. Le prove sono una prova scritta e una prova orale, con una preselezione eventuale a quiz.",
-   "mansioni": "CCNL 2022-2024 – da adibire ad attività/mansioni previste nella categoria di  appartenenza, in ottemperanza al vigente piano dei fabbisogni del personale;\n2022-2024 – da adibire ad attività/mansioni previste nella categoria di appartenenza",
-   "titoliStudio": "Serve il diploma di scuola secondaria di secondo grado di durata quinquennale.",
-   "requisiti": "",
-   "prove": "Le prove sono una prova scritta e una prova orale, con una preselezione eventuale a quiz.",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e74e99d5-60a2-4f24-9207-079f935513c8",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a83d08d1ad514e2d9dc81c0516866300",
-   "linkEnte": "https://www.comune.benestare.rc.it/",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-contabile-e-tributi-presso-il-comune-di-benestare/"
-   ],
-   "key": "inpa:a83d08d1ad514e2d9dc81c0516866300",
-   "primaVista": "2026-12-17",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
   {
    "id": "inpa:7d782298457641349f16e5a3c8b231ab",
    "inpaId": "7d782298457641349f16e5a3c8b231ab",
@@ -221,6 +155,36 @@
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "cd:9340",
+   "inpaId": "a83d08d1ad514e2d9dc81c0516866300",
+   "fonti": [
+    "Concorsando"
+   ],
+   "titolo": "1 posto di istruttore amministrativo contabile e tributi presso il Comune di Benestare",
+   "ente": "Comune di Benestare",
+   "profilo": "",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": null,
+   "scadenza": "2026-12-27",
+   "pubblicazione": "",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Il Comune di Benestare (Reggio Calabria) indice un concorso pubblico per esami per la copertura di 1 posto di istruttore amministrativo contabile e tributi, nell'Area degli Istruttori del CCNL Funzioni Locali, a tempo parziale (26 ore settimanali) e indeterminato, da assegnare al settore Amministrativo AA.GG.-Finanziario e Tributi.\nServe il diploma di scuola secondaria di secondo grado di durata quinquennale. Le prove sono una prova scritta e una prova orale, con una preselezione eventuale a quiz.",
+   "mansioni": "I compiti relativi  al profilo professionale ricercato sono quelli previsti dal Titolo III “Ordinamento professionale” - art. 12\nTributi, Personale) e dovrà svolgere, a titolo esemplificativo e non esaustivo, tutte le funzioni amministrative  e contabili riguardanti la ragioneria, il personale e i tributi, redazione ed istruttoria atti amministrativi,  forniture e gare telematiche, contabilità, ecc. Il lavoro è sia…",
+   "titoliStudio": "Serve il diploma di scuola secondaria di secondo grado di durata quinquennale.",
+   "requisiti": "I requisiti di partecipazione sono i seguenti:\nI cittadini dell'Unione Europea e di Paesi terzi devono peraltro godere dei  diritti civili e politici negli Stati di appartenenza o  di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, fatta eccezione della  titolarità della cittadinanza italiana, di tutti gli altri requisiti previsti per i cittadini della Repubblica.\netà non inferiore agli anni 18 (il compimento di anni 18 deve avvenire entro la data di scadenza del presente  bando) e non superiore al limite massimo di età previsto dalle norme vigenti per il collocamento a riposo, alla  data di scadenza del…",
+   "prove": "Le prove sono una prova scritta e una prova orale, con una preselezione eventuale a quiz.",
+   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/d665f88f-8b59-4514-8712-af1526785e60",
+   "link": "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-contabile-e-tributi-presso-il-comune-di-benestare/",
+   "key": "inpa:a83d08d1ad514e2d9dc81c0516866300",
+   "primaVista": "2026-12-17",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:82d0889e2cbb46b7a3db4d7993447c48",
