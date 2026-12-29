@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-28T14:36+00:00",
+ "aggiornato": "2026-12-29T13:45+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 81
+   "bandi": 80
   },
   "ConcorsiPubblici": {
    "ok": true,
@@ -11,284 +11,119 @@
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 12
+   "bandi": 13
   }
  },
- "totale": 92,
+ "totale": 90,
  "nuoviOggi": 3,
  "bandi": [
   {
-   "id": "inpa:0c7a70ac74a346c4a55d4a3ac36c29ee",
-   "inpaId": "0c7a70ac74a346c4a55d4a3ac36c29ee",
+   "id": "inpa:d88f107b0763460f848629385fe26c72",
+   "inpaId": "d88f107b0763460f848629385fe26c72",
    "fonti": [
     "inPA"
    ],
-   "titolo": "SELEZIONE COMPARATIVA EX ART. 110, COMMA 2 D.LGS N. 267/2000 PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO (30 ORE SETTIMANALI) DI FUNZIONARIO CONTABILE AREA DEI FUNZIONARI ED E.Q. DEL VIGENTE CCNL FUNZIONI LOCALI.",
-   "ente": "Comune di Calopezzati",
-   "profilo": "FUNZIONARIO E.Q.",
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO PART TIME (18 ORE SETTIMANALI) E DETERMINATO, DELLA DURATA DI MESI SEI ( 01.01.2027-30.06.2027), AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 (TUEL)",
+   "ente": "Comune di Olivadi",
+   "profilo": "GUARNACCIA MARIO",
    "sedi": [
-    "Cosenza"
+    "Catanzaro"
    ],
    "nazionale": false,
    "posti": 1,
    "scadenza": "2027-01-12",
    "pubblicazione": "2026-12-28",
-   "contratto": "tempo determinato",
-   "descrizione": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA EX ART. 110, COMMA 2 D.LGS N. 267/2000 PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO (30 ORE SETTIMANALI) DI FUNZIONARIO CONTABILE AREA DEI FUNZIONARI ED E.Q. DEL VIGENTE CCNL FUNZIONI LOCALI",
-   "mansioni": "Gli interessati a partecipare al concorso dovranno accedere sul portale https://www.inpa.gov.it/,  eﬀettuare la registrazione inserendo le proprie informazioni curriculari nelle sezioni specifiche  relative al curriculum vitae (“parlaci di te”) dal quale risultino i titoli di studio conseguiti, i corsi di  formazione svolti, le esperienze lavorative eﬀettuate e le mansioni svolte, e inviare la propria  candidatura…",
-   "titoliStudio": "Possesso di uno dei seguenti titoli di studio: Laurea Magistrale ex D.M. 270/2004 nelle seguenti  classi:\nLM-56 Scienze dell’economia;\nLM-77 Scienze Economico-Aziendali o:",
-   "requisiti": "Per l’ammissione alla selezione e per la successiva stipulazione del contratto di lavoro a tempo  determinato, occorre essere in possesso – alla scadenza del termine stabilito nel presente avviso – dei  requisiti generali e specifici di seguito indicati.\nA) Requisiti generali.\ncittadinanza italiana; tale requisito non è richiesto per i soggetti appartenenti alla Unione\netà non inferiore ad anni 18 e non superiore al limite massimo dell’età pensionabile prevista  dalla normativa al momento della scadenza del presente avviso;\nessere in possesso della patente di guida di cat. B, in corso di validità;",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "AVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO PART TIME (18 ORE SETTIMANALI) E DETERMINATO, DELLA DURATA DI MESI SEI ( 01.01.2027-30.06.2027), AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 (TUEL)",
+   "mansioni": "",
+   "titoliStudio": "l'art. 110, comma 1, del D.Lgs. n. 267/2000 prevede la possibilità di coprire posti di responsabili  degli uffici e dei servizi, qualifiche dirigenziali o di alta specializzazione mediante contratto a  tempo determinato, previa selezione pubblica;\nDiploma di laurea (DL) conseguito secondo il previgente ordinamento universitario in Architettura,\nLaurea specialistica (LS) o Laurea magistrale (LM), conseguita secondo…",
+   "requisiti": "si rende necessario individuare una professionalità dotata di adeguata esperienza pluriennale e  specifica competenza nelle materie oggetto dell'incarico;\nI requisiti devono essere posseduti alla data di scadenza del termine per la presentazione delle domande.\nLa domanda dovrà contenere:  dati anagrafici e recapiti del candidato;  dichiarazione relativa al possesso dei requisiti richiesti;  indicazione del titolo di studio;\nL'individuazione del soggetto cui conferire l'incarico avverrà tenendo conto delle risultanze della procedura  selettiva, delle competenze professionali accertate, dell'esperienza maturata e della rispondenza del profilo…",
    "prove": "Per titoli e colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6b288354-dcb8-4c88-8e98-ae14b8518656",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0c7a70ac74a346c4a55d4a3ac36c29ee",
-   "linkEnte": "https://comune.calopezzati.cs.it/",
-   "key": "inpa:0c7a70ac74a346c4a55d4a3ac36c29ee",
-   "primaVista": "2026-12-28",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:91c29b7d013b4633b0308fe037617ca0",
-   "inpaId": "91c29b7d013b4633b0308fe037617ca0",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 12 tenenti in servizio permanente effettivo del ruolo tecnico-logistico-amministrativo del Corpo della guardia di finanza per l'anno 2026",
-   "ente": "Guardia di Finanza - Centro di Reclutamento Roma",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 12,
-   "scadenza": "2027-01-27",
-   "pubblicazione": "2026-12-28",
-   "contratto": "",
-   "descrizione": "Procedura concorsuale per l'ammissione di 12 tenenti in servizio permanente effettivo del ruolo tecnico-logistico-amministrativo del Corpo della guardia di finanza per l'anno 2026.",
-   "mansioni": "",
-   "titoliStudio": "“Determinazione delle classi di laurea magistrale”;\n8) alla data di scadenza del termine per la presentazione della domanda di partecipazione al concorso, siano in possesso di una laurea specialistica o una laurea magistrale o titolo equipollente (con esclusione, quindi, dei diplomi universitari, delle lauree c.d.\n4) il possesso della laurea specialistica o della laurea magistrale o titolo equipollente richiesto,…",
-   "requisiti": "Requisiti per l’ammissione al concorso\n1) comma 1, (a) i cittadini italiani che, oltre ai requisiti di cui alla precedente lettera a):\n(b) i militari del Corpo appartenenti ai ruoli ispettori, sovrintendenti, appuntati e finanzieri che, oltre ai requisiti di cui alla precedente lettera a):\n2) comma 2, gli ufficiali in ferma prefissata che, oltre ai requisiti di cui alla precedente lettera a):\nIl giudizio di meritevolezza è espresso, sulla base dei requisiti di cui  all’articolo 12, comma 1, del decreto legislativo 19 marzo 2001, n. 69, dalle seguenti",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/51a6e3ec-94e2-4e40-a0e7-99f1138e03a8",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91c29b7d013b4633b0308fe037617ca0",
-   "linkEnte": "https://concorsi.gdf.gov.it/index.aspx",
-   "key": "inpa:91c29b7d013b4633b0308fe037617ca0",
-   "primaVista": "2026-12-28",
-   "entiMonitorati": [
-    "Guardia di Finanza"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:55d98f904cb141aaa43469632f0eb4f0",
-   "inpaId": "55d98f904cb141aaa43469632f0eb4f0",
-   "fonti": [
-    "Concorsando",
-    "inPA"
-   ],
-   "titolo": "Concorso per esami per n. 2 posti di Collaboratore a tempo pieno e determinato per 36 mesi, di cui n. 1 posto per il settore amministrativo e n. 1 posto per il settore tecnico, scientifico, tecnologico, informatico e dei servizi generali, da assegnare al Dipartimento di Eccellenza DIIES",
-   "ente": "Universita' Mediterranea di Reggio Calabria",
-   "profilo": "1. Collaboratore settore amministrativo; 2. Collaboratore settore tecnico, scientifico, tecnologico, informatico e dei servizi generali",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2027-01-27",
-   "pubblicazione": "2026-12-28",
-   "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "L'Università Mediterranea di Reggio Calabria indice un concorso per esami per 2 posti di collaboratore a tempo pieno e determinato per 36 mesi, da assegnare al Dipartimento di Eccellenza DIIES (codice selezione UNIRC_09_2026). Un posto è nel settore amministrativo, per acquisti, forniture e rendicontazione dei progetti di ricerca, e un posto nel settore tecnico-scientifico, per le prove su leganti bituminosi, aggregati e pavimentazioni nel Laboratorio di Strade.\nPer il posto amministrativo è richiesto un diploma di scuola secondaria di secondo grado ad indirizzo economico-aziendale. Per il…",
-   "mansioni": "Fatti salvi i  compiti spettanti alla Commissione esaminatrice, per la preselezione è possibile anche il ricorso  all'ausilio di società qualificate e di enti esterni specializzati in selezione del personale.\nSono esonerati dalla preselezione e accedono direttamente alle fasi successive della selezione i  candidati che, alla data di scadenza per la presentazione delle domande, abbiano maturato  complessivamente,…",
-   "titoliStudio": "Per il posto amministrativo è richiesto un diploma di scuola secondaria di secondo grado ad indirizzo economico-aziendale.\nPer il posto tecnico è richiesto un diploma di scuola secondaria di secondo grado ad indirizzo tecnico-scientifico.",
-   "requisiti": "• Diploma di scuola secondaria di II grado ad indirizzo economico-aziendale;\nProfilo 2 – settore tecnico, scientifico, tecnologico, informatico e dei servizi generali\nDescrizione del profilo:\nAttività tecniche del Laboratorio di Strade del progetto “Dipartimenti di Eccellenza 2023–2027”. Il tecnico dovrà avere competenze e conoscenze approfondite nella gestione delle prove su conglomerati bituminosi e pavimentazioni stradali ed essere in grado di redazione di relazioni tecniche e di certificati di prova e nelle attività in cui sarà chiamato ad operare così come descritto nelle seguenti…",
-   "prove": "Un posto è nel settore amministrativo, per acquisti, forniture e rendicontazione dei progetti di ricerca, e un posto nel settore tecnico-scientifico, per le prove su leganti bituminosi, aggregati e pavimentazioni nel Laboratorio di Strade.\nLe prove sono una prova scritta a contenuto…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6d9a4627-12aa-4498-a6f8-d81d0fadc33d",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=55d98f904cb141aaa43469632f0eb4f0",
-   "linkEnte": "www.unirc.it",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/2-posti-di-collaboratori-presso-luniversita-mediterranea-di-reggio-calabria/"
-   ],
-   "key": "inpa:55d98f904cb141aaa43469632f0eb4f0",
-   "primaVista": "2026-12-28",
-   "entiMonitorati": [
-    "Università Mediterranea di Reggio Calabria"
-   ],
-   "categoria": "istruzione"
-  },
-  {
-   "id": "inpa:211cde6a663b4dfbab88b9ed5f694240",
-   "inpaId": "211cde6a663b4dfbab88b9ed5f694240",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE DI UNA UNITA’ DI PERSONALE A TEMPO PIENO E INDETERMINATO - AREA DEGLI ISTRUTTORI (EX CAT. C) - PROFILO DI \"ISTRUTTORE AMMINISTRATIVO\" CON RISERVA PRIORITARIA DEL POSTO IN FAVORE DEI VOLONTARI DELLE FORZE ARMATE.",
-   "ente": "Comune di Rosarno",
-   "profilo": "ISTRUTTORE AMMINISTRATIVO",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-11-27",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Rosarno (Reggio Calabria) indice un concorso pubblico, per esami, per assumere a tempo pieno e indeterminato 1 istruttore amministrativo, area degli istruttori (CCNL Funzioni Locali). Il posto è riservato in via prioritaria ai volontari delle Forze Armate.\nServe il diploma di istruzione secondaria di secondo grado. Sono previste due prove scritte (una dottrinale e una teorico-pratica) e una prova orale, con eventuale preselezione a risposta multipla se le domande superano le 150.",
-   "mansioni": "− Funzione PAGA ON LIN E: la procedura si svolgerà direttamente on -line accedendo al  circuito PagoPa;",
-   "titoliStudio": "Titolo di studio: possesso del Diploma di istruzione secondaria di secondo grado.\nPer qualsiasi diploma",
-   "requisiti": "Titolo di studio: possesso del Diploma di istruzione secondaria di secondo grado. Per i titoli conseguiti all'estero è necessario il provvedimento di equivalenza o equipollenza ai sensi dell'art. 38 del D.Lgs. 165/2001.",
-   "prove": "La selezione si articola in:\n- una prova scritta a carattere dottrinale: potrà consistere in quesiti a risposta multipla e/o sintetica/aperta sulle materie oggetto d'esame;\n- una prova scritta a carattere teorico-pratico: potrà consistere nella redazione di un atto o di un parere di legislazione…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/BANDO%20DI%20CONCORSO_%20ISTRUTTORE%20AMMINISTRATIVO_2026_signed.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=211cde6a663b4dfbab88b9ed5f694240",
+   "linkBando": "https://portale.inpa.gov.it/api/media/080e0e76-0c1c-476c-a556-df4d5e40ecd7",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d88f107b0763460f848629385fe26c72",
    "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-rosarno-concorso-istruttore-amministrativo-reggio-calabria-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-rosarno/"
-   ],
-   "key": "inpa:211cde6a663b4dfbab88b9ed5f694240",
-   "primaVista": "2026-11-27",
+   "key": "inpa:d88f107b0763460f848629385fe26c72",
+   "primaVista": "2026-12-29",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:3eed4c89f1334204a45f9066d568d840",
-   "inpaId": "3eed4c89f1334204a45f9066d568d840",
+   "id": "inpa:433c5b1a5b644905848be9743aa247e0",
+   "inpaId": "433c5b1a5b644905848be9743aa247e0",
    "fonti": [
     "inPA"
    ],
-   "titolo": "Ruolo speciale str. Sanitario AM 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "UFFICIALI",
+   "titolo": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
+   "ente": "Ministero dell'Interno",
+   "profilo": "Assistente Amministrativo - Famiglia amministrativa e della Comunicazione (CODICE A)",
    "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 6,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-11-27",
-   "contratto": "",
-   "descrizione": "Concorso straordinario, per titoli ed esami, per il reclutamento di 6 (sei) Sottotenenti in servizio permanente nel ruolo speciale del Corpo Sanitario Aeronautico",
-   "mansioni": "6 -  reindirizzamento al portale dei concorsi on-line del Ministero della Difesa per le attività di cui ai  precedenti commi 2 e 3.\nI concorrenti che avranno superato le prove scritte saranno sottoposti ad acc ertamenti psico -  fisici presso l'Istituto di Medicina Aerospaziale dell'Aeronautica Militare di Roma, ubicato in via  dei Frentani n. 5, mentre quelli attitudinali si svolgeranno presso il Centro di…",
-   "titoliStudio": "2007, concernenti le determinazioni delle classi di laurea mag istrale e delle classi  delle lauree universitarie;\n2 -  annualmente concorsi straordinari per titoli ed esami per il reclutamento di  ufficiali nei citati ruoli da trarre dai giovani che non hanno superato il 35° anno di  età alla data indicata dal bando di concorso e sono in possesso di uno dei diplomi  di laurea previsti ai sensi dell'articolo 647,…",
-   "requisiti": "Requisiti di partecipazione\nlaurea in Scienze Biolog iche ( LM-06) ed equipollenti, con il relativo diploma di  abilitazione all’esercizio della professione ed iscrizione al relativo Ordine professionale  nella Sezione A e con una delle seguenti specializzazioni: Genetica medica, Microbiologia  e virologia, Patologia clinica e Biochimica\nlaurea magistrale in psicologia (LM -51), dell’iscrizione all’Albo degli psicologi e  abilitazione all’esercizio della professione per i partecipanti al concorso di cui al comma 1,  lettera b), del precedente articolo;\nI requisiti di parte cipazione al concorso d i cui al precedente comma 1, ad eccezione di…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/88cc362e-2cc2-4151-88ee-a5ff790f7dc4",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3eed4c89f1334204a45f9066d568d840",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:3eed4c89f1334204a45f9066d568d840",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:2968eb59f36943fa97fe891f62abfeb8",
-   "inpaId": "2968eb59f36943fa97fe891f62abfeb8",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "CONCORSO PUBBLICO PER ESAMI PER N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITÀ TECNICHE - A TEMPO PIENO E INDETERMINATO, DA INQUADRARE NELL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - AI SENSI DEL CCNL FUNZIONI LOCALI VIGENTE, DA ASSEGNARE ALL’AREA TECNICA DELL’ENTE",
-   "ente": "Comune di Grotteria",
-   "profilo": "FUNZIONARIO SPECIALISTA IN ATTIVITÀ TECNICHE",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-11-26",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "CONCORSO PUBBLICO PER ESAMI PER N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITÀ TECNICHE - A TEMPO PIENO E INDETERMINATO, DA INQUADRARE NELL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - AI SENSI DEL CCNL FUNZIONI LOCALI VIGENTE, DA ASSEGNARE ALL’AREA TECNICA DELL’ENTE",
-   "mansioni": "Evidenziato che, in considerazione della specific ità delle mansioni richieste, per l ’accesso alla procedura  selettiva di cui trattasi si ritiene opportuno prevedere, quali requisiti specifici di partecipazione, tra gli altri,",
-   "titoliStudio": "il possesso del titolo di studio della Laurea magistrale (ovvero uno dei titoli di studio alla stessa Laurea  magistrale equiparato secondo le corrispondenze indicate nel Decreto del Ministro dell’istruzione e della  ricerca, di concerto con il Ministro per la pubblica amministrazione e l’innovazione del 9 luglio 2009 , di  cui all’ordinamento introdotto con Decreto del Ministro dell’istruzione dell’università e…",
-   "requisiti": "Evidenziato che, in considerazione della specific ità delle mansioni richieste, per l ’accesso alla procedura  selettiva di cui trattasi si ritiene opportuno prevedere, quali requisiti specifici di partecipazione, tra gli altri,",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/1fed7272-752c-4ee4-8413-f92e8c36049c",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2968eb59f36943fa97fe891f62abfeb8",
-   "linkEnte": "http://www.comune.grotteria.rc.it/",
-   "key": "inpa:2968eb59f36943fa97fe891f62abfeb8",
-   "primaVista": "2026-11-26",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:53bb89a2abc1453382b6df96218a8436",
-   "inpaId": "53bb89a2abc1453382b6df96218a8436",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "CONCORSO “EPCDC - INTERNI” - N. 30 UNITA’ DI PERSONALE NON DIRIGENZIALE APPARTENENTE ALL’AREA DELLE ELEVATE PROFESSIONALITA’ DELLA CORTE DEI CONTI",
-   "ente": "Corte dei Conti",
-   "profilo": "Elevate Professionalità - Area Amministrativo-Giuridico - Legale - Lavoro - Contabilità e Bilancio - Negoziazione e Contratti Pubblici",
-   "sedi": [
-    "Lazio",
-    "Lombardia",
-    "Abruzzo",
-    "Umbria",
-    "Marche",
-    "Sicilia",
-    "Liguria",
+    "Sardegna",
     "Veneto",
+    "Friuli Venezia Giulia",
     "Campania",
-    "Emilia Romagna",
-    "Toscana",
+    "Puglia",
     "Piemonte",
-    "Sardegna"
+    "Toscana",
+    "Lombardia",
+    "Marche",
+    "Lazio",
+    "Liguria",
+    "Umbria",
+    "Emilia Romagna",
+    "Sicilia"
    ],
    "nazionale": false,
-   "posti": 30,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "2026-11-25",
-   "contratto": "",
-   "descrizione": "CONCORSO “EPCDC - INTERNI” - N. 30 UNITA’ DI PERSONALE NON DIRIGENZIALE APPARTENENTE ALL’AREA DELLE ELEVATE PROFESSIONALITA’ DELLA CORTE DEI CONTI",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
+   "posti": 77,
+   "scadenza": "2027-01-28",
+   "pubblicazione": "2026-12-29",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
+   "mansioni": "RIPAM, da ora in avanti Commissione RIPAM, svolge i compiti di cui all’articolo 35, comma 5, del  decreto legislativo 30 marzo 2001, n. 165, fatte salve le competenze della commissione esaminatrice.\nOrdinamento e attività di competenza del Ministero dell’interno;",
+   "titoliStudio": "Laurea (L), Diploma di laurea (DL), Laurea specialistica (LS), Laurea magistrale (LM), Laurea a  ciclo unico o titoli equiparati secondo la normativa vigente;\nDiploma di istruzione secondaria di secondo grado quinquennale o altro diploma dichiarato  equipollente o equivalente dalle competenti autorità, riconosciuto ai sensi della normativa vigente.",
+   "requisiti": "Requisiti per l’ammissione\nd) l’indirizzo di residenza o di domicilio, se diverso dalla residenza, il proprio indirizzo PEC o un  domicilio digitale allo stesso intestato al quale intende ricevere le comunicazioni relative al  concorso, unitamente a un recapito telefonico;  e) il godimento dei diritti civili e politici;  f) il possesso dell’idoneità fisica all’impiego;  g) il possesso delle qualità morali e di condotta di cui all’articolo 35, comma 6, del decreto legislativo\nI candidati dovranno inoltre dichiarare esplicitamente di possedere tutti i requisiti di cui all’articolo\nPer le richieste di assistenza di tipo informatico legate alla…",
    "prove": "Per titoli e esami",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=53bb89a2abc1453382b6df96218a8436",
-   "linkEnte": "",
-   "key": "inpa:53bb89a2abc1453382b6df96218a8436",
-   "primaVista": "2026-11-25",
+   "linkBando": "https://portale.inpa.gov.it/api/media/a9c92ca7-188f-4f43-8325-5eed488052e2",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=433c5b1a5b644905848be9743aa247e0",
+   "linkEnte": "https://www.interno.gov.it/it",
+   "key": "inpa:433c5b1a5b644905848be9743aa247e0",
+   "primaVista": "2026-12-29",
    "entiMonitorati": [],
    "categoria": "altro"
   },
   {
-   "id": "cp:comune-di-rosarno-concorso-amministrativo-reggio-calabria-2026",
+   "id": "inpa:473e33286c60406ba866ea658163f053",
+   "inpaId": "473e33286c60406ba866ea658163f053",
    "fonti": [
-    "ConcorsiPubblici"
+    "Concorsando",
+    "inPA"
    ],
-   "titolo": "Comune di Rosarno, 1 amministrativo",
-   "ente": "Comune di Rosarno",
-   "profilo": "amministrativo",
+   "titolo": "COMUNE DI SIDERNO - CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART–TIME (20 ORE SETTIMANALI) DI N. 1 UNITA’ DI PERSONALE, DA INQUADRARE NELL’AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE “ISTRUTTORE AMMINISTRATIVO” – CCNL COMPARTO FUNZIONI LOCALI.",
+   "ente": "Comune di Siderno",
+   "profilo": "istruttore amministrativo",
    "sedi": [
     "Reggio Calabria"
    ],
    "nazionale": false,
-   "posti": null,
-   "scadenza": "2026-12-28",
-   "pubblicazione": "",
-   "descrizione": "AVVISO PUBBLICO Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli, esperienze professionali e colloquio, per l’eventuale conferimento di Incarico Professionale a Partita IVA – PROFILO AMMINISTRATIVO per il supporto all’Ufficio di Piano nell’attuazione della Quota Servizi del Fondo Povertà Annualità 2026 – QSFP 2026 CUP D41J26000260001",
-   "link": "https://www.concorsipubblici.com/comune-di-rosarno-concorso-amministrativo-reggio-calabria-2026",
-   "inpaId": "d0d90fc6c7854b3295a94f293e30cbb2",
-   "contratto": "tempo determinato",
-   "mansioni": "Attività da svolgere\nRestano escluse le attività di assistenza tecnica e  le attività amministrativo-contabili generali dell’Ente.\nLe esperienze dovranno essere chiaramente riportate nel curriculum vitae, con indicazione delle date  di inizio e fine, del committente/datore di lavoro, delle mansioni e delle attività svolte.",
-   "titoliStudio": "− Laurea magistrale (LM) o laurea specialistica (LS) del previgente ordinamento, appartenente a una delle seguenti classi:\no LM-56 – Scienze dell’economia;\no LM-77 – Scienze economico-aziendali;\nGiurisprudenza \nScienze Economico Aziendali \nScienze politiche",
-   "requisiti": "− Laurea magistrale (LM) o laurea specialistica (LS) del previgente ordinamento, appartenente a una delle seguenti classi:\no LMG/01 – Giurisprudenza;\no LM-56 – Scienze dell’economia;\no LM-77 – Scienze economico-aziendali;\no LM-62 – Scienze della politica;\no LM-63 – Scienze delle pubbliche amministrazioni;\n− esperienza documentata di almeno 6 mesi, maturata presso Ambiti Territoriali Sociali, Comuni, Enti pubblici, in attività amministrative, contabili, di gestione documentale, monitoraggio o rendicontazione;\n− adeguato livello di conoscenze e competenze informatiche, rilevabile dal…",
-   "prove": "Il colloquio con la Commissione d’esame sarà volto a verificare l’attitudine del candidato a sviluppare in piena autonomia le attività oggetto dell’incarico, valutandone altresì la motivazione, le capacità relazionali e la conoscenza sui seguenti argomenti:\n− ordinamento degli Enti Locali, con…",
-   "candidatura": "Domanda online sul portale inPA (SPID, CIE o CNS).",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Preview_Avviso_signed.pdf",
-   "key": "inpa:d0d90fc6c7854b3295a94f293e30cbb2",
-   "primaVista": "2026-12-11",
+   "posti": 1,
+   "scadenza": "2027-01-29",
+   "pubblicazione": "2026-12-29",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Il Comune di Siderno, in provincia di Reggio Calabria, indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e part-time di 1 istruttore amministrativo, Area degli Istruttori del CCNL Funzioni Locali. La graduatoria degli idonei potrà essere utilizzata anche da altri enti locali.\nÈ richiesto il diploma di maturità di durata quinquennale. Le prove sono una prova scritta di 30 quesiti a risposta multipla, che comprende anche inglese e informatica, e una prova orale.",
+   "mansioni": "",
+   "titoliStudio": "È richiesto il diploma di maturità di durata quinquennale.",
+   "requisiti": "",
+   "prove": "Le prove sono una prova scritta di 30 quesiti a risposta multipla, che comprende anche inglese e informatica, e una prova orale.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/839dbdec-0350-4bc5-85c3-66336cdd5a87",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=473e33286c60406ba866ea658163f053",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-siderno/"
+   ],
+   "key": "inpa:473e33286c60406ba866ea658163f053",
+   "primaVista": "2026-12-29",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -1921,6 +1756,43 @@
    "categoria": "istruzione"
   },
   {
+   "id": "inpa:0c7a70ac74a346c4a55d4a3ac36c29ee",
+   "inpaId": "0c7a70ac74a346c4a55d4a3ac36c29ee",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "SELEZIONE COMPARATIVA EX ART. 110, COMMA 2 D.LGS N. 267/2000 PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO (30 ORE SETTIMANALI) DI FUNZIONARIO CONTABILE AREA DEI FUNZIONARI ED E.Q. DEL VIGENTE CCNL FUNZIONI LOCALI.",
+   "ente": "Comune di Calopezzati",
+   "profilo": "funzionario contabile",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-12",
+   "pubblicazione": "2026-12-28",
+   "contratto": "tempo determinato",
+   "descrizione": "Il Comune di Calopezzati (CS) avvia una selezione pubblica comparativa, ai sensi dell'art. 110, comma 2, del TUEL, per conferire un incarico a tempo determinato di funzionario contabile, con orario di 30 ore settimanali, da assegnare all'Ufficio Ragioneria. L'incarico riguarda la predisposizione di bilancio, rendiconto, PEG e DUP, la gestione della contabilità ordinaria e le paghe e gli stipendi.\nÈ richiesta una laurea nelle classi previste dal bando, oltre alla patente di guida di categoria B e alla conoscenza della lingua inglese e degli strumenti informatici più diffusi. La selezione…",
+   "mansioni": "Gli interessati a partecipare al concorso dovranno accedere sul portale https://www.inpa.gov.it/,  eﬀettuare la registrazione inserendo le proprie informazioni curriculari nelle sezioni specifiche  relative al curriculum vitae (“parlaci di te”) dal quale risultino i titoli di studio conseguiti, i corsi di  formazione svolti, le esperienze lavorative eﬀettuate e le mansioni svolte, e inviare la propria  candidatura…",
+   "titoliStudio": "Possesso di uno dei seguenti titoli di studio: Laurea Magistrale ex D.M. 270/2004 nelle seguenti classi:\nLM-56 Scienze dell’economia;\nLM-77 Scienze Economico-Aziendali o:\nScienze Economico Aziendali \nScienze politiche \nScienze statistiche",
+   "requisiti": "Possesso di uno dei seguenti titoli di studio: Laurea Magistrale ex D.M. 270/2004 nelle seguenti classi:\nLM-56 Scienze dell’economia;\nLM-77 Scienze Economico-Aziendali o:\nLauree Specialistiche (LS) di cui al D.M. 509/99 e i Diplomi di Laurea vecchio ordinamento (DL) ad esse equiparate unicamente così come previsto dalla Tabella allegata al Decreto Interministeriale 0907-2009 (09A11795).\nQualora un Diploma di Laurea conseguito secondo il vecchio ordinamento, trovi corrispondenza con più classi di Laurea Specialistiche o Magistrali ai sensi del citato Decreto Interministeriale 09.07.2009…",
+   "prove": "La data del colloquio orale è stabilita per il giorno 13 gennaio ore 12.00 presso la sede municipale Via S. Antonio 10 Calopezzati CS.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/prot_int%200006841%20del%2028-12-2026%20-%20documento%20avviso%20110%20%281%29.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0c7a70ac74a346c4a55d4a3ac36c29ee",
+   "linkEnte": "https://comune.calopezzati.cs.it/",
+   "altriLink": [
+    "https://www.concorsipubblici.com/comune-di-calopezzati-concorso-funzionario-contabile-cosenza-2027",
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-contabile-presso-il-comune-di-calopezzati/"
+   ],
+   "key": "inpa:0c7a70ac74a346c4a55d4a3ac36c29ee",
+   "primaVista": "2026-12-28",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
    "id": "inpa:04654b17f50a420da13e8f37186f517e",
    "inpaId": "04654b17f50a420da13e8f37186f517e",
    "fonti": [
@@ -2737,6 +2609,78 @@
     "Agenzia delle Dogane e dei Monopoli"
    ],
    "categoria": "aziende"
+  },
+  {
+   "id": "inpa:91c29b7d013b4633b0308fe037617ca0",
+   "inpaId": "91c29b7d013b4633b0308fe037617ca0",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 12 tenenti in servizio permanente effettivo del ruolo tecnico-logistico-amministrativo del Corpo della guardia di finanza per l'anno 2026",
+   "ente": "Guardia di Finanza - Centro di Reclutamento Roma",
+   "profilo": "Ufficiali",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 12,
+   "scadenza": "2027-01-27",
+   "pubblicazione": "2026-12-28",
+   "contratto": "",
+   "descrizione": "Procedura concorsuale per l'ammissione di 12 tenenti in servizio permanente effettivo del ruolo tecnico-logistico-amministrativo del Corpo della guardia di finanza per l'anno 2026.",
+   "mansioni": "",
+   "titoliStudio": "“Determinazione delle classi di laurea magistrale”;\n8) alla data di scadenza del termine per la presentazione della domanda di partecipazione al concorso, siano in possesso di una laurea specialistica o una laurea magistrale o titolo equipollente (con esclusione, quindi, dei diplomi universitari, delle lauree c.d.\n4) il possesso della laurea specialistica o della laurea magistrale o titolo equipollente richiesto,…",
+   "requisiti": "Requisiti per l’ammissione al concorso\n1) comma 1, (a) i cittadini italiani che, oltre ai requisiti di cui alla precedente lettera a):\n(b) i militari del Corpo appartenenti ai ruoli ispettori, sovrintendenti, appuntati e finanzieri che, oltre ai requisiti di cui alla precedente lettera a):\n2) comma 2, gli ufficiali in ferma prefissata che, oltre ai requisiti di cui alla precedente lettera a):\nIl giudizio di meritevolezza è espresso, sulla base dei requisiti di cui  all’articolo 12, comma 1, del decreto legislativo 19 marzo 2001, n. 69, dalle seguenti",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/51a6e3ec-94e2-4e40-a0e7-99f1138e03a8",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91c29b7d013b4633b0308fe037617ca0",
+   "linkEnte": "https://concorsi.gdf.gov.it/index.aspx",
+   "key": "inpa:91c29b7d013b4633b0308fe037617ca0",
+   "primaVista": "2026-12-28",
+   "entiMonitorati": [
+    "Guardia di Finanza"
+   ],
+   "categoria": "forze"
+  },
+  {
+   "id": "inpa:55d98f904cb141aaa43469632f0eb4f0",
+   "inpaId": "55d98f904cb141aaa43469632f0eb4f0",
+   "fonti": [
+    "Concorsando",
+    "ConcorsiPubblici",
+    "inPA"
+   ],
+   "titolo": "Concorso per esami per n. 2 posti di Collaboratore a tempo pieno e determinato per 36 mesi, di cui n. 1 posto per il settore amministrativo e n. 1 posto per il settore tecnico, scientifico, tecnologico, informatico e dei servizi generali, da assegnare al Dipartimento di Eccellenza DIIES",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "profilo": "1. Collaboratore settore amministrativo; 2. Collaboratore settore tecnico, scientifico, tecnologico, informatico e dei servizi generali",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 2,
+   "scadenza": "2027-01-27",
+   "pubblicazione": "2026-12-28",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "L'Università Mediterranea di Reggio Calabria indice un concorso per esami per 2 posti di collaboratore a tempo pieno e determinato per 36 mesi, da assegnare al Dipartimento di Eccellenza DIIES (codice selezione UNIRC_09_2026). Un posto è nel settore amministrativo, per acquisti, forniture e rendicontazione dei progetti di ricerca, e un posto nel settore tecnico-scientifico, per le prove su leganti bituminosi, aggregati e pavimentazioni nel Laboratorio di Strade.\nPer il posto amministrativo è richiesto un diploma di scuola secondaria di secondo grado ad indirizzo economico-aziendale. Per il…",
+   "mansioni": "Fatti salvi i  compiti spettanti alla Commissione esaminatrice, per la preselezione è possibile anche il ricorso  all'ausilio di società qualificate e di enti esterni specializzati in selezione del personale.\nSono esonerati dalla preselezione e accedono direttamente alle fasi successive della selezione i  candidati che, alla data di scadenza per la presentazione delle domande, abbiano maturato  complessivamente,…",
+   "titoliStudio": "Per il posto amministrativo è richiesto un diploma di scuola secondaria di secondo grado ad indirizzo economico-aziendale.\nPer il posto tecnico è richiesto un diploma di scuola secondaria di secondo grado ad indirizzo tecnico-scientifico.",
+   "requisiti": "• Diploma di scuola secondaria di II grado ad indirizzo economico-aziendale;\nProfilo 2 – settore tecnico, scientifico, tecnologico, informatico e dei servizi generali\nDescrizione del profilo:\nAttività tecniche del Laboratorio di Strade del progetto “Dipartimenti di Eccellenza 2023–2027”. Il tecnico dovrà avere competenze e conoscenze approfondite nella gestione delle prove su conglomerati bituminosi e pavimentazioni stradali ed essere in grado di redazione di relazioni tecniche e di certificati di prova e nelle attività in cui sarà chiamato ad operare così come descritto nelle seguenti…",
+   "prove": "Preselezione \nL'ammissione alle prove concorsuali può essere preceduta da forme di preselezione, cui l'Amministrazione può ricorrere qualora il numero delle domande sia non inferiore a 100. Fatti salvi i compiti spettanti alla Commissione esaminatrice, per la preselezione è possibile anche il…",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/DD_526_23122026%20bando%20collaboratori.pdf",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=55d98f904cb141aaa43469632f0eb4f0",
+   "linkEnte": "www.unirc.it",
+   "altriLink": [
+    "https://www.concorsipubblici.com/universita-mediterranea-di-reggio-calabria-concorso-collaboratore-amministrativo-collaboratore",
+    "https://www.concorsando.it/blog/concorsi/2-posti-di-collaboratori-presso-luniversita-mediterranea-di-reggio-calabria/"
+   ],
+   "key": "inpa:55d98f904cb141aaa43469632f0eb4f0",
+   "primaVista": "2026-12-28",
+   "entiMonitorati": [
+    "Università Mediterranea di Reggio Calabria"
+   ],
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
