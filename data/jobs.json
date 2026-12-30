@@ -1,397 +1,435 @@
 {
- "aggiornato": "2026-12-29T13:45+00:00",
+ "aggiornato": "2026-12-30T12:58+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 80
+   "bandi": 84
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 40
+   "bandi": 38
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 13
+   "bandi": 12
   }
  },
- "totale": 90,
- "nuoviOggi": 3,
+ "totale": 94,
+ "nuoviOggi": 13,
  "bandi": [
   {
-   "id": "inpa:d88f107b0763460f848629385fe26c72",
-   "inpaId": "d88f107b0763460f848629385fe26c72",
+   "id": "inpa:bfbacec477304f328997af0bf572216a",
+   "inpaId": "bfbacec477304f328997af0bf572216a",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO PART TIME (18 ORE SETTIMANALI) E DETERMINATO, DELLA DURATA DI MESI SEI ( 01.01.2027-30.06.2027), AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 (TUEL)",
-   "ente": "Comune di Olivadi",
-   "profilo": "GUARNACCIA MARIO",
+   "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER IL CONFERIMENTO DI INCARICHI DI LAVORO A TEMPO PIENO E DETERMINATO (12 MESI), NEL PROFILO PROFESSIONALE DI DIRIGENTE MEDICO – DISCIPLINA DELLA DIREZIONE MEDICA DI PRESIDIO OSPEDALIERO, DA ASSEGNARE ALLA DIREZIONE MEDICA DI PRESIDIO UNICO DELL’AZIENDA…",
+   "ente": "Azienda Ospedaliera di Cosenza",
+   "profilo": "Dirigente medico",
    "sedi": [
-    "Catanzaro"
+    "Cosenza"
    ],
    "nazionale": false,
    "posti": 1,
    "scadenza": "2027-01-12",
-   "pubblicazione": "2026-12-28",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "AVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO PART TIME (18 ORE SETTIMANALI) E DETERMINATO, DELLA DURATA DI MESI SEI ( 01.01.2027-30.06.2027), AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 (TUEL)",
-   "mansioni": "",
-   "titoliStudio": "l'art. 110, comma 1, del D.Lgs. n. 267/2000 prevede la possibilità di coprire posti di responsabili  degli uffici e dei servizi, qualifiche dirigenziali o di alta specializzazione mediante contratto a  tempo determinato, previa selezione pubblica;\nDiploma di laurea (DL) conseguito secondo il previgente ordinamento universitario in Architettura,\nLaurea specialistica (LS) o Laurea magistrale (LM), conseguita secondo…",
-   "requisiti": "si rende necessario individuare una professionalità dotata di adeguata esperienza pluriennale e  specifica competenza nelle materie oggetto dell'incarico;\nI requisiti devono essere posseduti alla data di scadenza del termine per la presentazione delle domande.\nLa domanda dovrà contenere:  dati anagrafici e recapiti del candidato;  dichiarazione relativa al possesso dei requisiti richiesti;  indicazione del titolo di studio;\nL'individuazione del soggetto cui conferire l'incarico avverrà tenendo conto delle risultanze della procedura  selettiva, delle competenze professionali accertate, dell'esperienza maturata e della rispondenza del profilo…",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/080e0e76-0c1c-476c-a556-df4d5e40ecd7",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d88f107b0763460f848629385fe26c72",
-   "linkEnte": "",
-   "key": "inpa:d88f107b0763460f848629385fe26c72",
-   "primaVista": "2026-12-29",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:433c5b1a5b644905848be9743aa247e0",
-   "inpaId": "433c5b1a5b644905848be9743aa247e0",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
-   "ente": "Ministero dell'Interno",
-   "profilo": "Assistente Amministrativo - Famiglia amministrativa e della Comunicazione (CODICE A)",
-   "sedi": [
-    "Sardegna",
-    "Veneto",
-    "Friuli Venezia Giulia",
-    "Campania",
-    "Puglia",
-    "Piemonte",
-    "Toscana",
-    "Lombardia",
-    "Marche",
-    "Lazio",
-    "Liguria",
-    "Umbria",
-    "Emilia Romagna",
-    "Sicilia"
-   ],
-   "nazionale": false,
-   "posti": 77,
-   "scadenza": "2027-01-28",
    "pubblicazione": "2026-12-29",
    "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
-   "mansioni": "RIPAM, da ora in avanti Commissione RIPAM, svolge i compiti di cui all’articolo 35, comma 5, del  decreto legislativo 30 marzo 2001, n. 165, fatte salve le competenze della commissione esaminatrice.\nOrdinamento e attività di competenza del Ministero dell’interno;",
-   "titoliStudio": "Laurea (L), Diploma di laurea (DL), Laurea specialistica (LS), Laurea magistrale (LM), Laurea a  ciclo unico o titoli equiparati secondo la normativa vigente;\nDiploma di istruzione secondaria di secondo grado quinquennale o altro diploma dichiarato  equipollente o equivalente dalle competenti autorità, riconosciuto ai sensi della normativa vigente.",
-   "requisiti": "Requisiti per l’ammissione\nd) l’indirizzo di residenza o di domicilio, se diverso dalla residenza, il proprio indirizzo PEC o un  domicilio digitale allo stesso intestato al quale intende ricevere le comunicazioni relative al  concorso, unitamente a un recapito telefonico;  e) il godimento dei diritti civili e politici;  f) il possesso dell’idoneità fisica all’impiego;  g) il possesso delle qualità morali e di condotta di cui all’articolo 35, comma 6, del decreto legislativo\nI candidati dovranno inoltre dichiarare esplicitamente di possedere tutti i requisiti di cui all’articolo\nPer le richieste di assistenza di tipo informatico legate alla…",
-   "prove": "Per titoli e esami",
+   "descrizione": "In attuazione della Deliberazione n. 725 del 23/12/2026, esecutiva ai sensi di legge, è indetto un “Avviso pubblico, per titoli e colloquio, per il conferimento di incarichi di lavoro a tempo pieno e determinato 12 mesi), nel profilo professionale di Dirigente medico – disciplina della Direzione medica di presidio ospedaliero, da assegnare alla Direzione Medica di Presidio Unico dell’Azienda Ospedaliera di Cosenza”",
+   "mansioni": "",
+   "titoliStudio": "1. essere in possesso del Titolo di studio richiesto dal profilo professionale (Laurea in Medicina e chirurgia);\n2. essere in possesso della specializzazione nella disciplina oggetto del presente Avviso (Igiene e Medicina preventiva), fatta salva la disciplina delle equipollenze e/o affinità, come per legge;\nL’iscrizione al corrispondente Albo professionale di uno dei Paesi dell’Unione Europea consente la…",
+   "requisiti": "• essere in possesso della cittadinanza italiana, o cittadinanza di uno dei paese membri dell’Unione Europea, o cittadinanza equiparata ai sensi della vigente normativa;\n• godimento dei diritti civili e politici. Non possono accedere agli impieghi coloro che sono stati esclusi dall’elettorato politico;\n• non essere stato destituito o dispensato dall'impiego presso una pubblica amministrazione per persistente insufficiente rendimento o dichiarato decaduto per aver conseguito la nomina o l'assunzione mediante la produzione di documenti falsi o viziati da nullità insanabile, ovvero licenziato…",
+   "prove": "Per titoli e colloquio",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/a9c92ca7-188f-4f43-8325-5eed488052e2",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=433c5b1a5b644905848be9743aa247e0",
-   "linkEnte": "https://www.interno.gov.it/it",
-   "key": "inpa:433c5b1a5b644905848be9743aa247e0",
-   "primaVista": "2026-12-29",
-   "entiMonitorati": [],
-   "categoria": "altro"
+   "linkBando": "https://portale.inpa.gov.it/api/media/61b2bc48-3ec7-4db3-a9be-bf6376e2c753",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bfbacec477304f328997af0bf572216a",
+   "linkEnte": "https://www.aocosenza.it/",
+   "key": "inpa:bfbacec477304f328997af0bf572216a",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [
+    "Azienda Ospedaliera di Cosenza"
+   ],
+   "categoria": "sanita"
   },
   {
-   "id": "inpa:473e33286c60406ba866ea658163f053",
-   "inpaId": "473e33286c60406ba866ea658163f053",
+   "id": "inpa:aaf8f0de4b3d41838a637d00a476d90b",
+   "inpaId": "aaf8f0de4b3d41838a637d00a476d90b",
    "fonti": [
-    "Concorsando",
     "inPA"
    ],
-   "titolo": "COMUNE DI SIDERNO - CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART–TIME (20 ORE SETTIMANALI) DI N. 1 UNITA’ DI PERSONALE, DA INQUADRARE NELL’AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE “ISTRUTTORE AMMINISTRATIVO” – CCNL COMPARTO FUNZIONI LOCALI.",
-   "ente": "Comune di Siderno",
-   "profilo": "istruttore amministrativo",
+   "titolo": "Costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, eventuale conferimento incarico professionale esterno di EDUCATORE PROFESSIONALE SOCIO-PEDAGOGICO",
+   "ente": "Comune di Rosarno",
+   "profilo": "EDUCATORE PROFESSIONALE",
    "sedi": [
     "Reggio Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2027-01-29",
-   "pubblicazione": "2026-12-29",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Il Comune di Siderno, in provincia di Reggio Calabria, indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e part-time di 1 istruttore amministrativo, Area degli Istruttori del CCNL Funzioni Locali. La graduatoria degli idonei potrà essere utilizzata anche da altri enti locali.\nÈ richiesto il diploma di maturità di durata quinquennale. Le prove sono una prova scritta di 30 quesiti a risposta multipla, che comprende anche inglese e informatica, e una prova orale.",
-   "mansioni": "",
-   "titoliStudio": "È richiesto il diploma di maturità di durata quinquennale.",
-   "requisiti": "",
-   "prove": "Le prove sono una prova scritta di 30 quesiti a risposta multipla, che comprende anche inglese e informatica, e una prova orale.",
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-30",
+   "contratto": "",
+   "descrizione": "AVVISO PUBBLICO - Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, finalizzata all’eventuale conferimento di incarichi professionali esterni a supporto delle attività e degli interventi dell’Ambito Territoriale Sociale n. 2 di Rosarno, con particolare riferimento alla realizzazione di interventi di sostegno socioeducativo domiciliare, sostegno alla genitorialità e mediazione familiare, mediazione linguistica e culturale, sostegno psicologico e supporto ai nuclei familiari in condizioni di fragilità Intervento a valere sul…",
+   "mansioni": "I professionisti saranno coinvolti nelle attività di supporto al Servizio Sociale Professionale e al\nLe aree di attività di seguito elencate descrivono possibili ambiti operativi e non ampliano la platea  dei destinatari ammessi dalla disciplina QSFP.\nattività di gruppo è ammissibile esclusivamente per la quota di costo proporzionalmente riferibile ai  beneficiari ammissibili, con evidenza del criterio di calcolo…",
+   "titoliStudio": "Ai fini dell’ammissione alla procedura, i candidati devono essere in possesso del titolo di studio  previsto per il profilo professionale per il quale intendono presentare la propria candidatura, come  di seguito specificato:\nDiploma Universitario in Servizio Sociale di cui all’art. 2 della Legge n. 341/1990 o diploma di  assistente sociale abilitante ai sensi del D.P.R. n. 14/1987, o titoli equipollenti;\nDiploma…",
+   "requisiti": "L’iscrizione nella Long List non comporta alcun diritto in capo ai candidati al conferimento di  incarichi professionali, né determina l’instaurazione di rapporti di lavoro subordinato con  l’Amministrazione.\nLa Long List avrà validità di due anni dalla data della sua approvazione e potrà essere utilizzata,  previa verifica della permanenza dei requisiti e della compatibilità con le relative fonti di  finanziamento, anche per l’eventuale conferimento di incarichi connessi alla prosecuzione o al  potenziamento delle medesime linee di intervento, a valere sulle successive annualità della Quota\nPer gli interventi riconducibili agli Obiettivi 1…",
+   "prove": "Per titoli",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/839dbdec-0350-4bc5-85c3-66336cdd5a87",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=473e33286c60406ba866ea658163f053",
+   "linkBando": "https://portale.inpa.gov.it/api/media/ffe9d349-d178-4e30-a7d9-9aaa091b2d14",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aaf8f0de4b3d41838a637d00a476d90b",
    "linkEnte": "",
-   "altriLink": [
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-siderno/"
-   ],
-   "key": "inpa:473e33286c60406ba866ea658163f053",
-   "primaVista": "2026-12-29",
+   "key": "inpa:aaf8f0de4b3d41838a637d00a476d90b",
+   "primaVista": "2026-12-30",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:ef16c1cf48ab48a88300642cdf6b8416",
-   "inpaId": "ef16c1cf48ab48a88300642cdf6b8416",
+   "id": "inpa:d0bc459abc214e75bfdc4b3a1ab74ad3",
+   "inpaId": "d0bc459abc214e75bfdc4b3a1ab74ad3",
    "fonti": [
-    "ConcorsiPubblici",
     "inPA"
    ],
-   "titolo": "Avviso di selezione pubblica comparativa per il conferimento di un incarico a tempo determinato e parziale al 50% (18 ore settimanali), ai sensi dell'art. 110, comma 1, del D.Lgs. 267/2000, di un Funzionario Amministrativo (Area dei Funzionari e delle E.Q.) con responsabilità dell'Area Funzionale…",
-   "ente": "Comune di Cropalati",
-   "profilo": "Funzionario Amministrativo – Responsabile Area Affari Generali (art. 110 c.1 TUEL)",
+   "titolo": "Costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, eventuale incarico professionale esterno di MEDIATORE LINGUISTICO - CULTURALE",
+   "ente": "Comune di Rosarno",
+   "profilo": "MEDIATORE LINGUISTICO - CULTURALE",
    "sedi": [
-    "Cosenza"
+    "Reggio Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-19",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Avviso di selezione pubblica comparativa per il conferimento di un incarico a tempo determinato e parziale al 50% (18 ore settimanali), ai sensi dell’art. 110, comma 1, del D.Lgs. 267/2000, di un Funzionario Amministrativo (Area dei Funzionari e delle E.Q.) con responsabilità dell’Area Funzionale Affari Generali",
-   "mansioni": "",
-   "titoliStudio": "Possesso di uno dei seguenti titolo di studio:\n./ Diploma di Laurea in Giurisprudenza, Scienze politiche o Economia e Commercio (Vecchio Ordinamento - DL);\n./ Laurea specialistica (LS) o Laurea magistrale equiparate ad uno dei sopra indicati Diplomi di Laurea del Vecchio Ordinamento;\nGiurisprudenza \nEconomia e Commercio \nScienze politiche",
-   "requisiti": "Possesso di uno dei seguenti titolo di studio:\n./ Diploma di Laurea in Giurisprudenza, Scienze politiche o Economia e Commercio (Vecchio Ordinamento - DL);\n./ Laurea specialistica (LS) o Laurea magistrale equiparate ad uno dei sopra indicati Diplomi di Laurea del Vecchio Ordinamento;\n./ Laurea triennale in Scienze Politiche o Economia e Commercio equiparata ad uno dei sopra indicati Diplomi di Laurea del Vecchio Ordinamento (D.M. n. 509/1999 -D.M. n. 270/2004).\nSono fatte salve le equipollenze/equiparazioni fra titoli accademici italiani, ai fini della pattecipazione ai concorsi pubblici,…",
-   "prove": "Per titoli.",
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-30",
+   "contratto": "",
+   "descrizione": "AVVISO PUBBLICO - Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, finalizzata all’eventuale conferimento di incarichi professionali esterni a supporto delle attività e degli interventi dell’Ambito Territoriale Sociale n. 2 di Rosarno, con particolare riferimento alla realizzazione di interventi di sostegno socioeducativo domiciliare, sostegno alla genitorialità e mediazione familiare, mediazione linguistica e culturale, sostegno psicologico e supporto ai nuclei familiari in condizioni di fragilità Intervento a valere sul…",
+   "mansioni": "I professionisti saranno coinvolti nelle attività di supporto al Servizio Sociale Professionale e al\nLe aree di attività di seguito elencate descrivono possibili ambiti operativi e non ampliano la platea  dei destinatari ammessi dalla disciplina QSFP.\nattività di gruppo è ammissibile esclusivamente per la quota di costo proporzionalmente riferibile ai  beneficiari ammissibili, con evidenza del criterio di calcolo…",
+   "titoliStudio": "Ai fini dell’ammissione alla procedura, i candidati devono essere in possesso del titolo di studio  previsto per il profilo professionale per il quale intendono presentare la propria candidatura, come  di seguito specificato:\nDiploma Universitario in Servizio Sociale di cui all’art. 2 della Legge n. 341/1990 o diploma di  assistente sociale abilitante ai sensi del D.P.R. n. 14/1987, o titoli equipollenti;\nDiploma…",
+   "requisiti": "L’iscrizione nella Long List non comporta alcun diritto in capo ai candidati al conferimento di  incarichi professionali, né determina l’instaurazione di rapporti di lavoro subordinato con  l’Amministrazione.\nLa Long List avrà validità di due anni dalla data della sua approvazione e potrà essere utilizzata,  previa verifica della permanenza dei requisiti e della compatibilità con le relative fonti di  finanziamento, anche per l’eventuale conferimento di incarichi connessi alla prosecuzione o al  potenziamento delle medesime linee di intervento, a valere sulle successive annualità della Quota\nPer gli interventi riconducibili agli Obiettivi 1…",
+   "prove": "Per titoli",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/AVVISO%20INPA.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ef16c1cf48ab48a88300642cdf6b8416",
-   "linkEnte": "https://comune.cropalati.cs.it/",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-cropalati-concorso-funzionario-amministrativo-cosenza-2026"
-   ],
-   "key": "inpa:ef16c1cf48ab48a88300642cdf6b8416",
-   "primaVista": "2026-12-19",
+   "linkBando": "https://portale.inpa.gov.it/api/media/dad51564-e770-4215-99ce-d93444aba5c8",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d0bc459abc214e75bfdc4b3a1ab74ad3",
+   "linkEnte": "",
+   "key": "inpa:d0bc459abc214e75bfdc4b3a1ab74ad3",
+   "primaVista": "2026-12-30",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:187b2742e949470bae7fcd004ec7c668",
-   "inpaId": "187b2742e949470bae7fcd004ec7c668",
+   "id": "inpa:dda3bac15e534eaf8dc22c81d21abf69",
+   "inpaId": "dda3bac15e534eaf8dc22c81d21abf69",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 1 POSTO NELL’AREA DEI FUNZIONARI E DELL’ELEVATA…",
-   "ente": "Provincia di Cosenza",
-   "profilo": "FUNZIONARIO TECNICO",
+   "titolo": "Costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, eventuali conferimenti incarichi professionali esterno di ASSISTENTE SOCIALE",
+   "ente": "Comune di Rosarno",
+   "profilo": "ASSISTENTE SOCIALE",
    "sedi": [
-    "Cosenza"
+    "Reggio Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo indeterminato",
-   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n.1 (una) unità di personale dall’Area degli Istruttori nel p rofilo Funzionario Tecnico.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/fafa34cb-eba0-4b08-8386-94ea12ccf3a9",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=187b2742e949470bae7fcd004ec7c668",
-   "linkEnte": "https://www.provincia.cs.it/portale/",
-   "key": "inpa:187b2742e949470bae7fcd004ec7c668",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:9f3d9d01ad134d95a3ac92c5440e9975",
-   "inpaId": "9f3d9d01ad134d95a3ac92c5440e9975",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI SELEZIONE INTERNA, COMPARATIVA, PER LA PROGRESSIONI TRA LE AREE (VERTICALI) “IN DEROGA” AI SENSI DELL’ART 14 DEL CCNL DEL 16/11/2022, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO DELLA PROVINCIA DI COSENZA PER LA COPERTURA DI N. 2 POSTI NELL’AREA DEGLI ISTRUTTORI - Profilo…",
-   "ente": "Provincia di Cosenza",
-   "profilo": "Istruttore Amministrativo",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo indeterminato",
-   "descrizione": "La Provincia di Cosenza indice una selezione interna riservata al personale dipendente a tempo indeterminato della Provincia di Cosenza finalizzata alle progressioni tra aree (verticale) “in deroga” ai sensi dell’art. 3 del D.L. n. 80/2021 e dell’art. 13 commi 6-7-8 CCNL 16 novembre 2022, per la copertura di complessive n.2 (due) unità di personale dall’Area degli Operatori Esperti nel profilo Istruttore Amministrativo.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "Il presente avviso di selezione costituisce lex specialis e, pertanto, la partecipazione comporta l’accettazione senza riserva alcuna di tutte le disposizioni ivi contenute.",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/97ffa5f6-7f56-4638-9125-f5e201f05193",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3d9d01ad134d95a3ac92c5440e9975",
-   "linkEnte": "https://www.provincia.cs.it/portale/",
-   "key": "inpa:9f3d9d01ad134d95a3ac92c5440e9975",
-   "primaVista": "2026-12-19",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
-   "inpaId": "ab9d4c81c8924e58aad084a4733dcbdf",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AUFP EI 2026",
-   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
-   "profilo": "Ufficiali",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 80,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-11-30",
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-30",
    "contratto": "",
-   "descrizione": "Concorso per titoli ed esami per 80 (ottanta) allievi al 16° corso allievi ufficiali in ferma prefissata (A.U.F.P.) dell’Esercito per la nomina a Tenenti in ferma prefissata ausiliari del ruolo normale, o Sottotententi ausiliari del ruolo speciale",
-   "mansioni": "Sul portale unico del reclutamento (d i seguito denominato inPA), raggiungibile all’indirizzo  www.inpa.gov.it, verrà pubblicato il presente bando di concorso, i termini per la presentazione  delle domande, il reindirizzamento al portale dei concorsi on -line del Ministero della difesa per le  attività di cui al comma 2; nel portale inPA, inoltre, potranno essere inserite ulteriori informazioni,  comprese quelle…",
-   "titoliStudio": "1) n. 3 (tre) posti per laurea magistrale in ingegneria delle telecomunicazioni, ingegneria  elettronica ovvero in informatica, ingegneria informatica e sicurezza informatica;\n2) n. 2 (due) posti per laurea magistrale in ingegneria meccanica;\n3) n. 10 (dieci) posti per laurea magistrale in ingegneria civile, ingegneria edile e in  architettura e ingegneria edile-architettura;",
-   "requisiti": "Requisiti di partecipazione\nEventuali aumenti dei limiti di età  previsti dalle vigenti disposizioni di legge per l’ammissione ai pubblici impieghi non trovano  applicazione;  b. sono in possesso della cittadinanza italiana;  c. godono dei diritti civili e politici;  d. non sono stati destituiti, dispensati o dichiarati decaduti dall’impiego presso una Pubblica\nAltresì, per il concorrente già  abilitato alla professione in territorio nazionale sarà sufficiente presentare un’autocertificazione di  iscrizione all’Albo Nazionale Professionale.\nIl difetto anche di uno soltanto dei requisiti di cui al presente articolo, determinerà l’esc lusione…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/7521f632-0023-47dc-92e8-30bc0c068f8f",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ab9d4c81c8924e58aad084a4733dcbdf",
-   "linkEnte": "https://concorsi.difesa.it",
-   "key": "inpa:ab9d4c81c8924e58aad084a4733dcbdf",
-   "primaVista": "2026-11-30",
-   "entiMonitorati": [
-    "Esercito Italiano"
-   ],
-   "categoria": "forze"
-  },
-  {
-   "id": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "inpaId": "a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
-   "ente": "Comune di Crotone",
-   "profilo": "Dirigente Area Tecnica",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-11-27",
-   "contratto": "tempo indeterminato",
-   "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AREA TECNICA A TEMPO INDETERMINATO, RECLUTAMENTO CORRELATO A CONCORSO EX ART.28 C.1 BIS DEL D.L. 75/2023",
-   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in: ArchiteĴura, Ingegneria Civile, Ingegneria Edile, Ingegneria Edile-ArchiteĴura, Ingegneria per l’Ambiente e il Territorio, Pianiﬁcazione territoriale e urbanistica;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata ad uno dei diplomi di laurea sopra…",
-   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
-   "prove": "Per esami",
+   "descrizione": "AVVISO PUBBLICO Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed\nesperienze professionali, finalizzata all’eventuale conferimento di incarichi professionali esterni a supporto delle attività e degli interventi dell’Ambito Territoriale Sociale n. 2 di Rosarno, con particolare riferimento alla realizzazione di interventi di sostegno socioeducativo domiciliare, sostegno alla genitorialità e mediazione familiare, mediazione linguistica e culturale, sostegno psicologico e supporto ai nuclei familiari in condizioni di fragilità - profilo ASSISTENTE…",
+   "mansioni": "I professionisti saranno coinvolti nelle attività di supporto al Servizio Sociale Professionale e al\nLe aree di attività di seguito elencate descrivono possibili ambiti operativi e non ampliano la platea  dei destinatari ammessi dalla disciplina QSFP.\nattività di gruppo è ammissibile esclusivamente per la quota di costo proporzionalmente riferibile ai  beneficiari ammissibili, con evidenza del criterio di calcolo…",
+   "titoliStudio": "Ai fini dell’ammissione alla procedura, i candidati devono essere in possesso del titolo di studio  previsto per il profilo professionale per il quale intendono presentare la propria candidatura, come  di seguito specificato:\nDiploma Universitario in Servizio Sociale di cui all’art. 2 della Legge n. 341/1990 o diploma di  assistente sociale abilitante ai sensi del D.P.R. n. 14/1987, o titoli equipollenti;\nDiploma…",
+   "requisiti": "L’iscrizione nella Long List non comporta alcun diritto in capo ai candidati al conferimento di  incarichi professionali, né determina l’instaurazione di rapporti di lavoro subordinato con  l’Amministrazione.\nLa Long List avrà validità di due anni dalla data della sua approvazione e potrà essere utilizzata,  previa verifica della permanenza dei requisiti e della compatibilità con le relative fonti di  finanziamento, anche per l’eventuale conferimento di incarichi connessi alla prosecuzione o al  potenziamento delle medesime linee di intervento, a valere sulle successive annualità della Quota\nPer gli interventi riconducibili agli Obiettivi 1…",
+   "prove": "Per titoli",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/4f2a44b9-c2d2-460b-9c38-72d7bbf094a2",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "linkEnte": "https://www.comune.crotone.it/",
-   "key": "inpa:a28e9ca6f4bd4ed9a6f2faf0306031f7",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
+   "linkBando": "https://portale.inpa.gov.it/api/media/29030d14-3e62-4f47-9b39-fcb2ece5a24d",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dda3bac15e534eaf8dc22c81d21abf69",
+   "linkEnte": "",
+   "key": "inpa:dda3bac15e534eaf8dc22c81d21abf69",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
-   "id": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
-   "inpaId": "eeb81cd86b4f4cf781260cd1547dad2d",
+   "id": "inpa:d212a9e31ebe40078895f6d41e8f0fc7",
+   "inpaId": "d212a9e31ebe40078895f6d41e8f0fc7",
    "fonti": [
     "inPA"
    ],
-   "titolo": "COMUNE DI CROTONE -  BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO…",
-   "ente": "Comune di Crotone",
-   "profilo": "Dirigente Contabile",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2026-12-29",
-   "pubblicazione": "2026-11-27",
-   "contratto": "",
-   "descrizione": "COMUNE DI CROTONE - BANDO DI CONCORSO PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE CONTABILE, RISERVATO AL PERSONALE DIPENDENTE DEL COMUNE DI CROTONE, AI SENSI DELL’ART. 28, COMMA 1-BIS, D.L. N. 75/2023, CONVERTITO IN LEGGE N. 112/2023, CORRELATO A PROCEDURA CON ACCESSO DALL’ESTERNO",
-   "mansioni": "tuĴi i compiti, compresa l'adozione degli aĴi e provvedimenti amministrativi che impegnano l'amministrazione verso l'esterno, non ricompresi espressamente dalla legge o dallo statuto tra le funzioni di indirizzo e controllo politico-amministrativo degli organi di governo dell'ente o non rientranti tra le funzioni del segretario o del direĴore generale;\ntuĴi i compiti di aĴuazione degli obieĴivi e dei programmi…",
-   "titoliStudio": "Titolo di studio\n● Diploma di Laurea (DL) conseguito secondo l'ordinamento didaĴico previgente al D.M. 509/1999 in Economia e Commercio o titolo accademico del vecchio ordinamento equipollente;\n● Oppure Laurea Specialistica (LS - D.M. 509/1999) o Laurea Magistrale (LM - D.M. 270/2004) equiparata al diploma di laurea sopra indicato, ai sensi del Decreto Interministeriale 9 luglio 2009.",
-   "requisiti": "REQUISITI PER L’AMMISSIONE\nREQUISITI GENERALI\nSono ammessi al concorso solo i soggeĴi in possesso dei seguenti requisiti obbligatori:\na) CiĴadinanza italiana, salve le equiparazioni stabilite dalle leggi vigenti, o ciĴadinanza di uno dei paesi dell’Unione Europea o possesso di uno dei requisiti di cui all’art. 38, commi 1 e 3 bis del\nD.Lgs 165/2001 e s.m.i. I ciĴadini dell’Unione Europea e di Paesi terzi devono peraltro godere dei diriĴi civili e politici negli Stati di appartenenza o di provenienza, avere adeguata conoscenza della lingua italiana, essere in possesso, faĴa eccezione della titolarità della ciĴadinanza italiana, di tuĴi gli…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e2c7a589-2157-44dd-a719-fb3849da1241",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eeb81cd86b4f4cf781260cd1547dad2d",
-   "linkEnte": "https://www.comune.crotone.it/",
-   "key": "inpa:eeb81cd86b4f4cf781260cd1547dad2d",
-   "primaVista": "2026-11-27",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:57a383b98b4e4982b41710df14f000e1",
-   "inpaId": "57a383b98b4e4982b41710df14f000e1",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE AI SENSI DELL'ARTICOLO 13 DEL CCNL 23.02.2026 FUNZIONI LOCALI RISERVATA AL PERSONALE DEL COMUNE DI BENESTARE, PER LA COPERTURA DI N. 01 POSTO DI ISTRUTTORE AMMINISTRATIVO-CONTABILE NELL'AREA DEGLI ISTRUTTORI DA DESTINARE ALL’AREA…",
-   "ente": "Comune di Benestare",
-   "profilo": "ISTRUTTORE",
+   "titolo": "Costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, eventuali conferimenti incarichi professionali esterno di PSICOLOGO",
+   "ente": "Comune di Rosarno",
+   "profilo": "PSICOLOGO",
    "sedi": [
     "Calabria"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-19",
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-30",
    "contratto": "",
-   "descrizione": "AVVISO SELEZIONE PER LA PROGRESSIONE AD ISTRUTTORE - AI SENSI DELL'ART. 13 DEL CCNL EE LL 23.02.2026",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "La medesima componente sostanziale non può produrre duplicazione di punteggio con la  valutazione dell’esperienza professionale o delle competenze disciplinata dall’articolo 29 e  dall’ Allegato A.\nLa medesima componente sostanziale non può essere utilizzata per produrre  duplicazione di punteggio tra il presente Allegato e la valutazione dell’esperienza  professionale o delle competenze di cui all’ Allegato A.",
+   "descrizione": "AVVISO PUBBLICO - Per la costituzione di una Long List di esperti, mediante procedura comparativa per titoli ed esperienze professionali, finalizzata all’eventuale conferimento di incarichi professionali esterni a supporto delle attività e degli interventi dell’Ambito Territoriale Sociale n. 2 di Rosarno, con particolare riferimento alla realizzazione di interventi di sostegno socioeducativo domiciliare, sostegno alla genitorialità e mediazione familiare, mediazione linguistica e culturale, sostegno psicologico e supporto ai nuclei familiari in condizioni di fragilità Intervento a valere sul…",
+   "mansioni": "I professionisti saranno coinvolti nelle attività di supporto al Servizio Sociale Professionale e al\nLe aree di attività di seguito elencate descrivono possibili ambiti operativi e non ampliano la platea  dei destinatari ammessi dalla disciplina QSFP.\nattività di gruppo è ammissibile esclusivamente per la quota di costo proporzionalmente riferibile ai  beneficiari ammissibili, con evidenza del criterio di calcolo…",
+   "titoliStudio": "Ai fini dell’ammissione alla procedura, i candidati devono essere in possesso del titolo di studio  previsto per il profilo professionale per il quale intendono presentare la propria candidatura, come  di seguito specificato:\nDiploma Universitario in Servizio Sociale di cui all’art. 2 della Legge n. 341/1990 o diploma di  assistente sociale abilitante ai sensi del D.P.R. n. 14/1987, o titoli equipollenti;\nDiploma…",
+   "requisiti": "L’iscrizione nella Long List non comporta alcun diritto in capo ai candidati al conferimento di  incarichi professionali, né determina l’instaurazione di rapporti di lavoro subordinato con  l’Amministrazione.\nLa Long List avrà validità di due anni dalla data della sua approvazione e potrà essere utilizzata,  previa verifica della permanenza dei requisiti e della compatibilità con le relative fonti di  finanziamento, anche per l’eventuale conferimento di incarichi connessi alla prosecuzione o al  potenziamento delle medesime linee di intervento, a valere sulle successive annualità della Quota\nPer gli interventi riconducibili agli Obiettivi 1…",
    "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/66153983-fd12-4393-9c29-00f8b1850dae",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57a383b98b4e4982b41710df14f000e1",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/443388b0-9a9c-4b10-8924-45cd33c2e8a7",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d212a9e31ebe40078895f6d41e8f0fc7",
    "linkEnte": "",
-   "key": "inpa:57a383b98b4e4982b41710df14f000e1",
-   "primaVista": "2026-12-20",
+   "key": "inpa:d212a9e31ebe40078895f6d41e8f0fc7",
+   "primaVista": "2026-12-30",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
   {
-   "id": "inpa:a933a8db82124baa93bb32b05b9060de",
-   "inpaId": "a933a8db82124baa93bb32b05b9060de",
+   "id": "inpa:c6eb69076b294c4881fb33b3e02358de",
+   "inpaId": "c6eb69076b294c4881fb33b3e02358de",
    "fonti": [
     "inPA"
    ],
-   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA FINALIZZATA ALL'ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER IL CONFERIMENTO DI N. 1 INCARICO DI SUPPORTO LOGISTICO E TERRITORIALE CON COMPETENZE NATURALISTICHE E CONOSCENZA DEL TERRITORIO DELLA CITTÀ METROPOLITANA DI REGGIO CALABRIA",
-   "ente": "Accademia di Belle Arti di Catanzaro",
-   "profilo": "Professionista esterno",
+   "titolo": "MANIFESTAZIONE DI INTERESSE PER IDONEI IN GRADUATORIA DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI PER LA COPERTURA DI N. 1 (UNO) POSTO DI FUNZIONARIO TECNICO – INGEGNERE / ARCHITETTO - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D) - A TEMPO INDETERMINATO E FULL TIME",
+   "ente": "Comune di Tropea",
+   "profilo": "Funzionario Tecnico- Area dei Funzionari",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-14",
+   "pubblicazione": "2026-12-30",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Il Comune di Tropea intende procedere alla copertura di 1 (uno) posto di Funzionario Tecnico – Ingegnere/ architetto - Area dei Funzionari e dell’Elevata Qualificazione (ex Cat. D) - a tempo indeterminato e full time mediante l’utilizzo di graduatorie a tempo pieno o parziale, in corso divalidità, approvate da altri Enti in seguito all'espletamento di selezioni per la copertura di posti a tempo indeterminato.",
+   "mansioni": "",
+   "titoliStudio": "Il profilo deve essere lo stesso o, quanto meno, deveessere equivalente al contenuto delle declaratorie dei profili dell’Ente, di cui al CCNL vigente, anchealla luce dei requisiti richiesti come titolo di studio.",
+   "requisiti": "Il profilo deve essere lo stesso o, quanto meno, deveessere equivalente al contenuto delle declaratorie dei profili dell’Ente, di cui al CCNL vigente, anchealla luce dei requisiti richiesti come titolo di studio.",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/9660d103-05ef-42fd-83c7-e7490e2555be",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c6eb69076b294c4881fb33b3e02358de",
+   "linkEnte": "",
+   "key": "inpa:c6eb69076b294c4881fb33b3e02358de",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:35cd58557e2f42cdb3ec628b14c95116",
+   "inpaId": "35cd58557e2f42cdb3ec628b14c95116",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Avviso pubblico per la costituzione di un elenco di candidati idonei alla nomina di componente della commissione esaminatrice del concorso per l’assunzione di n. 145 dirigenti tecnici.",
+   "ente": "Ministero dell'Istruzione e del Merito",
+   "profilo": "Membro di cui all'art. 10, comma 1, lett. b).",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 2,
+   "scadenza": "2027-01-20",
+   "pubblicazione": "2026-12-29",
+   "contratto": "tempo indeterminato",
+   "descrizione": "Avviso pubblico per la costituzione di un elenco di candidati idonei alla nomina di componente della commissione esaminatrice del concorso per l’assunzione di n. 145 dirigenti tecnici.",
+   "mansioni": "dipendenti o collaboratori di Sogei, in qualità di Respon sabile del trattamento, ovvero incaricati di  operazioni di manutenzione in qualità di persone autorizzate al trattamento dei dati personali,  relativamente ai soli dati necessari allo svolgimento delle mansioni assegnate.\nPer le attività di verifica dei requisiti di ammissione, nonché delle dichiarazioni rese dal candidato ai  sensi degli artt. 46 e 47 del…",
+   "titoliStudio": "",
+   "requisiti": "Gli interessati, in possesso dei requisiti richiesti, previa registrazione sul Portale inPA ( https://www.inpa.gov.it ), possono aderire all’avviso presentando la candidatura per uno dei ruoli sopra indicati (membro di cui all’art. 10, comma 1, lett. a) del bando, membro di cui all’art. 10, comma 1, lett. b) del bando, membro esperto in lingua inglese, membro esperto in tecnologie informatiche).",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/4ef014ee-a1d5-4b1c-bcb5-debdef8f40dd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=35cd58557e2f42cdb3ec628b14c95116",
+   "linkEnte": "https://www.mim.gov.it/",
+   "key": "inpa:35cd58557e2f42cdb3ec628b14c95116",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [
+    "Ministero dell'Istruzione e del Merito"
+   ],
+   "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:1b7fd75a27b84562b90a60c3fffccd3f",
+   "inpaId": "1b7fd75a27b84562b90a60c3fffccd3f",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO INDETERMINATO E PARZIALE AL 50% (18 ORE SETTIMANALI) DI N. 1 POSTO DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – CCNL COMPARTO FUNZIONI LOCALI",
+   "ente": "Comune di Lungro",
+   "profilo": "Funzionario Tecnico E.Q.",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-28",
+   "pubblicazione": "2026-12-30",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Concorso pubblico area dei funzionari e dell'Elevata qualificazione- Ccnl comparto Funzioni locali",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/796f4d51-0d9e-4a5c-9433-8bab09696a8a",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1b7fd75a27b84562b90a60c3fffccd3f",
+   "linkEnte": "",
+   "key": "inpa:1b7fd75a27b84562b90a60c3fffccd3f",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:5f7a4827e49e43318076ff9f7803731f",
+   "inpaId": "5f7a4827e49e43318076ff9f7803731f",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Progressione verticale in deroga n. 1 Funzionario Tecnico - Comune di Nicotera",
+   "ente": "Comune di Nicotera",
+   "profilo": "Funzionario Tecnico",
+   "sedi": [
+    "Vibo Valentia"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-29",
+   "pubblicazione": "2026-12-30",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Procedura comparativa per la progressione tra le aree in deroga (art. 52, comma 1-bis, D.Lgs. n. 165/2001 – art. 13, commi 6-8, CCNL Funzioni Locali 16/11/2022) dall'Area degli Istruttori all'Area dei Funzionari e dell'Elevata Qualificazione per n. 1 posto – profilo «Funzionario Tecnico» a tempo pieno e indeterminato .",
+   "mansioni": "2. dettagliato curriculum formativo e professionale – debitamente datato e sottoscritto – che  dovrà evidenziare chiaramente e specificamente il/i titolo/i di studio e formativi posseduti, la  posizione di lavoro e le mansioni svolte, le esperienze lavorative e professionali acquisite.",
+   "titoliStudio": "Avviso, siano in possesso dei seguenti requisiti:  a) rapporto di lavoro a tempo indete rminato con il Comune di Nicot era e servizio in atto presso  l'Ente;  b) inquadramento nell'Area degli Istruttori, ambito professionale tecnico;  c) possesso del titolo di studio: laurea (triennale o magistrale, o diploma di laurea del previgente  ordinamento) di cui al seguente elenco e almeno 5 anni di esper ienza maturata…",
+   "requisiti": "I requisiti e le modalità di partecipazione alla procedura comp arativa interna riservata, nonché lo  svolgimento della stessa, sono di sciplinati dal presente avviso , che costituisce “lex specialis” e, per  quanto non espressamente previst o, dal Regolamento per la disci plina delle procedure comparative  per le progressioni verticali tra aree del Comune di Nicotera.\nAvviso, siano in possesso dei seguenti requisiti:  a) rapporto di lavoro a tempo indete rminato con il Comune di Nicot era e servizio in atto presso  l'Ente;  b) inquadramento nell'Area degli Istruttori, ambito professionale tecnico;  c) possesso del titolo di studio: laurea…",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
+   "linkBando": "https://portale.inpa.gov.it/api/media/c78bfe9f-5a3e-4269-aab3-dd2724f80460",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f7a4827e49e43318076ff9f7803731f",
+   "linkEnte": "https://www.comune.nicotera.vv.it",
+   "key": "inpa:5f7a4827e49e43318076ff9f7803731f",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:e57183367095437fa88c7fc986f73bd2",
+   "inpaId": "e57183367095437fa88c7fc986f73bd2",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Ministero della Giustizia – Avviso di mobilità volontaria per 6 posti di dirigente di seconda fascia – DOG",
+   "ente": "Ministero della Giustizia - Dipartimento dell'Organizzazione Giudiziaria, del Personale e dei Servizi",
+   "profilo": "Dirigente di seconda fascia",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 6,
+   "scadenza": "2027-01-29",
+   "pubblicazione": "2026-12-30",
+   "contratto": "mobilità",
+   "descrizione": "AVVISO DI MOBILITÀ VOLONTARIA \nai sensi dell’articolo 30 del decreto legislativo 30 marzo 2001, n. 165 come modificato dall’art. 3 del decreto-legge 14 marzo 2025, n. 25, convertito, con modificazioni, dalla legge 9 maggio 2025, n. 69, mediante passaggio diretto per l’inquadramento del personale dirigenziale in posizione di comando, per la copertura di complessivi n. 6 posti di dirigente di seconda fascia nei ruoli del Ministero della giustizia – Dipartimento dell’organizzazione giudiziaria, del personale e dei servizi",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/01cc8173-4f48-4ba3-9ace-8971c58115dc",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e57183367095437fa88c7fc986f73bd2",
+   "linkEnte": "",
+   "key": "inpa:e57183367095437fa88c7fc986f73bd2",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [
+    "Ministero della Giustizia"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:658e200e8037481180714fb4f4bc03c5",
+   "inpaId": "658e200e8037481180714fb4f4bc03c5",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Ministero della Giustizia – Avviso di mobilità volontaria per 27 posti nell’Area degli Assistenti – DOG",
+   "ente": "Ministero della Giustizia - Dipartimento dell'Organizzazione Giudiziaria, del Personale e dei Servizi",
+   "profilo": "Assistenti",
+   "sedi": [
+    "Nazionale"
+   ],
+   "nazionale": true,
+   "posti": 27,
+   "scadenza": "2027-01-29",
+   "pubblicazione": "2026-12-30",
+   "contratto": "mobilità",
+   "descrizione": "AVVISO DI MOBILITA’ AI SENSI DELL’ARTICOLO 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165 COME MODIFICATO DALL’ART. 3 DEL DECRETO-LEGGE 14 MARZO 2025, N. 25, CONVERTITO, CON MODIFICAZIONI, DALLA LEGGE 9 MAGGIO 2025, N. 69, PER LA COPERTURA DI COMPLESSIVI N. 27 POSTI NELL’AREA DEGLI ASSISTENTI NELL’AMBITO DEI RUOLI DEL PERSONALE NON DIRIGENZIALE DEL MINISTERO DELLA GIUSTIZIA–DIPARTIMENTO DELL’ORGANIZZAZIONE GIUDIZIARIA, DEL PERSONALE E DEI SERVIZI.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2aba7fb1-4d9f-429e-b476-dbf6bd555fdd",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=658e200e8037481180714fb4f4bc03c5",
+   "linkEnte": "",
+   "key": "inpa:658e200e8037481180714fb4f4bc03c5",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [
+    "Ministero della Giustizia"
+   ],
+   "categoria": "aziende"
+  },
+  {
+   "id": "inpa:aef8b01a597c406f9a3ddc2620569ed2",
+   "inpaId": "aef8b01a597c406f9a3ddc2620569ed2",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA AI SENSI DELL'ART. 30 DEL D.LGS. N. 165/2001 PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (CCNL FL) A TEMPO PIENO E INDETERMINATO DA ASSEGNARE AL III SETTORE URBANISTICA/SUE/SUAP",
+   "ente": "Comune di Sellia Marina",
+   "profilo": "FUNZIONARIO TECNICO CON TITOLO DI STUDIO COME DA AVVISO",
    "sedi": [
     "Catanzaro"
    ],
    "nazionale": false,
    "posti": 1,
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-12-15",
+   "scadenza": "2027-01-30",
+   "pubblicazione": "2026-12-30",
+   "contratto": "tempo indeterminato, tempo pieno, mobilità",
+   "descrizione": "https://selliamarina.soluzionipa.it/openweb/pratiche/bando_trasparenza.php?sezione=concorsi&id=8714&CSRF=fe9eddc5baac81713d472c60a0a34dd5",
+   "mansioni": "",
+   "titoliStudio": " essere in possesso del titolo di studio: Laurea in Ingegneria o Architettura (Laurea\nMagistrale / Specialistica / Vecchio Ordinamento) c on abilitazione professionale,  oppure Laurea Triennale in Ingegneria / Architettura con abilitazione professionale;\nArea, pr ofilo e rapporto di lavoro; anzianità di  servizio; titolo di studio; esperienze professional i e incarichi; titoli e formazione; requisiti di  cui…",
+   "requisiti": "Possono partecipare i dipendenti in servizio con ra pporto di lavoro a tempo indeterminato  presso le Pubbliche Amministrazioni di cui all'art. 1, comma 2, D.Lgs. 165/2001, in  possesso dei seguenti requisiti alla data di scadenza dell'Avviso:\n Requisiti generali di accesso al pubblico impiego;\n non aver riportato nell'ultimo triennio sanzioni d isciplinari superiori al rimprovero  scritto e non avere procedimenti disciplinari in corso;\n non aver riportato condanne penali definitive inco mpatibili con la prosecuzione del  rapporto di pubblico impiego;\n essere in possesso di patente B;",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/5d8517ec-136a-4e6c-8961-380da46acd26",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aef8b01a597c406f9a3ddc2620569ed2",
+   "linkEnte": "https://comune.selliamarina.cz.it/",
+   "key": "inpa:aef8b01a597c406f9a3ddc2620569ed2",
+   "primaVista": "2026-12-30",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:2aac5cebc85342b282112e23ff2d6b31",
+   "inpaId": "2aac5cebc85342b282112e23ff2d6b31",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Procedura selettiva di valutazione comparativa pubblica, per soli titoli, per l'attribuzione di incarichi, in qualità di esperto, per gli insegnamenti nei corsi accademici",
+   "ente": "Conservatorio di Musica 'Stanislao Giacomantonio' di Cosenza",
+   "profilo": "Docente",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2927-01-29",
+   "pubblicazione": "2026-12-29",
    "contratto": "",
-   "descrizione": "l’Accademia di Belle Arti di Catanzaro intende procedere all’individuazione di n. 1 professionista esterno al quale conferire un incarico temporaneo di collaborazione professionale, mediante procedura comparativa per titoli ed esperienze professionali, per curriculum.",
-   "mansioni": "L'incarico consiste nello svolgimento di attività di supporto logistico e territoriale a favore dell'équipe impegnata nella realizzazione delle attività progettuali.\n· agevolare gli spostamenti dell'équipe di progetto nelle aree interessate dalle attività di sopralluogo, ripresa e documentazione;\n· agevolare, ove possibile, i contatti con soggetti, operatori, associazioni, realtà locali e interlocutori del…",
-   "titoliStudio": "",
-   "requisiti": "",
+   "descrizione": "Procedura selettiva di valutazione comparativa pubblica, per soli titoli, per l'attribuzione di incarichi, in qualità di esperto, per gli insegnamenti nei corsi accademici - CODL/02 - Lingua straniera - Inglese",
+   "mansioni": "Attività di tutoraggio o docenza svolta con contratti ad ore nei corsi  pre-afam, preaccademici o propedeutici non sarà valutata.\nSulla base della Declaratoria e dei Campi Disciplinari dello specifico settore, i titoli inerenti all’attività  artistico-culturale e professionale saranno graduati in ragione:",
+   "titoliStudio": "In  alternativa potrà essere presentato il Diploma Supplement redatto in lingua italiana o inglese.\nCiascun candidato non potrà presentare complessivamente più di cinquanta titoli artistico- culturali in  tutta la sezione B (da B.1 a B.9.b), compresi i diplomi di laurea, specializzazione, dottorati, borse di  studio, perfezionamenti post -laurea, concerti, articoli, composizioni, pubblicazioni, cd, Contratti di …",
+   "requisiti": "Per l'ammissione alla procedura è richiesto il possesso dei requisiti generali per l’accesso al pubblico impiego  (età non inferiore agli anni diciotto, idoneità fisica all’impiego, godimento dei diritti civili e politici, non essere  stato destituito o dispensato dall’impiego presso una pubblica amministrazione).\nI requisiti devono essere posseduti dai candidati alla data di scadenza del termine utile per la presentazione  delle domande di ammissione alla selezione.\nL’Amministrazione può disporre in ogni momento, con provvedimento motivato, l’esclusione dalla selezione  per difetto dei requisiti di ammissione di cui sopra.\nL’esclusione per…",
    "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/e22bcc62-0c49-4395-abc1-ae9420f89f3d",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a933a8db82124baa93bb32b05b9060de",
-   "linkEnte": "",
-   "key": "inpa:a933a8db82124baa93bb32b05b9060de",
-   "primaVista": "2026-12-16",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/f7953343-aa12-4585-a289-c4bbf74ee745",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2aac5cebc85342b282112e23ff2d6b31",
+   "linkEnte": "https://www.conservatoriocosenza.it/bandi-e-graduatorie/procedure-selettive-docenti-esterni/procedura-selettiva-pubblica-per-lattribuzione-di-incarichi-di-docenza-nei-corsi-propedeutici-ed-accademici-a-a-2026-2027/",
+   "key": "inpa:2aac5cebc85342b282112e23ff2d6b31",
+   "primaVista": "2026-12-30",
    "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC",
-    "AFAM – Accademia di Belle Arti di Catanzaro",
+    "AFAM – Conservatorio \"S. Giacomantonio\" di Cosenza",
     "AFAM – Altri Conservatori e Accademie in Calabria"
    ],
-   "categoria": "calabria"
+   "categoria": "istruzione"
   },
   {
    "id": "inpa:98cf3e58bfce47c591cd080e071b32d5",
@@ -798,37 +836,6 @@
    "linkEnte": "",
    "key": "inpa:25636f034dcd444098fbe9692212512b",
    "primaVista": "2026-12-19",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:e79b2f24d4b24118b97a4b199cd9385c",
-   "inpaId": "e79b2f24d4b24118b97a4b199cd9385c",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA PER IL PASSAGGIO TRA AMMINISTRAZIONI DIVERSE, AI SENSI DELL’ART. 30 DEL D.LGS.VO N.165/2001 E S.M.I. PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTO CON PROFILO PROFESSIONALE DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI – EX CAT. C -",
-   "ente": "Comune di Tropea",
-   "profilo": "Istruttore tecnico- Area degli Istruttori",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 2,
-   "scadenza": "2026-12-31",
-   "pubblicazione": "2026-12-17",
-   "contratto": "tempo indeterminato, tempo pieno, mobilità",
-   "descrizione": "La selezione è riservata ai dipendenti a tempo indeterminato di altre Pubbliche Amministrazioni, inquadrati nella medesima area e con profilo professionale di Istruttore Tecnico, in possesso del diploma di Geometra/CAT o di titolo di studio assorbente.\nLa procedura prevede la valutazione del curriculum professionale (massimo 20 punti) e un colloquio sulle principali materie tecniche, amministrative, urbanistiche ed edilizie, nonché sulla normativa relativa agli enti locali e ai contratti pubblici (massimo 30 punti). Il punteggio minimo per superare il colloquio è di 21/30.",
-   "mansioni": "Mansioni svolte dal richiedente nella stessa categoria ed in profilo professionale uguale o  equivalente, in settori/servizi analoghi per competenza a quello nel quale è situato il posto da  ricoprire (n. massimo di anni da valutare 6): punti 0,1 per ogni mese o frazione di mese superiore  a giorni 15;",
-   "titoliStudio": "La selezione è riservata ai dipendenti a tempo indeterminato di altre Pubbliche Amministrazioni, inquadrati nella medesima area e con profilo professionale di Istruttore Tecnico, in possesso del diploma di Geometra/CAT o di titolo di studio assorbente.",
-   "requisiti": "Requisiti di ammissione alla selezione.\nAlla presente procedura di mobilità possono partecipare tutti coloro che, alla data di scadenza del  presente avviso, sono in possesso dei seguenti requisiti:\nnon aver riportato sanzioni disciplinari negli ultimi due anni precedenti la data di scadenza  del presente avviso e non avere in corso procedimenti disciplinari;\nnon aver riportato condanne penali e non avere procedimenti penali in corso che impediscano  la prosecuzione del rapporto di impiego con la Pubblica Amministrazione;\nLa mancanza di uno dei requisiti richiesti comporterà l'automatica esclusione dalla selezione.",
-   "prove": "Per colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/96c3ba9b-e1d1-4075-82e3-039cadd6ac0e",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e79b2f24d4b24118b97a4b199cd9385c",
-   "linkEnte": "https://www.comune.tropea.vv.it/home.html",
-   "key": "inpa:e79b2f24d4b24118b97a4b199cd9385c",
-   "primaVista": "2026-12-17",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
@@ -1594,7 +1601,6 @@
    "id": "inpa:a6413ab59b094f02b1530441e6b9055e",
    "inpaId": "a6413ab59b094f02b1530441e6b9055e",
    "fonti": [
-    "Concorsando",
     "ConcorsiPubblici",
     "inPA"
    ],
@@ -1611,16 +1617,15 @@
    "contratto": "tempo indeterminato, tempo pieno",
    "descrizione": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno ed indeterminato di n. 1 unita’ – profilo Funzionario Amministrativo, Area dei Funzionari e delle E. Q., con valorizzazione dell’esperienza professionale maturata presso il Comune di Briatico con contratto di lavoro flessibile, ai sensi dell’art. 35, comma 3-bis, lettera b) del d.lgs. n. 165/2001, nonche’ ai sensi del comma 15 sexies dell’art. 1 del d.l. n. 144/2026, introdotto dalla legge di conversione n. 174/2026.",
    "mansioni": "le norme previste dal Regolamento sull’Ordinamento degli Uffici e dei Servizi del Comune di Briatico,  per quanto attiene le funzioni e i compiti gestionali;",
-   "titoliStudio": "Serve una laurea nelle classi previste dal bando, in ambito giuridico, economico o delle scienze politiche e dell'amministrazione.",
+   "titoliStudio": "Giurisprudenza \nScienze politiche \nEconomia e Commercio",
    "requisiti": "Titolo di studio come di seguito specificato: diploma di laurea vecchio ordinamento (DL) in: Giurisprudenza, Scienze politiche, Scienze dell’Amministrazione, Economia e Commercio; oppure Laurea specialistica (LS – DM 509/99) o Laurea magistrale (LM – DM 270/04) equiparata ad uno dei diplomi di Laurea (DL) specificati, oppure una tra le seguenti lauree triennali: DM 509/99 DM 270/2004 02-Scienze dei servizi giuridici L 14 –Scienze dei servizi giuridici 15 –Scienze politiche e delle relazioni internazionali L 36 –Scienze politiche e delle relazioni internazionali 17 –Scienze dell’economia e…",
-   "prove": "Il Comune di Briatico bandisce un concorso pubblico, per titoli ed esami, per 1 posto a tempo pieno e indeterminato di funzionario amministrativo, area dei funzionari e dell'elevata qualificazione, con valorizzazione dell'esperienza maturata presso l'ente.\nÈ prevista una sola prova scritta, con…",
+   "prove": "La presente procedura concorsuale, prevede lo svolgimento della sola prova scritta, ai sensi dell’art. 35-quater, comma 3-bis, del decreto legislativo n. 165/2001, come introdotto dal D.L. n. 22/2023 (conv. L. n. 74/2023).\nLe materie di esame sono le seguenti:\n-Diritto costituzionale e diritto…",
    "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
    "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/Bando%20Funzionario%20Amministrativo_signed%20%281%29.pdf",
    "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6413ab59b094f02b1530441e6b9055e",
    "linkEnte": "",
    "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-briatico-concorso-funzionario-amministrativo-vibo-valentia-2026",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-funzionario-amministrativo-presso-il-comune-di-briatico/"
+    "https://www.concorsipubblici.com/comune-di-briatico-concorso-funzionario-amministrativo-vibo-valentia-2026"
    ],
    "key": "inpa:a6413ab59b094f02b1530441e6b9055e",
    "primaVista": "2026-12-14",
@@ -1754,6 +1759,37 @@
    "primaVista": "2026-12-14",
    "entiMonitorati": [],
    "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:d88f107b0763460f848629385fe26c72",
+   "inpaId": "d88f107b0763460f848629385fe26c72",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO PART TIME (18 ORE SETTIMANALI) E DETERMINATO, DELLA DURATA DI MESI SEI ( 01.01.2027-30.06.2027), AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 (TUEL)",
+   "ente": "Comune di Olivadi",
+   "profilo": "RESPONSABILE AREA TECNICA",
+   "sedi": [
+    "Catanzaro"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-12",
+   "pubblicazione": "2026-12-28",
+   "contratto": "tempo determinato, part time",
+   "descrizione": "AVVISO PUBBLICO DI SELEZIONE PER IL CONFERIMENTO DI UN INCARICO A TEMPO PART TIME (18 ORE SETTIMANALI) E DETERMINATO, DELLA DURATA DI MESI SEI ( 01.01.2027-30.06.2027), AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000 (TUEL)",
+   "mansioni": "",
+   "titoliStudio": "l'art. 110, comma 1, del D.Lgs. n. 267/2000 prevede la possibilità di coprire posti di responsabili  degli uffici e dei servizi, qualifiche dirigenziali o di alta specializzazione mediante contratto a  tempo determinato, previa selezione pubblica;\nDiploma di laurea (DL) conseguito secondo il previgente ordinamento universitario in Architettura,\nLaurea specialistica (LS) o Laurea magistrale (LM), conseguita secondo…",
+   "requisiti": "si rende necessario individuare una professionalità dotata di adeguata esperienza pluriennale e  specifica competenza nelle materie oggetto dell'incarico;\nI requisiti devono essere posseduti alla data di scadenza del termine per la presentazione delle domande.\nLa domanda dovrà contenere:  dati anagrafici e recapiti del candidato;  dichiarazione relativa al possesso dei requisiti richiesti;  indicazione del titolo di studio;\nL'individuazione del soggetto cui conferire l'incarico avverrà tenendo conto delle risultanze della procedura  selettiva, delle competenze professionali accertate, dell'esperienza maturata e della rispondenza del profilo…",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/080e0e76-0c1c-476c-a556-df4d5e40ecd7",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d88f107b0763460f848629385fe26c72",
+   "linkEnte": "",
+   "key": "inpa:d88f107b0763460f848629385fe26c72",
+   "primaVista": "2026-12-29",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:0c7a70ac74a346c4a55d4a3ac36c29ee",
@@ -2681,6 +2717,85 @@
     "Università Mediterranea di Reggio Calabria"
    ],
    "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:433c5b1a5b644905848be9743aa247e0",
+   "inpaId": "433c5b1a5b644905848be9743aa247e0",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
+   "ente": "Ministero dell'Interno",
+   "profilo": "Assistente Amministrativo - Famiglia amministrativa e della Comunicazione (CODICE A)",
+   "sedi": [
+    "Sardegna",
+    "Veneto",
+    "Friuli Venezia Giulia",
+    "Campania",
+    "Puglia",
+    "Piemonte",
+    "Toscana",
+    "Lombardia",
+    "Marche",
+    "Lazio",
+    "Liguria",
+    "Umbria",
+    "Emilia Romagna",
+    "Sicilia"
+   ],
+   "nazionale": false,
+   "posti": 77,
+   "scadenza": "2027-01-28",
+   "pubblicazione": "2026-12-29",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
+   "mansioni": "RIPAM, da ora in avanti Commissione RIPAM, svolge i compiti di cui all’articolo 35, comma 5, del  decreto legislativo 30 marzo 2001, n. 165, fatte salve le competenze della commissione esaminatrice.\nOrdinamento e attività di competenza del Ministero dell’interno;",
+   "titoliStudio": "Laurea (L), Diploma di laurea (DL), Laurea specialistica (LS), Laurea magistrale (LM), Laurea a  ciclo unico o titoli equiparati secondo la normativa vigente;\nDiploma di istruzione secondaria di secondo grado quinquennale o altro diploma dichiarato  equipollente o equivalente dalle competenti autorità, riconosciuto ai sensi della normativa vigente.",
+   "requisiti": "Requisiti per l’ammissione\nd) l’indirizzo di residenza o di domicilio, se diverso dalla residenza, il proprio indirizzo PEC o un  domicilio digitale allo stesso intestato al quale intende ricevere le comunicazioni relative al  concorso, unitamente a un recapito telefonico;  e) il godimento dei diritti civili e politici;  f) il possesso dell’idoneità fisica all’impiego;  g) il possesso delle qualità morali e di condotta di cui all’articolo 35, comma 6, del decreto legislativo\nI candidati dovranno inoltre dichiarare esplicitamente di possedere tutti i requisiti di cui all’articolo\nPer le richieste di assistenza di tipo informatico legate alla…",
+   "prove": "Per titoli e esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/a9c92ca7-188f-4f43-8325-5eed488052e2",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=433c5b1a5b644905848be9743aa247e0",
+   "linkEnte": "https://www.interno.gov.it/it",
+   "key": "inpa:433c5b1a5b644905848be9743aa247e0",
+   "primaVista": "2026-12-29",
+   "entiMonitorati": [],
+   "categoria": "altro"
+  },
+  {
+   "id": "inpa:473e33286c60406ba866ea658163f053",
+   "inpaId": "473e33286c60406ba866ea658163f053",
+   "fonti": [
+    "Concorsando",
+    "inPA"
+   ],
+   "titolo": "COMUNE DI SIDERNO - CONCORSO PUBBLICO, PER ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PART–TIME (20 ORE SETTIMANALI) DI N. 1 UNITA’ DI PERSONALE, DA INQUADRARE NELL’AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE “ISTRUTTORE AMMINISTRATIVO” – CCNL COMPARTO FUNZIONI LOCALI.",
+   "ente": "Comune di Siderno",
+   "profilo": "istruttore amministrativo",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-29",
+   "pubblicazione": "2026-12-29",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Il Comune di Siderno, in provincia di Reggio Calabria, indice un concorso pubblico, per soli esami, per l'assunzione a tempo indeterminato e part-time di 1 istruttore amministrativo, Area degli Istruttori del CCNL Funzioni Locali. La graduatoria degli idonei potrà essere utilizzata anche da altri enti locali.\nÈ richiesto il diploma di maturità di durata quinquennale. Le prove sono una prova scritta di 30 quesiti a risposta multipla, che comprende anche inglese e informatica, e una prova orale.",
+   "mansioni": "",
+   "titoliStudio": "È richiesto il diploma di maturità di durata quinquennale.",
+   "requisiti": "",
+   "prove": "Le prove sono una prova scritta di 30 quesiti a risposta multipla, che comprende anche inglese e informatica, e una prova orale.",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/839dbdec-0350-4bc5-85c3-66336cdd5a87",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=473e33286c60406ba866ea658163f053",
+   "linkEnte": "",
+   "altriLink": [
+    "https://www.concorsando.it/blog/concorsi/1-posto-di-istruttore-amministrativo-presso-il-comune-di-siderno/"
+   ],
+   "key": "inpa:473e33286c60406ba866ea658163f053",
+   "primaVista": "2026-12-29",
+   "entiMonitorati": [],
+   "categoria": "comuni"
   },
   {
    "id": "inpa:8551128368ce49e1bc8ac702fa166a74",
