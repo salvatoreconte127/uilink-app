@@ -1,252 +1,22 @@
 {
- "aggiornato": "2027-01-01T13:49+00:00",
+ "aggiornato": "2027-01-02T12:27+00:00",
  "fonti": {
   "inPA": {
    "ok": true,
-   "bandi": 75
+   "bandi": 72
   },
   "ConcorsiPubblici": {
    "ok": true,
-   "bandi": 35
+   "bandi": 34
   },
   "Concorsando": {
    "ok": true,
-   "bandi": 12
+   "bandi": 11
   }
  },
- "totale": 84,
- "nuoviOggi": 4,
+ "totale": 81,
+ "nuoviOggi": 0,
  "bandi": [
-  {
-   "id": "inpa:9b7e2254e5e144248680fe54d74974b9",
-   "inpaId": "9b7e2254e5e144248680fe54d74974b9",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITA' DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO DI SELEZIONE PUBBLICA PER TITOLI E COLLOQUIO PER IL CONFERIMENTO DI UN INCARICO A TEMPO PIENO E DETERMINATO EX ART. 15 SEPTIES, CM. 2, D.LGS. 502/92 E S.M.I. PER IL PROFILO PROFESSIONALE DI DIRIGENTE DEL RUOLO…",
-   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
-   "profilo": "DIRIGENTE AMMINISTRATIVO",
-   "sedi": [
-    "Crotone"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-15",
-   "pubblicazione": "2027-01-01",
-   "contratto": "tempo determinato, tempo pieno",
-   "descrizione": "AZIENDA PER IL GOVERNO DELLA SANITA' DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO DI SELEZIONE PUBBLICA PER TITOLI E COLLOQUIO PER IL CONFERIMENTO DI UN INCARICO A TEMPO PIENO E DETERMINATO AI SENSI DELL’ART. 15 SEPTIES, COMMA 2, D. LGS. 502/92 E S.M.I. PER IL PROFILO PROFESSIONALE DI DIRIGENTE DEL RUOLO PROFESSIONALE, TECNICO E AMMINISTRATIVO CUI CONFERIRE L’INCARICO DI RESPONSABILE DELLA PROGETTAZIONE E GESTIONE DEI FONDI EUROPEI E REGIONALI SANITARI DA SVOLGERSI PRESSO L’AZIENDA SANITARIA PROVINCIALE DI CROTONE.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli e colloquio",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/6b9a6d26-8d73-455d-bfc8-e8e30690e28a",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9b7e2254e5e144248680fe54d74974b9",
-   "linkEnte": "",
-   "key": "inpa:9b7e2254e5e144248680fe54d74974b9",
-   "primaVista": "2027-01-01",
-   "entiMonitorati": [
-    "Regione Calabria – Bandi e avvisi",
-    "Azienda Zero Calabria"
-   ],
-   "categoria": "sanita"
-  },
-  {
-   "id": "inpa:1e11b8b4780d45dabeeb6383ac21be4e",
-   "inpaId": "1e11b8b4780d45dabeeb6383ac21be4e",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PARZIALE (18 ORE SETTIMANALI) E INDETERMINATO DI N. 1 POSTO DI FUNZIONARIO AMMINISTRATIVO-CONTABILE, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D), CCNL FUNZIONI LOCALI",
-   "ente": "Comune di Longobardi",
-   "profilo": "Funzionario Amministrativo Contabile",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-30",
-   "pubblicazione": "2026-12-31",
-   "contratto": "tempo indeterminato, part time",
-   "descrizione": "Funzionario Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area dei Funzionari e dell’Elevata Qualificazione (ex categoria D), secondo la declaratoria del vigente CCNL Funzioni Locali",
-   "mansioni": "Il profilo di Funzionario Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area dei Funzionari e dell’Elevata Qualificazione (ex categoria D), secondo la declaratoria del vigente CCNL Funzioni Locali, ed è connotato dalle seguenti specifiche professionali:",
-   "titoliStudio": "",
-   "requisiti": "Di dare atto che l’assunzione è subordinata alla permanenza dei presupposti  normativi, finanziari e autorizzatori e alla verifica dei requisiti previsti dal bando.",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/2af1c13a-ada6-49b8-8163-c84fc9bc5038",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1e11b8b4780d45dabeeb6383ac21be4e",
-   "linkEnte": "",
-   "key": "inpa:1e11b8b4780d45dabeeb6383ac21be4e",
-   "primaVista": "2027-01-01",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:d756277b18894131ab8b0623a6312a0a",
-   "inpaId": "d756277b18894131ab8b0623a6312a0a",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO (36 ORE SETTIMANALI) E INDETERMINATO DI N. 2 POSTI DI ISTRUTTORE AMMINISTRATIVO-CONTABILE, AREA DEGLI ISTRUTTORI (EX CAT. C), CCNL FUNZIONI LOCALI, DI CUI N. 1 POSTO RISERVATO AI VOLONTARI DELLE FORZE ARMATE",
-   "ente": "Comune di Longobardi",
-   "profilo": "Istruttore Amministrativo Contabile",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-30",
-   "pubblicazione": "2026-12-31",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Istruttore Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area degli Istruttori (ex categoria C), secondo la declaratoria del vigente CCNL Funzioni Locali",
-   "mansioni": "Il profilo di Istruttore Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area degli Istruttori (ex categoria C), secondo la declaratoria del vigente CCNL Funzioni Locali, ed è connotato dalle seguenti specifiche professionali:",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/62e95450-aea3-48d8-b624-a7a9244160f6",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d756277b18894131ab8b0623a6312a0a",
-   "linkEnte": "",
-   "key": "inpa:d756277b18894131ab8b0623a6312a0a",
-   "primaVista": "2027-01-01",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:09a15ae64b3544e89b2c598fa8e54f31",
-   "inpaId": "09a15ae64b3544e89b2c598fa8e54f31",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITÀ ECONOMICHE E CONTABILI - A TEMPO PIENO E INDETERMINATO, DA INQUADRARE NELL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - AI SENSI DEL CCNL FUNZIONI LOCALI VIGENTE, DA ASSEGNARE ALL’AREA TECNICA DELL’ENTE",
-   "ente": "Comune di Grotteria",
-   "profilo": "FUNZIONARIO SPECIALISTA IN ATTIVITÀ ECONOMICHE E CONTABILI",
-   "sedi": [
-    "Reggio Calabria"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-30",
-   "pubblicazione": "2026-12-31",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITÀ ECONOMICHE E CONTABILI - A TEMPO PIENO E INDETERMINATO, DA INQUADRARE NELL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - AI SENSI DEL CCNL FUNZIONI LOCALI VIGENTE, DA ASSEGNARE ALL’AREA FINANZIARIA DELL’ENTE",
-   "mansioni": "Evidenziato che, in considerazione della specificità delle mansioni richieste, per l’accesso alla procedura  selettiva di cui trattasi si ritiene opportuno prevedere, quali requisiti specifici di partecipazione, tra gli altri,",
-   "titoliStudio": "il possesso del titolo di studio della Laurea magistrale (ovvero uno dei titoli di studio alla stessa Laurea  magistrale equiparato secondo le corrispondenze indicate nel Decreto del Ministro dell’istruzione e della  ricerca, di concerto con il Ministro per la pubblica amministrazione e l’innovazione del 9 luglio 2009, di  cui all’ordinamento introdotto con Decreto del Ministro dell’istruzione dell’università e…",
-   "requisiti": "Evidenziato che, in considerazione della specificità delle mansioni richieste, per l’accesso alla procedura  selettiva di cui trattasi si ritiene opportuno prevedere, quali requisiti specifici di partecipazione, tra gli altri,",
-   "prove": "Per esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://portale.inpa.gov.it/api/media/0ac583f5-6db3-42f4-8e69-35fd0367dd1e",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=09a15ae64b3544e89b2c598fa8e54f31",
-   "linkEnte": "http://www.comune.grotteria.rc.it/",
-   "key": "inpa:09a15ae64b3544e89b2c598fa8e54f31",
-   "primaVista": "2027-01-01",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:81e5b56e1b9c475080a951ef2608cca4",
-   "inpaId": "81e5b56e1b9c475080a951ef2608cca4",
-   "fonti": [
-    "Concorsando",
-    "ConcorsiPubblici",
-    "inPA"
-   ],
-   "titolo": "BANDO CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO, A TEMPO INDETERMINATO E PIENO, DI DIRIGENTE AREA TECNICA PRESSO IL SETTORE URBANISTICA DEL COMUNE DI VIBO VALENTIA.",
-   "ente": "Comune di Vibo Valentia",
-   "profilo": "DIRIGENTE AREA TECNICA",
-   "sedi": [
-    "Vibo Valentia"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-01",
-   "pubblicazione": "2026-12-01",
-   "contratto": "tempo indeterminato, tempo pieno",
-   "descrizione": "Il Comune di Vibo Valentia indice un concorso pubblico, per titoli ed esami, per assumere a tempo pieno e indeterminato 1 dirigente dell'area tecnica (dirigente tecnico, area funzioni locali) presso il Settore Urbanistica.\nServe una laurea nelle classi previste dal bando, in ambito architettonico e ingegneristico, con almeno cinque anni di servizio o di esperienza professionale. È prevista una preselezione con test a risposta multipla; seguono prove scritte e prova orale.",
-   "mansioni": " patente di guida: è richiesto il possesso della patente di guida di tipo B, in quanto  l'ordinaria attività di servizio comporta la necessità di effettuare spostamenti sul  territorio comunale anche in maniera rapida e autonoma con i mezzi dell'Ente.",
-   "titoliStudio": "Diploma di Laurea (DL) conseguito secondo l’ordinamento previgente al D.M. 3 novembre 1999, n. 509:\noppure Laurea Specialistica (LS) di cui al D.M. 509/1999 nelle seguenti discipline:\noppure Laurea Magistrale (LM) di cui al D.M. 270/2004 nelle seguenti discipline:\narchitettura \nIngegneria civile \nIngegneria edile",
-   "requisiti": "Esperienza di servizio o professionale che rientri in uno dei seguenti punti: • essere dipendenti di ruolo di una Pubblica Amministrazione che abbiano compiuto almeno cinque anni di servizio o, se in possesso del dottorato di ricerca o del diploma di specializzazione conseguito presso le scuole di specializzazione individuate con decreto del Presidente del Consiglio dei Ministri, di concerto con il Ministro dell'Istruzione, dell'Università e della Ricerca, almeno tre anni di servizio, svolti in posizioni funzionali per l'accesso alle quali è richiesto il possesso del dottorato di ricerca o…",
-   "prove": "Prova preselettiva \nL’Amministrazione procederà, nel caso in cui il numero di domande sia superiore a n. 50, ad una prova preselettiva consistente nella somministrazione di 30 test a risposta multipla di tipo attitudinale e/o test a risposta multipla vertente sulle materie d’esame. Ogni test sarà…",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
-   "linkBando": "https://www.concorsipubblici.com/sites/default/files/contest/2026-12/BANDO%2BCONCORSO%2BPUBBLICO%20Dirigente%20Tecnico.pdf",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=81e5b56e1b9c475080a951ef2608cca4",
-   "linkEnte": "http://vibovalentia.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=23608&ispea=False&anno=2026&idsezione=70&permalink",
-   "altriLink": [
-    "https://www.concorsipubblici.com/comune-di-vibo-valentia-concorso-dirigente-tecnico-vibo-valentia-2027",
-    "https://www.concorsando.it/blog/concorsi/1-posto-di-dirigente-area-tecnica-presso-il-comune-di-vibo-valentia/"
-   ],
-   "key": "inpa:81e5b56e1b9c475080a951ef2608cca4",
-   "primaVista": "2026-12-02",
-   "entiMonitorati": [
-    "Comuni capoluogo, Province e Città Metropolitana RC"
-   ],
-   "categoria": "calabria"
-  },
-  {
-   "id": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
-   "inpaId": "28f91cdac5a241dbb8c531f0f69c814f",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Avviso per il conferimento di n.1 incarico di collaborazione ex art. 90 D.Lgs. n.267/2000 presso l'ufficio di Staff del Sindaco, mediante assunzione a tempo determinato part-time 18 ore - Cat. D1",
-   "ente": "Comune di Oriolo",
-   "profilo": "Funzionario",
-   "sedi": [
-    "Cosenza"
-   ],
-   "nazionale": false,
-   "posti": 1,
-   "scadenza": "2027-01-02",
-   "pubblicazione": "2026-12-18",
-   "contratto": "tempo determinato, part time",
-   "descrizione": "Il candidato prescelto sarà assunto a tempo determinato e part-time (18 ore) con contratto della durata di 12 mesi rinnovabili e dovrà svolgere le seguenti attività di staff: \n- coadiuvare il Sindaco nelle attività di indirizzo e di controllo dell’attuazione del programma amministrativo; \n- svolgere attività di comunicazione strumentale alle funzioni di indirizzo e di controllo dell’organo politico, finalizzata a promuovere e realizzare obiettivi e iniziative istituzionali previste nel programma di governo.",
-   "mansioni": "",
-   "titoliStudio": "",
-   "requisiti": "",
-   "prove": "Per titoli",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=28f91cdac5a241dbb8c531f0f69c814f",
-   "linkEnte": "https://www.comune.oriolo.cs.it/Home/DettaglioNews?IDNews=272568",
-   "key": "inpa:28f91cdac5a241dbb8c531f0f69c814f",
-   "primaVista": "2026-12-21",
-   "entiMonitorati": [],
-   "categoria": "comuni"
-  },
-  {
-   "id": "inpa:9878f3d77aec4c2791109226bbd5cdb1",
-   "inpaId": "9878f3d77aec4c2791109226bbd5cdb1",
-   "fonti": [
-    "inPA"
-   ],
-   "titolo": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 1.640 allievi finanzieri – anno 2026.",
-   "ente": "Guardia di Finanza - Centro di Reclutamento Roma",
-   "profilo": "Finanzieri",
-   "sedi": [
-    "Nazionale"
-   ],
-   "nazionale": true,
-   "posti": 1640,
-   "scadenza": "2027-01-02",
-   "pubblicazione": "2026-12-03",
-   "contratto": "",
-   "descrizione": "Procedura di selezione, per titoli ed esami, per il reclutamento di n. 1.640 allievi finanzieri – anno 2026.",
-   "mansioni": "",
-   "titoliStudio": "(1) n. 204 da avviare al conseguimento della specializzazione “Anti Terrorismo e\n(1) n. 170 da avviare al conseguimento della specializzazione “Nocchiere”;\n(2) n. 36 da avviare al conseguimento della specializzazione “Motorista navale”;",
-   "requisiti": "b) lettera a), punto (2): \n(1) n. 851 sono riservati ai volontari in ferma prefissata delle Forze Armate; \n(2) n. 11 sono riservati ai cittadini italiani, non volontari in ferma prefissata delle \nForze Armate, in possesso dell’attestato di bilinguismo di cui all’articolo 4 del \ndecreto del Presidente della Repubblica 26 luglio 1976, n. 752, e degli ulteriori \nrequisiti di cui al successivo articolo 2; \nc) lettera b): \n(1) punto (1), n. 119 sono riservati ai volontari in ferma prefissata delle Forze Armate; \n(2) punto (2), n. 25 sono riservati ai volontari in ferma prefissata delle Forze…",
-   "prove": "Per titoli e esami",
-   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS).",
-   "linkBando": "https://portale.inpa.gov.it/api/media/1d41ae9b-33ac-44d6-a2b3-e74a8d42e767",
-   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9878f3d77aec4c2791109226bbd5cdb1",
-   "linkEnte": "https://concorsi.gdf.gov.it/Portale-Concorsi/DettaglioConcorso.aspx?c=azl0TjB1UUw5VTlGcVpMaGkrTzdZZz09",
-   "key": "inpa:9878f3d77aec4c2791109226bbd5cdb1",
-   "primaVista": "2026-12-04",
-   "entiMonitorati": [
-    "Guardia di Finanza"
-   ],
-   "categoria": "forze"
-  },
   {
    "id": "cp:universita-mediterranea-di-reggio-calabria-concorso-ricercatore-reggio-calabria-2027",
    "fonti": [
@@ -1194,6 +964,40 @@
    "primaVista": "2026-12-16",
    "entiMonitorati": [],
    "categoria": "istruzione"
+  },
+  {
+   "id": "inpa:9b7e2254e5e144248680fe54d74974b9",
+   "inpaId": "9b7e2254e5e144248680fe54d74974b9",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "AZIENDA PER IL GOVERNO DELLA SANITA' DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO DI SELEZIONE PUBBLICA PER TITOLI E COLLOQUIO PER IL CONFERIMENTO DI UN INCARICO A TEMPO PIENO E DETERMINATO EX ART. 15 SEPTIES, CM. 2, D.LGS. 502/92 E S.M.I. PER IL PROFILO PROFESSIONALE DI DIRIGENTE DEL RUOLO…",
+   "ente": "Azienda per il Governo della Sanità della Regione Calabria - Azienda - Zero",
+   "profilo": "DIRIGENTE AMMINISTRATIVO",
+   "sedi": [
+    "Crotone"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-15",
+   "pubblicazione": "2027-01-01",
+   "contratto": "tempo determinato, tempo pieno",
+   "descrizione": "AZIENDA PER IL GOVERNO DELLA SANITA' DELLA REGIONE CALABRIA - AZIENDA ZERO - AVVISO DI SELEZIONE PUBBLICA PER TITOLI E COLLOQUIO PER IL CONFERIMENTO DI UN INCARICO A TEMPO PIENO E DETERMINATO AI SENSI DELL’ART. 15 SEPTIES, COMMA 2, D. LGS. 502/92 E S.M.I. PER IL PROFILO PROFESSIONALE DI DIRIGENTE DEL RUOLO PROFESSIONALE, TECNICO E AMMINISTRATIVO CUI CONFERIRE L’INCARICO DI RESPONSABILE DELLA PROGETTAZIONE E GESTIONE DEI FONDI EUROPEI E REGIONALI SANITARI DA SVOLGERSI PRESSO L’AZIENDA SANITARIA PROVINCIALE DI CROTONE.",
+   "mansioni": "",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per titoli e colloquio",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/6b9a6d26-8d73-455d-bfc8-e8e30690e28a",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9b7e2254e5e144248680fe54d74974b9",
+   "linkEnte": "",
+   "key": "inpa:9b7e2254e5e144248680fe54d74974b9",
+   "primaVista": "2027-01-01",
+   "entiMonitorati": [
+    "Regione Calabria – Bandi e avvisi",
+    "Azienda Zero Calabria"
+   ],
+   "categoria": "sanita"
   },
   {
    "id": "inpa:970a20da644c4fcb926263a0ac1c7b98",
@@ -2297,6 +2101,99 @@
    ],
    "key": "inpa:473e33286c60406ba866ea658163f053",
    "primaVista": "2026-12-29",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:1e11b8b4780d45dabeeb6383ac21be4e",
+   "inpaId": "1e11b8b4780d45dabeeb6383ac21be4e",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PARZIALE (18 ORE SETTIMANALI) E INDETERMINATO DI N. 1 POSTO DI FUNZIONARIO AMMINISTRATIVO-CONTABILE, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D), CCNL FUNZIONI LOCALI",
+   "ente": "Comune di Longobardi",
+   "profilo": "Funzionario Amministrativo Contabile",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-30",
+   "pubblicazione": "2026-12-31",
+   "contratto": "tempo indeterminato, part time",
+   "descrizione": "Funzionario Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area dei Funzionari e dell’Elevata Qualificazione (ex categoria D), secondo la declaratoria del vigente CCNL Funzioni Locali",
+   "mansioni": "Il profilo di Funzionario Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area dei Funzionari e dell’Elevata Qualificazione (ex categoria D), secondo la declaratoria del vigente CCNL Funzioni Locali, ed è connotato dalle seguenti specifiche professionali:",
+   "titoliStudio": "",
+   "requisiti": "Di dare atto che l’assunzione è subordinata alla permanenza dei presupposti  normativi, finanziari e autorizzatori e alla verifica dei requisiti previsti dal bando.",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/2af1c13a-ada6-49b8-8163-c84fc9bc5038",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1e11b8b4780d45dabeeb6383ac21be4e",
+   "linkEnte": "",
+   "key": "inpa:1e11b8b4780d45dabeeb6383ac21be4e",
+   "primaVista": "2027-01-01",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:d756277b18894131ab8b0623a6312a0a",
+   "inpaId": "d756277b18894131ab8b0623a6312a0a",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO (36 ORE SETTIMANALI) E INDETERMINATO DI N. 2 POSTI DI ISTRUTTORE AMMINISTRATIVO-CONTABILE, AREA DEGLI ISTRUTTORI (EX CAT. C), CCNL FUNZIONI LOCALI, DI CUI N. 1 POSTO RISERVATO AI VOLONTARI DELLE FORZE ARMATE",
+   "ente": "Comune di Longobardi",
+   "profilo": "Istruttore Amministrativo Contabile",
+   "sedi": [
+    "Cosenza"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-30",
+   "pubblicazione": "2026-12-31",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "Istruttore Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area degli Istruttori (ex categoria C), secondo la declaratoria del vigente CCNL Funzioni Locali",
+   "mansioni": "Il profilo di Istruttore Amministrativo-Contabile individuato attraverso la presente procedura è ascritto all’Area degli Istruttori (ex categoria C), secondo la declaratoria del vigente CCNL Funzioni Locali, ed è connotato dalle seguenti specifiche professionali:",
+   "titoliStudio": "",
+   "requisiti": "",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/62e95450-aea3-48d8-b624-a7a9244160f6",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d756277b18894131ab8b0623a6312a0a",
+   "linkEnte": "",
+   "key": "inpa:d756277b18894131ab8b0623a6312a0a",
+   "primaVista": "2027-01-01",
+   "entiMonitorati": [],
+   "categoria": "comuni"
+  },
+  {
+   "id": "inpa:09a15ae64b3544e89b2c598fa8e54f31",
+   "inpaId": "09a15ae64b3544e89b2c598fa8e54f31",
+   "fonti": [
+    "inPA"
+   ],
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITÀ ECONOMICHE E CONTABILI - A TEMPO PIENO E INDETERMINATO, DA INQUADRARE NELL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - AI SENSI DEL CCNL FUNZIONI LOCALI VIGENTE, DA ASSEGNARE ALL’AREA TECNICA DELL’ENTE",
+   "ente": "Comune di Grotteria",
+   "profilo": "FUNZIONARIO SPECIALISTA IN ATTIVITÀ ECONOMICHE E CONTABILI",
+   "sedi": [
+    "Reggio Calabria"
+   ],
+   "nazionale": false,
+   "posti": 1,
+   "scadenza": "2027-01-30",
+   "pubblicazione": "2026-12-31",
+   "contratto": "tempo indeterminato, tempo pieno",
+   "descrizione": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITÀ ECONOMICHE E CONTABILI - A TEMPO PIENO E INDETERMINATO, DA INQUADRARE NELL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - AI SENSI DEL CCNL FUNZIONI LOCALI VIGENTE, DA ASSEGNARE ALL’AREA FINANZIARIA DELL’ENTE",
+   "mansioni": "Evidenziato che, in considerazione della specificità delle mansioni richieste, per l’accesso alla procedura  selettiva di cui trattasi si ritiene opportuno prevedere, quali requisiti specifici di partecipazione, tra gli altri,",
+   "titoliStudio": "il possesso del titolo di studio della Laurea magistrale (ovvero uno dei titoli di studio alla stessa Laurea  magistrale equiparato secondo le corrispondenze indicate nel Decreto del Ministro dell’istruzione e della  ricerca, di concerto con il Ministro per la pubblica amministrazione e l’innovazione del 9 luglio 2009, di  cui all’ordinamento introdotto con Decreto del Ministro dell’istruzione dell’università e…",
+   "requisiti": "Evidenziato che, in considerazione della specificità delle mansioni richieste, per l’accesso alla procedura  selettiva di cui trattasi si ritiene opportuno prevedere, quali requisiti specifici di partecipazione, tra gli altri,",
+   "prove": "Per esami",
+   "candidatura": "Domanda esclusivamente online sul portale inPA (accesso con SPID, CIE o CNS), con indirizzo PEC personale.",
+   "linkBando": "https://portale.inpa.gov.it/api/media/0ac583f5-6db3-42f4-8e69-35fd0367dd1e",
+   "link": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=09a15ae64b3544e89b2c598fa8e54f31",
+   "linkEnte": "http://www.comune.grotteria.rc.it/",
+   "key": "inpa:09a15ae64b3544e89b2c598fa8e54f31",
+   "primaVista": "2027-01-01",
    "entiMonitorati": [],
    "categoria": "comuni"
   },
